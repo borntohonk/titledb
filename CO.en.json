@@ -506737,7 +506737,8 @@
         "rating": 10,
         "ratingContent": [
             "Alcohol Reference",
-            "Fantasy Violence"
+            "Fantasy Violence",
+            "Mild Language"
         ],
         "region": null,
         "releaseDate": 20261112,
@@ -565053,7 +565054,7 @@
         "version": null
     },
     "70010000116556": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c1ed13f27444ded4b8ef6b7f403b7d0bf2402197d39df680d1a513ec0def6950.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/59d44d40ef19a810a36f72d6325537bf4082c93769a4cba8871dd7db2bd507ce.jpg",
         "category": [
             "Adventure"
         ],
@@ -569781,6 +569782,44 @@
         "size": 3011510272,
         "version": null
     },
+    "70010000117456": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/35bb592f360f72bc168d003edf349f1239e82197da23b3ebf668c7c42518dfd3.jpg",
+        "category": [
+            "Action"
+        ],
+        "description": "*The game includes only the Japanese version. Please note that all in-game text is in Japanese only.\n\n\"THE FIREMEN 2: Pete & Danny\" was released by HUMAN in 1995 for a 32-bit home console.\nTake control of Pete and Danny, members of the New York City District D Fire Station, First Platoon, and rescue people from a burning Super-tall amusement building.\n\nWith a wide variety of stages, beautiful graphics, and dramatic stories of unique characters, the game gets even more exciting!\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/a96f28d81d3416980bc16ea35a6239858c80bdf477965c50e6c1e5a52608ba23.jpg",
+        "id": "04009E602702C000",
+        "intro": "The Firemen are coming to help!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja"
+        ],
+        "name": "Console Archives THE FIREMEN 2: Pete & Danny",
+        "nsuId": 70010000117456,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 6,
+        "ratingContent": [
+            "Mild Fantasy Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261119,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/5f6303bee9a3d5c378bf049458c12ef056317485c62f264f8e459ecb34545df4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b0a87fb34e1c9ccc3c4c2c103313e354911844fa0d6beb2fc43f5dfb16871477.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2e8277e2425ebb715ac09ab8a13c96fbe31e414cceb5561364882d003f4a45b7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ee0aa2a1a39c6768a89aa98bac0e274079991ba3952f6b9dc0ea97999668376f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8c99879367ec637b40cb02971d343370572914e3ba8f34cb825f61c14d76dddd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b0a73740beefff1c6efdd929ee3343c2b737cf496618829775c000aefb3c88fb.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000117461": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ce7e736c9c860bf1d432b83fe57caca32c413c2d785cb1d2f058652072dc6b15.jpg",
         "category": [
@@ -571524,7 +571563,7 @@
         "name": "The Witch's Bakery",
         "nsuId": 70010000117765,
         "numberOfPlayers": 1,
-        "publisher": "Silver Lining",
+        "publisher": "Silver Lining Interactive",
         "rating": 13,
         "ratingContent": [
             "Fantasy Violence",
@@ -596686,6 +596725,50 @@
         "size": 1087373312,
         "version": null
     },
+    "70010000122713": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/434515daa45643875e28f3d5b6ad783edbf8817854d8d7165ff5815da8cb5da1.jpg",
+        "category": [
+            "RPG",
+            "Adventure",
+            "Strategy",
+            "Simulation"
+        ],
+        "description": "Before Alphadia I, the world was torn by the Energi War—fueled by humanity's lust for life energy. In the midst of it, an energi clone named Alfonso begins to question everything. With nothing but his doubts and determination, he sets off on a journey to uncover meaning in a world consumed by power. What truth awaits at the end of his path?\n\nAlphadia III returns with deep turn-based combat, SP Skills to shift the tide of battle, and new mechanics like Arrays and the Energi Crock system. Upgrade your ship into a seaplane, trade Energi Elements, and dive into missions, arenas, and more—all wrapped in charming pixel graphics and a beautiful fantasy RPG adventure.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0850ff429a9af794309f1150e318d71aea473243450c1bc9db002456a8f53e8a.jpg",
+        "id": "010030F02465E000",
+        "intro": "Fight the Energi War and find your path in a fantasy RPG!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Alphadia III - Nintendo Switch 2 Edition",
+        "nsuId": 70010000122713,
+        "numberOfPlayers": 1,
+        "publisher": "KEMCO",
+        "rating": 13,
+        "ratingContent": [
+            "Fantasy Violence",
+            "Suggestive Themes",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261119,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2a2de80e5aabac16e25e97282b495d834376e25933ca34c07e0aef1e493df9dd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bd15b54fa41239a75211470288344fbd1cdf7a228626957cfb97d769ee129acb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6ea1aea0410e5568df0e0a5051cba5495676c60ed7b102ce50ec49bb248f332f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d86cf74b38c8b8f5e9fdf1bef5f74d35eb1d42b6c8f840c4be2d76ab069a57aa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ec7ffa8cd53a00cae6586e30e4b50c7e460824b1f03903a92524bd66677bcaa3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9b05c8fa10dccb83a8371b0709da255b37d9faaa93826911afba2e6ac85c619.jpg"
+        ],
+        "size": 514850816,
+        "version": null
+    },
     "70010000122717": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2d3bb8010848e3190d479f0ed62b55ddf2d1382a48462770c0f8dd6d5045bb97.jpg",
         "category": [
@@ -608479,7 +608562,7 @@
         "version": null
     },
     "70010000125145": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/60f801a1d48a78691408a9ed7f51d87cb0279dc7419a616950b18b9016d9dbd0.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/775dec52f2d7ce4ddb33e2d72febfb1570a72ebaf1da2c80bc742e3c03ad322e.jpg",
         "category": [
             "Sports",
             "Multiplayer",
@@ -619770,6 +619853,58 @@
         "size": 283115520,
         "version": null
     },
+    "70010000127594": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/354f993cd80441238da5c43cefee5005017594a3ea39ae64c39bd2db53ff57c7.jpg",
+        "category": [
+            "First-Person Shooter",
+            "Action",
+            "Shooter"
+        ],
+        "description": "Following directly on from the end of Warhammer 40,000: Boltgun, your duty takes you to new locations in a branching, single-player campaign that effortlessly blends the grim, and dark Warhammer 40,000 universe with a fast-paced first-person shooter.\n\nA New Champion\n\nLock in as one of two playable characters, each offering their own unique abilities, weapons, and play style.\n\nDominate combat as the unrelenting force that is Malum Caedo, a formidable Sternguard Veteran with a reputation for purging heretics. Or quickly take control of the battlefield as the swift and nimble Sister of Battle Celestian, Nyra Veyrath, torching enemies and leaving only ashes in her wake.\n\nDiscover New Worlds\n\nTake the fight to never-before-seen worlds and vanquish the foes that lurk there. From the colossal heights of a hive city to the impenetrable mangrove swamps of a jungle, and even to the heart of the Ark of Omen… You’ll need to overcome the challenges of each location to complete your mission.\n\nBloody Action-Packed Combat\n\nBuilt on the explosive combat of Warhammer 40,000: Boltgun, charge headfirst into glorious battle armed with an arsenal of deadly weapons. Shred enemies with your lethal chainsword, blast them into an explosion of pixels and blood with your Shotgun or set them aflame with a torrent of liquid fire from your Flamer!\n\nNever-Before-Seen Foes\n\nAs your arsenal improves, so do the enemies! Eviscerate enemies from the four Chaos god factions (Nurgle, Tzeentch, Khorne, and Slaanesh) in glorious, visceral fashion. The ferocious Bloodletters and their daemonic Juggernauts are a near unstoppable force as they charge into battle hungry for blood! While Daemonettes gracefully leap around the battlefield between the Noise Marines and their devastating sonic weaponry.\n\nFeatures:\n\nTwo Playable Characters – Play as the formidable Malum Caedo or battle-hardened Nyra Veyrath, each with their own playstyle.\nExplosive FPS Gameplay – Obliterate foes in high-octane combat.\nBranching Campaign – Choose your own path through the campaign with each branch featuring unique levels.\nNEW Enemies – Face never-before-seen foes from different factions.\nNEW Weapons – Eviscerate hordes of relentless heretical scum with devastating weapons.\nNEW Locations – Discover a range of worlds and biomes.\nNavigation Tools (Optional) – Effortlessly maneuver across the battlefield with the navigation guide and automap so you’re always at the center of the combat.\nMick Gordon Guest Track - Annihilate the final boss to the sound of Mick’s sick riffs.\nAND MORE!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/901e160850ef7a969c08e63272d946f79d6b8f0aa4369769bf21be641dbd55f2.jpg",
+        "id": "0400A7F02896C000",
+        "intro": "Warhammer 40,000: Boltgun 2 is the brutal and fast-paced sequel to boomer shooter Warhammer 40,000: Boltgun.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Warhammer 40,000: Boltgun 2",
+        "nsuId": 70010000127594,
+        "numberOfPlayers": 1,
+        "publisher": "Devolver Digital",
+        "rating": 17,
+        "ratingContent": [
+            "Blood and Gore",
+            "Intense Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261119,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7502424ee69cd09a395f7d42d2754e91e66ba2c72fcbb50fc79cafe7eccb282a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e9a711a15e62307df4a8f0ad3930b36a555ba5c494394e5cbb9b65a58dfcb07f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/807320bf9a8b689c8562c6b84e48f6ce444e4fc09f03c276f8791f922ddd3288.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e2d264027eb90128930bc1419ca1f3b0b406114942c3b6af0dbc0848692a5487.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d055f566e131a5682892825ca1f6c30a3c6eba0a8e4aad743174fa0aa5904e5e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2a1c40cb45aed149ad951a9ef3176c80ba1ce57f6a2148842f1c25020dd2d7fe.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000127599": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c445b4b8ca8b1f5450898b7ce0e3acadfc5398c5c73dc7e982fcee76dec6c74b.jpg",
         "category": [
@@ -620174,6 +620309,52 @@
             "https://img-eshop.cdn.nintendo.net/i/ff7c80ad451b054dfd161fc97ea0a4a07d1a3f81cb5e8e98133b4bfa9e4eaae3.jpg"
         ],
         "size": 75497472,
+        "version": null
+    },
+    "70010000127686": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6657bcbbf696ce61331991a2d9b5b4cba8476afa58c9890671f2a4a759d8f750.jpg",
+        "category": [
+            "Simulation",
+            "RPG"
+        ],
+        "description": "Ready to battle for the title of top eatery? Yes, Chef!\n\nYou’ve just inherited your grandma’s once-famous meatball restaurant in the cozy town of KuloNiku. Now it’s up to you to bring it back to glory as the top eatery! Take on eccentric orders from townsfolk, serve delicious meals, and restore your family’s legacy.\n\nBeware—there’s fierce competition from the town’s flashiest rival: Souper Starz, run by the menacing rockstar chef, Stella!\n\n- Chop, boil, fry, torch, pour, sizzle, slice, and skewer, and more with immersive, tactile controls that tickle your brain and make your stomach growl!\n- Want to add an extra punch of garlic or a sprinkle of salt? Go for it. You’re the chef – find multiple ways to prepare your customers the perfect dish and rack up those juicy tips!\n- Opt-in to special, timed festivals to earn vouchers and redeem them for unique items!\n\n- Rival chefs want KuloNiku's restaurant top spot, and there’s only one way to settle things: Meatball Brawls!\n- In these thrilling culinary duels, you’ll go head-to-head to impress a panel of judges. It’s not just about speed - it’s about strategy, creativity, and mastering every step of the cooking process.\n- Play mini-games to impress both the judges and the crowd watching live, who will issue on-the-spot requests to boost your score!\n\n- Keep things fresh! Unlock new tools and cooking stations, purchase higher-quality ingredients, and discover brand-new recipes to keep your menu exciting.\n- Personalize your restaurant with fun decorations in a variety of styles - even buy full sets! Decor isn’t just cosmetic; some items give gameplay perks to impress your customers.\n\n- An eclectic cast of characters wait for you in KuloNiku - No matter friend or rival (or both??), they've all got stories to discover.\n- Raise your friendship levels with a cast of companions to unlock special hangout locations, hand-drawn illustrations, and fun decorations!\n- Uncover the mystery of your eye-raising past, save your grandmother's restaurant, and grab the top-eatery title with the help of your new cooking-comrades!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8c229046ee3d450480ddd9b52b2a33dd7737da9af3df6d2d14c3c4b2c38c1e79.jpg",
+        "id": "04001640289CE000",
+        "intro": "Chop, boil, fry, torch, pour, sizzle, slice, and skewer in our cozy cooking game!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "de",
+            "zh-Hans",
+            "zh-Hant",
+            "th"
+        ],
+        "name": "KuloNiku: Bowl Up!",
+        "nsuId": 70010000127686,
+        "numberOfPlayers": 1,
+        "publisher": "Raw Fury",
+        "rating": 6,
+        "ratingContent": [
+            "Mild Language"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/133f2d178ae7ac09183fa8176a05a5ea4b75d12932bbe80486033988361fda52.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c3c2a67d1aa67bdc5ed5f17141b87054ce9aee814d6c7e5569be2ef9c025a64f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c43def8bdf49fc933606898fd988ba12cf8b8bcb735eeb3b1a995f2f763aa6e8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/99d69a535499365591e9dc79012e948a6c64048543c03ad3de68d35d62e638e0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b4ff206e92c42c650fc0d7b385829fdd0783ced58489bdac7e376fb74640c16c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8bc4098b9c68c0a9b560a5743c6c7d74cf3fa0d2c8a9f0786646011fde2a6ffd.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000127687": {
@@ -629097,12 +629278,10 @@
         "nsuId": 70010000129965,
         "numberOfPlayers": 1,
         "publisher": "Spry Fox",
-        "rating": 6,
+        "rating": 13,
         "ratingContent": [
-            "Alcohol and Tobacco Reference",
-            "Comic Mischief",
-            "Mild Fantasy Violence",
-            "Mild Language",
+            "Drug Reference",
+            "Language",
             "Users Interact",
             "In-Game Purchases"
         ],
@@ -629792,7 +629971,7 @@
         "name": "Supermarket Simulator",
         "nsuId": 70010000130093,
         "numberOfPlayers": 1,
-        "publisher": "Silver Lining",
+        "publisher": "Silver Lining Interactive",
         "rating": 10,
         "ratingContent": [
             "Alcohol Reference",
@@ -632305,7 +632484,7 @@
         "version": null
     },
     "70010000130792": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/21d17919819cffebda2817f9b0110116c28568e0b6fa30a9778f1679271be809.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
         "category": [
             "Action",
             "Adventure"
@@ -637267,6 +637446,58 @@
             "https://img-eshop.cdn.nintendo.net/i/0f4f1205b60b0f4814cb6798dc05bff4c7c0bee2476579146c304072e90c2bf0.jpg"
         ],
         "size": 3357540352,
+        "version": null
+    },
+    "70010000132274": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/23c7593019b44b1bf0864a1a0debef8e620db59218289664ad57bd2ff6f236c0.jpg",
+        "category": [
+            "Action",
+            "Adventure",
+            "RPG",
+            "Other"
+        ],
+        "description": "Become a stealer of forms in GRIME II, the sequel to 2021's acclaimed action-adventure metroidvania. You are a Formless - an art mimic, absorbing creatures and summoning molds in their shape.\n\nVenture into a new and mysterious land in the GRIME universe, where danger and wonder await around every corner. Use your surroundings in tandem with your summoned molds to overcome deadly enemies and epic bosses, all the while exploring a deep world full of diverse cultures and characters.\n\nCreate your own playstyle by choosing from a variety of abilities, weapons, and mold summons. Learn the makings of your enemies as you summon their form to both aid you in combat, as well as in exploring the various secrets paths of the world.\n\nFEATURES:\n\nMolds- Absorb defeated enemies, shaping them into molds which can then be used for special attacks.\nUse molds to throw enemies, fire projectiles, stun, and even turn into summons.\n\nEnvironmental Combat - Wherever you go, the environment provides ample opportunities to damage enemies nearby or from a distance. Be wary, for they can do the same to you!\n\nParry and Grasp - Send hand-tendrils to either parry enemy attacks or grasp and absorb them, drawing you closer to learning their shape.\n\nA Lived-in World - Discover incredible locations made of painted nails and giant vases, each with its own unique civilization, culture, and deep characters to converse with.\n\nCustomise your playstyle with over 30 weapons, 20 armours and over 40 abilities.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/9becddf8a3aa25908f7630e5b7a3678b9ad98159f6e09831d22b254c35846576.jpg",
+        "id": "040082F02954A000",
+        "intro": "Become the stealer of forms in GRIME II, a surreal action-adventure metroidvania.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "GRIME II",
+        "nsuId": 70010000132274,
+        "numberOfPlayers": 1,
+        "publisher": "Kwalee",
+        "rating": 13,
+        "ratingContent": [
+            "Animated Blood",
+            "Fantasy Violence",
+            "Mild Language"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/bf27e83af8f7f7cbff3736e9e2c8c0bc02ec29bb60627f597a23b5dafcc6e0f3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6569f02d8f9920e872413f6ad992ad12edb76f04c79f541d2a44b34b9ef32c9f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3ffb5e10e0ae4772ffa49708214739ef225569a1406f3ee2f51ef8b7c929a38e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8247dda687f85b16f782111c12eca878bc77e111f8305300e3b3046a328cba68.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f978a32d3be3ba71682663e005175c290365abdf6132e92f26fa90363329c370.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7743ad247997fa84484e3f12c259fc3d66be775e0bb335eae5739b4bd6ccdd40.jpg"
+        ],
+        "size": 8388608000,
         "version": null
     },
     "70010000132286": {
@@ -644786,7 +645017,7 @@
             "https://img-eshop.cdn.nintendo.net/i/7051572e549983b091128dd098cc7e065087b98775f29608610af0a73db04997.jpg",
             "https://img-eshop.cdn.nintendo.net/i/f4f3c225939c1128bfc577c87e9c5172c2feb36e5ee6bc17a886e070b59938b2.jpg"
         ],
-        "size": 1487929344,
+        "size": 1656750080,
         "version": null
     },
     "70010000134378": {
@@ -647488,6 +647719,48 @@
             "https://img-eshop.cdn.nintendo.net/i/b8911ad4cca3c7ae98f5f83bbaea4384778133dcc860695ed20ee9c5223c071c.jpg"
         ],
         "size": 95420416,
+        "version": null
+    },
+    "70010000135212": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8c0c27bc918e94d87206612c7ae0caddcf74d3e28d527dfd17d9555329d8fbc3.jpg",
+        "category": [
+            "Arcade",
+            "Racing"
+        ],
+        "description": "\"TX-1 V.8\" is a racing game released by TATSUMI in 1984.\nThe popular \"TX-1\" has returned, featuring a variety of upgrades to make the game even easier to play!\nYou can now recover if your car rolls over or spins out, and it's even possible to jump right over opponents ahead of you.\nThe eight countries featured in the Grand Prix stages are all new! Enjoy the fresh scenery of each location as you race toward the finish line!\n\nThe “Arcade Archives” series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n“Arcade Archives 2” adds a new “TIME ATTACK MODE” to the lineup of “ORIGINAL MODE,” “HI SCORE MODE,” and “CARAVAN MODE” included in the Arcade Archives series. In “TIME ATTACK MODE,” players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the “Arcade Archives” series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/66f560f3f959280a9834f6f291a4c19ad6b76be54ed99311815853a3c4f3833a.jpg",
+        "id": "040094F029D6A000",
+        "intro": "Even More Upgrades!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives 2 TX-1 V.8",
+        "nsuId": 70010000135212,
+        "numberOfPlayers": 1,
+        "publisher": "HAMSTER",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261119,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/56acbe2e836ec79e057eb371e272b8e9b31d95c5d0b4c0c3e3e8a5be236f3e56.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d6262ab1fcbbfcbc8f9d42ff7528655468a61813e519addeef9692aec7f148fa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8ae93b1a2e2291e75f213489b3f549bb664e83b61b55de625f38d3efde41951b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/58afd83c95fdc2abbd59e2acf118a6f698a9d3d61a178525d34264e6db0b23ce.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/40e435d7fa16483c82a72560a6939d23e82192d30d70660ae895d53a8cf7f03e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5319c6c930293eb2787ee499d0fdf377d58e3a737c256e1c342d7ac0ecfa11c0.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000135218": {
@@ -651948,6 +652221,56 @@
         "size": 0,
         "version": null
     },
+    "70010000136990": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a3586b3c63996969b6ec248d42f516e2c0089e11f5c59867d390b7b80962e68d.jpg",
+        "category": [
+            "Puzzle",
+            "Simulation",
+            "Strategy",
+            "Utility"
+        ],
+        "description": "\"Build. Optimize. Relax.\n\nWelcome to the Jaden Industries, Engineer - a calm Archipelago of floating islands awaiting exploration.\nAs an Engineer on an airship expedition, your task is to set up production across the skies by designing elegant systems of extraction, transport, and refinement. And even, maybe, you can try to uncover the mysteries at the heart of the Archipelago.\n\nA Tiny Factory-Builder Experience\nEach island is a self-contained engineering puzzle where precision and creativity shape the outcome.\nConnect conveyors, mixers, and processing machines to transform elemental resources into complex alchemical products - from raw dust to bottled elixirs or astral fabric. Stay within budget to earn higher rewards. Research technologies to unlock new machines and increase the efficiency for new islands or revisit earlier islands to refine your designs.\n\nBeginner-Friendly & Stress-Free\nThere’s no rush or pressure - just the meditative rhythm of automation and the quiet satisfaction of making everything work in perfect harmony.\nJaden Industries invites you to think, experiment, and discover beauty in balance.\"",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/232bee176fdb037cfae88a89edbcfaafd9d62486573454839ff508d6d445c779.jpg",
+        "id": "040056602A1E6000",
+        "intro": "Jaden Industries is a relaxing factory-building puzzle game.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Jaden Industries: Cozy Automation Puzzler",
+        "nsuId": 70010000136990,
+        "numberOfPlayers": 1,
+        "publisher": "PUSHKA INTERACTIVE SOFTWARE",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261123,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b1b7e94629a5d86ca9ebd8b156b1a05e840083d089b54aa7ea2371a0ecb70d56.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/da6d6c7e694d6eb66ef30a4a13ad51afba1c32f61f650ca9936842881455e893.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/30f59f860ad6c0eae652629b1cdf9ef9dcbf3e4a7f730b26813aefee63e1312e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/99b196f1e631be31a99bd1f890d8bde3c4c68156a1b30b8f258e5c0763303997.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bc52ec8fef02bc72a1ad39f57898148558aa817dbaa1e232ae51dc0d3d27171b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/13bfe908c88093ce935240c7e5c08a06696f7f3b7ffbc4613d18cb3240fc8461.jpg"
+        ],
+        "size": 629145600,
+        "version": null
+    },
     "70010000137002": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2ab8b19066dc34355acf0028938c1efd4941b213df7f2e422921cebe394db8bb.jpg",
         "category": [
@@ -656378,8 +656701,8 @@
         "ratingContent": [
             "Crude Humor",
             "Fantasy Violence",
-            "Mild Blood",
-            "Mild Language"
+            "Language",
+            "Mild Blood"
         ],
         "region": null,
         "releaseDate": 20261119,
@@ -660595,7 +660918,7 @@
             "https://img-eshop.cdn.nintendo.net/i/3140b5a02215187c967b8a1d1735a3bb2b09a849766162512146c79fa63b9884.jpg",
             "https://img-eshop.cdn.nintendo.net/i/12783dd86afcf22a798d2ec10b36c7ad7b0a111a8e6387cd414bd1c1ba709569.jpg"
         ],
-        "size": 10251927552,
+        "size": 12514754560,
         "version": null
     },
     "70010000140795": {
@@ -661688,6 +662011,46 @@
             "https://img-eshop.cdn.nintendo.net/i/0002310427d3e31e49bbd615b02f162aa13e6845c0fcabdaa5ead1703b8f9031.jpg"
         ],
         "size": 1887436800,
+        "version": null
+    },
+    "70010000141464": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1d5da67381c4b1f33c30dbabe02f62241f79120b5a4417b671c399b719594f0b.jpg",
+        "category": [
+            "Strategy",
+            "Simulation"
+        ],
+        "description": "Command modern land, sea, and air weapons across hex battlefields in 4-faction turn-based warfare. Issue orders to manufacture units, move, attack, and capture bases to seize enemy capitals.\n\nNation-specific arsenals (USA, Russia, Japan) form \"\"Production Types,\"\" expandable via DLC. Battles span 5 altitude tiers (High Air, Low Air, Ground, Surface, Subsurface) shaped by War Funds, Fuel Reserves, Industrial Power, terrain, recon, detailed specs, and Loadout Swaps. Features 58 Free Maps, global Scenario Maps via free updates, and 300+ units—including tanks, fighters, attack helicopters, ships, and submarines.\n\nSeason 2 adds \"\"Tech Power\"\" to unlock weapons in stages, plus the F-3, Anti-Tank Infantry, and Towed Howitzer. Select from 3 difficulty levels (Mock Battle, Real Combat, Fierce Battle), set starting resources, and enjoy added depth with Unit Insignia, Clear Icons, and the Weapons Collection.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/816d1ec3ac097bcc7c1f9fb64892c67fc1e9057818ec97f641d85b714f169b91.jpg",
+        "id": "04008D9025474000",
+        "intro": "A Conviction Called Strategy",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Daisenryaku SSB 2",
+        "nsuId": 70010000141464,
+        "numberOfPlayers": 1,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/674ee4222725d2a2ceba44467597e7c8a930914c138b1adf8b240738ad6af45a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/65cd7544accd4e7d2059fc7b9f38b2ba4eba6a6eea9d2241f8ec65ed4c781b1c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f134335970517caa00a6a750df8b0641a531f804c4dea648cc8d539d370d9944.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/42dbe68b1c3b5a8560d1ea4f91f32fc59ec7ff09d2349a33962d18f0df408914.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000141487": {
@@ -685984,6 +686347,35 @@
         "rightsId": null,
         "screenshots": null,
         "size": 277872640,
+        "version": null
+    },
+    "70030000026185": {
+        "bannerUrl": null,
+        "category": null,
+        "description": null,
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": true,
+        "key": null,
+        "languages": null,
+        "name": "Viractal: Will You Trust Your Party? Nintendo Switch 2 Edition Demo",
+        "nsuId": 70030000026185,
+        "numberOfPlayers": null,
+        "parentId": "0100FD501F95A000",
+        "publisher": null,
+        "rating": 10,
+        "ratingContent": [
+            "Fantasy Violence",
+            "Users Interact"
+        ],
+        "region": null,
+        "releaseDate": null,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     },
     "70030000026249": {
@@ -993583,7 +993975,7 @@
         "name": "Supermarket Simulator: DLC Bundle",
         "nsuId": 70050000081811,
         "numberOfPlayers": null,
-        "publisher": "Silver Lining",
+        "publisher": "Silver Lining Interactive",
         "rating": 10,
         "ratingContent": [
             "Alcohol Reference",
@@ -996574,6 +996966,398 @@
         "rightsId": null,
         "screenshots": null,
         "size": 3145728,
+        "version": null
+    },
+    "70050000085258": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/73d7906985b1445a8c5f01c95909d5ecb0cfa3cb731e8f55f9f86acc7578c92b.jpg",
+        "category": null,
+        "description": "The \"\"UK\"\" Weapon, Map & BGM Pack is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes the additional Production Type \"\"UK,\"\" additional maps, additional weapons, and additional BGM.\n\nContents:\n- Additional Production Type \"\"UK\"\"\n\n- Additional Weapons\n  - Tempest\n  - EF-2000 Typhoon\n  - Apache AH.Mk.1\n  - Wildcat AH.1\n  - SA 330 Puma\n  - Challenger 3\n  - Challenger 2\n  - AJAX IFV\n  - Warrior IFV\n  - ARES APC\n  - FV432\n  - FV107 Scimitar\n  - AS-90 Braveheart 155mm SPH\n  - Starstreak\n  - CAMM\n  - Special Air Service\n  - Daring-class DD\n  - Inspiration-class Frigate\n  - Glasgow-class Frigate\n  - Duke-class Frigate\n  - Queen Elizabeth-class CVF\n  - Albion-class LPD\n  - Dreadnought-class SSBN\n  - Astute-class SSN\n  - Vanguard-class SSBN\n\n- Additional Maps\n  - European Front\n  - Falklands Conflict\n  - Beyond the Canal\n\n- Additional BGM\n  - Union Force",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D9025475082",
+        "ids": [
+            "04008D9025475082"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"UK\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085258,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085259": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4cbc9a42fa7860759ca9fe8512c035d4cac1a3575cf28871ae53ca75edf9de26.jpg",
+        "category": null,
+        "description": "The \"\"Iran\"\" Weapon, Map & BGM Pack is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes the additional Production Type \"\"Iran,\"\" additional maps, additional weapons, and additional BGM.\n\nContents:\n- Additional Production Type \"\"Iran\"\"\n\n- Additional Weapons\n  - F-14A(M) Tomcat\n  - F-4E Phantom II\n  - Sa'eqeh\n  - Azarakhsh\n  - AB-212 ASW\n  - Karrar\n  - Suleiman-402\n  - Boragh\n  - Raad-2\n  - Qiam\n  - Kowsar 3\n  - Guerrilla Infantry\n  - Moudge-class Frigate\n  - Alvand-class Frigate\n  - Makran (Converted Carrier)\n  - Hengam-class LST\n  - Type 877 SS\n  - F-14 ST21 (Production Type: USA)\n\n- Additional Maps\n  - European Front\n  - Falklands Conflict\n  - Beyond the Canal\n\n- Additional BGM\n  - Shadow Lion",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D902547508C",
+        "ids": [
+            "04008D902547508C"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"Iran\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085259,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085260": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/97b3aa5c570b07f9acd230f232354734e70c11be71e61d429afa3941c8abbf08.jpg",
+        "category": null,
+        "description": "The \"\"Sweden\"\" Weapon, Map & BGM Pack is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes the additional Production Type \"\"Sweden,\"\" additional maps, additional weapons, and additional BGM.\n\nContents:\n- Additional Production Type \"\"Sweden\"\"\n\n- Additional Weapons\n  - JAS 39E Gripen\n  - JAS 39 Gripen\n  - Hkp.9A\n  - NH90 NFH\n  - Hkp.14\n  - Hkp.15A\n  - Strv 123B / Leopard 2A8 (Production Type: Germany)\n  - Strv 103\n  - Pvrbv 551\n  - Strf 9040 IFV\n  - Archer\n  - Grkpbv 90120 SPM\n  - Lvkv 90 AA Vehicle\n  - Lvrbv 701\n  - Visby-class Corvette\n  - Göteborg-class Corvette\n  - Stockholm-class Corvette\n  - Gotland-class SS\n\n- Additional Maps\n  - Gotland War\n  - Ice Invasion\n  - Lion of the North\n\n- Additional BGM\n  - Scandinavian Elk",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D9025475096",
+        "ids": [
+            "04008D9025475096"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"Sweden\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085260,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085319": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3405358672f0bfa10f2a863cf7eabba3bf3bc68d4d31c31bb1d3765f20e6e226.jpg",
+        "category": null,
+        "description": "The \"\"France\"\" Weapon, Map & BGM Pack is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes the additional Production Type \"\"France,\"\" additional maps, additional weapons, and additional BGM.\n\nContents:\n- Additional Production Type \"\"France\"\"\n\n- Additional Weapons\n  - Rafale\n  - Jaguar A\n  - Rafale M\n  - Tiger HAD\n  - SA 342M Gazelle\n  - Lynx A.S.W.\n  - SA 330 Puma\n  - Leclerc XLR\n  - AMX-56 Leclerc\n  - AMX-10RC\n  - VBCI\n  - VAB\n  - EBRC Jaguar\n  - AMX 30 AuF1 155mm SPH\n  - Caesar 155mm SPH\n  - Foudre\n  - AMX-30R Roland\n  - SAMP/T\n  - Amiral Ronarc'h-class DD\n  - Forbin-class DD\n  - Aquitaine-class FF\n  - Charles de Gaulle\n  - Mistral-class LHD\n  - Suffren-class SSN\n  - Rubis-class SSN\n  - Le Triomphant-class SSBN\n\n- Additional Maps\n  - March on Paris\n  - Operation Overlord\n  - Napoleon 1815\n\n- Additional BGM\n  - Noblesse Oblige",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750A0",
+        "ids": [
+            "04008D90254750A0"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"France\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085319,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085320": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/434768c31f5e62fba2bc4d13764d55f152cec56c510736c49a1275c28cc71f5f.jpg",
+        "category": null,
+        "description": "The Weapon Catalog 2 & Soundtrack Pack includes Daisenryaku Weapon Catalog 2 and the Daisenryaku SSB 2 Soundtrack, letting you dive deeper into the game's world and setting.\n\nContents:\n- Daisenryaku - Weapon Catalog 2\n  A digital weapon catalog containing data for 192 weapons that appear in Daisenryaku SSB 2. View explanations and in-game stats for each weapon in one place.\n  The Japanese version also includes an all-new 28-page special feature created with the cooperation of the editorial team of Ikaros Publications' MILITARY CLASSICS, introducing Japanese and U.S. weapons—including the latest Japan Self-Defense Forces equipment—with photographs.\n(Weapons appearing in the previous title are included in \"\"Daisenryaku - Weapon Catalog.\"\")\n\n- Daisenryaku SSB 2 - Soundtrack\n  A soundtrack containing 16 BGM tracks used in Daisenryaku SSB 2.\n\n<Tracks>\n- Spirit '90\n- Wilderness\n- Signs of War\n- Close Call\n- All-Out Strike\n- Great Justice America\n- Hypothetical Enemy\n- Slave to Capitalism\n- Indomitable Spirit\n- Sculpted Physique\n- Price of Dominion\n- Iron Discipline\n- Pledged Resistance\n- Ready for Action\n- Glorious Victory\n- Price of Life",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750AA",
+        "ids": [
+            "04008D90254750AA"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Weapon Catalog 2 & Soundtrack Pack",
+        "nsuId": 70050000085320,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085321": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cef96aea97db4aed1bf02eb4447befa55ede2f8814c9bf2302d6b73257d4a2c3.jpg",
+        "category": null,
+        "description": "Adds the \"Test Ship Asuka\" to Daisenryaku SSB 2.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D9025475078",
+        "ids": [
+            "04008D9025475078"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Season Pass Bonus \"Asuka-class Test Ship\"",
+        "nsuId": 70050000085321,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085322": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7b58f8d5916343fc3e2d48ea8339757e9e80a44f9f6e6c39ca537e8ba3db6de1.jpg",
+        "category": null,
+        "description": "The Su-47 Berkut joins Daisenryaku SSB 2.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D902547506E",
+        "ids": [
+            "04008D902547506E"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Ultimate Bonus \"Su-47 Berkut\"",
+        "nsuId": 70050000085322,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085323": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fb435ddd972a79a62a9ede26905a68e48dc2ace37434458936b52776ca31fee4.jpg",
+        "category": null,
+        "description": "The Power-Up Kit is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes Campaign mode, where you carry over developed units and battle through all 30 maps, the additional Production Type \"\"Pakistan,\"\" additional BGM, and more.\n\nIn Campaign mode, choose a Production Type and develop your units while fighting through 5 operational zones. Clearing maps makes new weapons available for production, and you can carry your trained units into the next battlefield as you build up your forces.\n\nContents:\n- Campaign mode\n\n- Additional Production Type \"\"Pakistan\"\"\n\n- Additional Weapons\n  - Haider\n  - Al-Khalid\n  - Hamza Armored Vehicle\n  - SH-15 Wheeled 155mm SPH\n  - Fatah MLRS\n  - Alamgir\n  - Tughril-class Frigate\n  - Jinnah-class Frigate\n  - Hangor-class Submarine\n  - Guerrilla Infantry\n\n- Additional Maps\n  - Battle of Yashima\n  - Battle for Hokuriku\n  - Battle of Dannoura\n  - Battle for Tohoku\n  - Battle for Kyushu\n  - Battle for Hokkaido\n  - Battle for the Highlands\n  - Eastern Plains Battle\n  - Mountain Campaign\n  - Battle of the Strait\n  - Southern Seas Campaign\n  - Tengen Campaign\n  - War of Independence\n  - Mexican-American War\n  - Siege of Vicksburg\n  - Battle of the East Coast\n  - Cuban Missile Crisis\n  - Across the Bering Strait\n  - Far East II\n  - Signal Fires of Gyerim\n  - Talons and Fangs of Garuda\n  - Storm Clouds Over the Malacca Strait\n  - Crossroads of the Archipelago\n  - Mekong Twilight\n  - Battle for Citadel Albion\n  - Battle for Iron Heritage\n  - Battle of Hürtgen Forest\n  - Alpine Triangle\n  - Compass of Four Kings\n  - Rhineland Breakthrough\n\n- Additional BGM\n  - Markhor of the Cliff\n\n- Bonus (weapons usable in-game)\n  - Power-Up Kit Bonus: XB-70 Valkyrie",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750D2",
+        "ids": [
+            "04008D90254750D2"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Power-Up Kit",
+        "nsuId": 70050000085323,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085324": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9b2ff78048d8a95aaf8338ffff4c233c2e8814cea391fef7d9b2c78a6193e5e8.jpg",
+        "category": null,
+        "description": "The \"\"Australia\"\" Weapon, Map & BGM Pack is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes the additional Production Type \"\"Australia,\"\" additional maps, and additional BGM, while also adding new weapons to \"\"Australia\"\" and existing Production Types.\n\nContents:\n- Additional Production Type \"\"Australia\"\"\n\n- Additional Weapons\n  - Tiger ARH\n  - CH-47 Chinook\n  - AS21 Redback\n  - Bushmaster\n  - AS9 Huntsman SPH\n  - NASAMS\n  - SEA3000\n  - SSN-AUKUS\n  - Hobart-class DDG\n  - Anzac-class Frigate\n  - Hunter-class Frigate\n  - Canberra-class LHD\n  - Collins-class SS\n  - M1A2 SEP Abrams (Production Type: USA, Australia, Other)\n  - PrSM (Production Type: USA, UK, Australia)\n  - MADIS (Production Type: USA)\n  - 2S35 Koalitsiya-SV (Production Type: Russia)\n  - S-500 Prometey (Production Type: Russia)\n  - IRIS-T SLM (Production Type: Germany, Sweden)\n  - Type 127 Frigate (Production Type: Germany)\n  - Eitan Wheeled APC (Production Type: Israel)\n  - XQ-58A Valkyrie (Production Type: USA)\n  - S-70 Okhotnik (Production Type: Russia)\n\n- Additional Maps\n(Also added to Campaign Mode if you own the DLC \"\"Power-Up Kit\"\")\n  - Blue Mountains\n  - Frontier Wars\n  - Taranaki Mist\n  - Tropical Front\n  - Ironbottom Sound\n  - Hegemony of the Ocean\n\n- Additional BGM\n  - Kangaroo Punch",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750C8",
+        "ids": [
+            "04008D90254750C8"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"Australia\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085324,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085325": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b6c3e474cde9eb9e725af1546bc31eeced89c685a2f62253374cff1a52b4d69a.jpg",
+        "category": null,
+        "description": "The \"\"India\"\" Weapon, Map & BGM Pack is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes the additional Production Type \"\"India,\"\" additional maps, and additional BGM, while also adding new weapons to \"\"India\"\" and existing Production Types.\n\nContents:\n- Additional Production Type \"\"India\"\"\n\n- Additional Weapons\n  - HAL AMCA\n  - Tejas\n  - Mi-35\n  - HAL Prachand\n  - Zorawar\n  - Arjun\n  - Bhim 155mm SPH\n  - Prithvi\n  - Visakhapatnam-class DD\n  - Shivalik-class FF\n  - Talwar-class FF\n  - Kamorta-class Corvette\n  - Vikrant\n  - Jalashwa\n  - Arihant-class SSBN\n  - Kalvari-class SS\n  - Sakura-class Patrol Vessel (Production Type: Japan)\n  - Type 100 MBT (Production Type: China)\n  - Fujian (Production Type: China)\n  - Hai Kun-class Submarine (Production Type: Other)\n  - KF-21 Boramae (Production Type: South Korea)\n  - LAH-1 Mireuon (Production Type: South Korea)\n  - Choe Hyon-class DD (Production Type: North Korea)\n  - Type 25 SSM (Production Type: Japan)\n  - NMESIS (Production Type: USA)\n  - K-300P Bastion-P (Production Type: Russia)\n  - YJ-12B (Production Type: China)\n  - Hsiung Feng III (Production Type: Other)\n  - SSM-700K Haeseong (Production Type: South Korea)\n  - Padasuri-6 (Production Type: North Korea)\n  - Anti-Ship Missile (Production Type: Common)\n\n- Additional Maps\n(Also added to Campaign mode if you own the DLC \"\"Power-Up Kit\"\")\n  - Kurukshetra\n  - Tear of Ceylon\n  - Indus Watershed\n  - Impregnable Valley\n  - Sky Fortress\n  - Afterglow of Shambhala\n\n- Additional BGM\n  - Bengal Tiger",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750B4",
+        "ids": [
+            "04008D90254750B4"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"India\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085325,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085326": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/88f7338b904969fb06efd1889abf9080276b230b5c902152c2354acd79ee4ee6.jpg",
+        "category": null,
+        "description": "The Weapon Catalog 2 EX & Soundtrack EX Pack includes Daisenryaku Weapon Catalog 2 EX and the Daisenryaku SSB 2 Soundtrack EX, letting you dive deeper into the game's world and setting.\n\nContents:\n- Daisenryaku - Weapon Catalog 2 EX\n  A digital weapon catalog containing data for 170 weapons that appear in Daisenryaku SSB 2. View weapon descriptions and in-game stats for each weapon in one place.\n  *Weapons appearing in the previous title are included in \"\"Daisenryaku - Weapon Catalog,\"\" while the other weapons appearing in Daisenryaku SSB 2 are included in \"\"Daisenryaku - Weapon Catalog 2.\"\"\n\n- Daisenryaku SSB 2 - Soundtrack EX\n  A soundtrack containing 15 BGM tracks used in Daisenryaku SSB 2.\n\n<Tracks>\n- Union Force\n- Shadow Lion\n- Scandinavian Elk\n- Noblesse Oblige\n- Campaign\n- Last Shield\n- Great Army\n- Red Bear\n- Power Innovation\n- Smart Balancer\n- Hot Soul\n- Shining Glory\n- Markhor of the Cliff\n- Bengal Tiger\n- Kangaroo Punch",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750E6",
+        "ids": [
+            "04008D90254750E6"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Weapon Catalog 2 EX & Soundtrack EX Pack",
+        "nsuId": 70050000085326,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085327": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/54425ad5b97a05423bcdd68926764367ff9a83c36a035696041b362051f90307.jpg",
+        "category": null,
+        "description": "This content is a bonus included with Daisenryaku SSB 2 - Season Pass 2.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750DC",
+        "ids": [
+            "04008D90254750DC"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Season Pass 2 Bonus \"YF-23 Black Widow II\"",
+        "nsuId": 70050000085327,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085535": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b8ad14cb8d91f797b2daac25ee58cdf54d111c5869788eb3adff918b96404239.jpg",
+        "category": null,
+        "description": "Freshen up your look with the latest fashion in Clover Town!\n\nThis Outfit Bundle features 22 extra outfits as a bonus to use for customization in game.\n\nAll outfits can be used on either selectable character in-game.\n\n- Punk Rock Outfit (M & F Variants)\n\n- Tropical Resort Outfit (M & F Variants)\n\n- School Uniform (M & F Variants)\n\n- Camouflage Outfit (M & F Variants)\n\n- Strawberry Kimono\n\n- Dashing Vampire Suit\n\n- Midnight Bat Dress\n\n- Enchanted Genie Outfit\n\n- Gothic Lolita Dress\n\n- Vintage Aviator Outfit\n\n- Olive Plaid Dress\n\n- Emerald Plaid Outfit\n\n- Cute Floral Dress\n\n- Casual Rebel Outfit\n\n- Chic Sailor Dress\n\n- Outdoor Adventure Outfit\n\n- Everyday Casual Outfit",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040017E02A6F5001",
+        "ids": [
+            "040017E02A6F5001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Ova Magica - Outfit Bundle",
+        "nsuId": 70050000085535,
+        "numberOfPlayers": null,
+        "publisher": "Top Hat Studios",
+        "rating": 6,
+        "ratingContent": [
+            "Alcohol Reference",
+            "Crude Humor",
+            "Mild Fantasy Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     },
     "70070000000041": {
@@ -1148545,7 +1149329,7 @@
         "version": null
     },
     "70070000038712": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d96bdc454d1d9c2de5311aac07c40c18a47d4de27a2235d65b8e94ca9e614720.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/350ad829b9df5bb3d668ef79a716086c4a29f6274bfc67cda97a0064a3a846d0.jpg",
         "category": null,
         "description": "The Vault Edition includes:\n\n- Call of Duty®: Modern Warfare® 4\n- Hostile Alliance Operator Pack\n-- 4 Operator Skins: Price, Valeria, Ghost, Blix\n- Special Forces Operator Pack\n-- 4 Operator Skins representing the United Kingdom, Germany, France, and South Korea, each with voice packs in their local languages\n- Signature Weapon Collection\n-- 5 Signature Weapons\n- BlackCell (1 Season)*\n-- Includes: Battle Pass, 20 Tier Skips, 1,100 CP and more\n- DMZ Deployment Bonus\n-- Additional bonus content in DMZ\n- Hunter Killer Operator Skin\n- Gilded Pearl Camo Pack\n-- 2 Weapon Camos\n- Inner Circuit Weapon Blueprint\n\nWar erupts on the Korean Peninsula as North Korea launches a full-scale invasion that threatens to destabilize the world in Call of Duty®: Modern Warfare® 4.\n\nA young squad of South Korean soldiers fight to survive on the collapsing front lines, while half a world away a vengeful Captain Price wages a personal war from the shadows as he stays one step ahead of those hunting him. As Price’s off-book mission collides with the forces behind the invasion, the war spreads beyond anyone’s control.\n\nModern Warfare® 4 pushes the series into darker and more dangerous territory, where consequence and escalation bring long-running storylines to a powerful and emotional breaking point.",
         "developer": null,
@@ -1149112,7 +1149896,7 @@
         "version": null
     },
     "70070000038823": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cd5297ceff4255500c2e7f7b3099b481fb4fb5e56d109c1437c8f667ad6d77c2.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2b5183a5101958c52dbfc62bb165ca2d4c6d794518c2868aa515e50658880478.jpg",
         "category": null,
         "description": "War erupts on the Korean Peninsula as North Korea launches a full-scale invasion that threatens to destabilize the world in Call of Duty®: Modern Warfare® 4.\n\nA young squad of South Korean soldiers fight to survive on the collapsing front lines, while half a world away a vengeful Captain Price wages a personal war from the shadows as he stays one step ahead of those hunting him. As Price’s off-book mission collides with the forces behind the invasion, the war spreads beyond anyone’s control.\n\nModern Warfare® 4 pushes the series into darker and more dangerous territory, where consequence and escalation bring long-running storylines to a powerful and emotional breaking point.\n\n- Campaign drops players into trench warfare in Korea, close-quarters combat in New York, high-octane chases through Paris, SAS night raids in Mumbai, and city-wide assaults to reclaim occupied territory.\n- Multiplayer delivers grounded, precise combat where fluid movement, player choice, and greater control define every engagement.\n- In DMZ, players operate as an off-the-books asset behind enemy lines, where every extraction run into contested territory forces hard choices about which objectives to pursue, what to secure, and when to get out.",
         "developer": null,
@@ -1164126,7 +1164910,7 @@
     "70070000041738": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f0dd5d0fbf369b9d3548b64fcbf2f9a83b52fb3bd4a8ad2baa44757169b177eb.jpg",
         "category": null,
-        "description": "The Barbie™ Rewind - Decorator’s Bundle includes the full game and 3 new playset packs not included in the base game, plus the exclusive Play ‘N Prize Arcade pack. These new playset packs will let you customize the DreamHouse with even more furniture items. All four new DLC packs include:\n\nExclusive Playset Pack: Play ‘N Prize Arcade (Available Now):\nCosmic Pinball Machine\nCosmic Pinball Machine (b)\nCosmic Claw Machine\nCosmic Claw Machine (b)\nCosmic Claw Machine (c)\nCosmic Prize Counter\nCosmic Prize Counter (b)\nCosmic Stuffed Animal\nCosmic Stuffed Animal (b)\nCosmic Handheld Game\nCosmic Clock\nCosmic Clutch\nCosmic Clutch (b)\nCosmic Arcade Tokens\nCosmic Prize Capsule\nCosmic Prize Capsule (b)\n\nPlayset Pack 1: DreamHouse Classics (February 24, 2027)\nSkipper Dream Room\nBarbie Dream Kitchen-Dinette\nSurprise House\nGoin' Camping\nBarbie Beauty Center\nIconic outfits to display in the DreamHouse\n\nPlayset Pack 2: Superstar Pack (March 25, 2027)\nBarbie and the Rockers playsets\nBarbie and the Rockers Hot Rockin' Stage #1144\nBarbie and the Rockers Rockin' House Party #0803\nBarbie and the Rockers Vanity Set #7752\nBarbie and the Rockers Tour Bus #3721\nIce cream and snack playsets\nBarbie Ice Cream Shoppe #3653\nBarbie Ice Cream Maker #5323\nAssorted Home Furnishing - Approx. 25 pieces of interior furniture\nBarbie Decorator Play Pack #9315\nBarbie Cooking Center #9318\nBarbie Refrigerator #9317\nBarbie Beauty Bath #9320\nBarbie Beautiful Bed #9321\nBarbie Sofa #9323\nBarbie Room Accents #9316\nBarbie Dining Room Set #9324\nBarbie 2-in-1 Coffee Table and Chair\nMagic Moves Home Office\nOversized hair brush and perfume bottle\nPerfume Pretty Barbie\nPerfume Pretty Whitney\nPerfume Giving Ken\nIconic outfits to display in the DreamHouse\n\nPlayset Pack 3: Y2K Style Pack (April 22, 2027)\nAssorted Generation Girl My Room playsets (Mari, Nichelle, Barbie, Ana, Tori)\nSecret Messages Computer Center\nAssorted All-Around Home playsets\nJam 'n Glam Tour Bus\nFabulous Fountain Pool\nGlam Game Room\nIconic outfits to display in the DreamHouse",
+        "description": "The Barbie™ Rewind - Decorator’s Bundle includes the full game and 3 new playset packs not included in the base game, plus the exclusive Play 'N Prize™ Arcade pack. These new playset packs will let you customize the DreamHouse with even more furniture items. All four new DLC packs include:\n\nExclusive Playset Pack: Play 'N Prize™ Arcade (Available Now):\n- Cosmic Pinball Machine\n- Cosmic Pinball Machine (b)\n- Cosmic Claw Machine\n- Cosmic Claw Machine (b)\n- Cosmic Claw Machine (c)\n- Cosmic Prize Counter\n- Cosmic Prize Counter (b)\n- Cosmic Stuffed Animal\n- Cosmic Stuffed Animal (b)\n- Cosmic Handheld Game\n- Cosmic Clock\n- Cosmic Clutch\n- Cosmic Clutch (b)\n- Cosmic Arcade Tokens\n- Cosmic Prize Capsule\n- Cosmic Prize Capsule (b)\n\nPlayset Pack 1: DreamHouse Classics (February 24, 2027)\n- Skipper Dream Room\n- Barbie Dream Kitchen-Dinette\n- Surprise House\n- Goin' Camping\n- Barbie Beauty Center\n- Iconic outfits to display in the DreamHouse\n\nPlayset Pack 2: Superstar Pack (March 25, 2027)\n- Barbie and the Rockers playsets\n- Barbie and the Rockers Hot Rockin' Stage\n- Barbie and the Rockers Rockin' House Party\n- Barbie and the Rockers Vanity Set\n- Barbie and the Rockers Tour Bus\n- Barbie Ice Cream Shoppe\n- Barbie Ice Cream Maker\n- Assorted Home Furnishing - Approx. 25 pieces of interior furniture\n- Barbie Decorator Play Pack\n- Barbie Cooking Center\n- Barbie Refrigerator\n- Barbie Beauty Bath\n- Barbie Beautiful Bed\n- Barbie Sofa\n- Barbie Room Accents\n- Barbie Dining Room Set\n- Barbie 2-in-1 Coffee Table and Chair\n- Magic Moves Home Office\n- Oversized hair brush and perfume bottle\n- Perfume Pretty Barbie\n- Perfume Pretty Whitney\n- Perfume Giving Ken\n- Iconic outfits to display in the DreamHouse\n\nPlayset Pack 3: Y2K Style Pack (April 22, 2027)\n- Assorted Generation Girl My Room playsets (Mari, Nichelle, Barbie, Ana, Tori)\n- Secret Messages Computer Center\n- Assorted All-Around Home playsets\n- Jam 'n Glam Tour Bus\n- Fabulous Fountain Pool\n- Glam Game Room\n- Iconic outfits to display in the DreamHouse",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -1164627,8 +1165411,8 @@
         "ratingContent": [
             "Crude Humor",
             "Fantasy Violence",
-            "Mild Blood",
-            "Mild Language"
+            "Language",
+            "Mild Blood"
         ],
         "region": null,
         "releaseDate": 20261119,
@@ -1165019,6 +1165803,42 @@
             "https://img-eshop.cdn.nintendo.net/i/3d87a792612376f02126d503f2b70d2cc6ce7a9920bb2eb9b1484e5c1b546dbc.jpg"
         ],
         "size": 1608515584,
+        "version": null
+    },
+    "70070000041937": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c862edc7a6c699d006a3b4c0971164e575a482679ca2e8a58fe663b31f1fdd79.jpg",
+        "category": null,
+        "description": "Get the complete Supermarket Simulator experience with the DLC Bundle. This bundle includes all available DLCs, expanding your store with new systems, products, and gameplay mechanic, all in one package.\n\nThis bundle includes:\nIce Cream DLC\nBakery DLC\nClothing DLC\nVending Machine DLC\nElectronics DLC\nEveryday Essentials DLC\nHardware DLC",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Supermarket Simulator - Fully Stocked Edition",
+        "nsuId": 70070000041937,
+        "numberOfPlayers": null,
+        "publisher": "Silver Lining Interactive",
+        "rating": 10,
+        "ratingContent": [
+            "Alcohol Reference",
+            "Mild Violence",
+            "Users Interact"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/84ecfda5f1d061d6fff403e0f4ef349277baa0de549e5b83c0be726b38f2e979.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/649560894471c30d049813115abd847c7c627b0f5a1e29ccffe88f0a5d24d948.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/75db89e7901b705dd3ed258a992e12644ac1addc666af8894fbba31855549519.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5b94afeba82942875f89d1abecd43f6be2f43e249c780175d8953eca19b6fe3b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6907cdc76c34eb39b4a6bf43f6634d0596037844fe48888a659101a704536fa6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/86d7dbec3e408824f65e228ff0ab217f8712b2e57ecaff77475984edcc64581a.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70070000041960": {
@@ -1165450,6 +1166270,60 @@
             "https://img-eshop.cdn.nintendo.net/i/7729378da60992e2f0e322b2147984ba80e85295a28176e47502e810938af4b0.jpg"
         ],
         "size": 1735393280,
+        "version": null
+    },
+    "70070000042396": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6009a0e219e38d50f2d7ee974e291b8b320acaa2ebba7d165991b83a4a32a7e8.jpg",
+        "category": null,
+        "description": "The Power-Up Edition is a bundle containing the Daisenryaku SSB 2 base game, the separately sold DLC \"\"Power-Up Kit,\"\" and the Power-Up Kit bonus weapon.\n\nThe \"\"Power-Up Kit\"\" includes Campaign Mode, where you carry over trained units and battle through all 30 maps, as well as the additional Production Type \"\"Pakistan\"\" and more. Develop your units and expand the weapons you can produce as you fight through 5 operational zones.\n\nFor details on the maps, weapons, and other content included in the DLC \"\"Power-Up Kit,\"\" see the DLC's product page.\n\nContents:\n- Base Game\n  - Daisenryaku SSB 2\n- DLC \"\"Power-Up Kit\"\"\n  - Campaign mode\n  - Additional Production Type: Pakistan\n  - 30 Additional Maps\n  - 10 Additional Weapons\n  - 1 Additional BGM Track\n- Bonus (weapons usable in-game)\n  - Power-Up Kit Bonus: XB-70 Valkyrie",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "A Conviction Called Strategy",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 Power-Up Edition",
+        "nsuId": 70070000042396,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70070000042495": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8a8cbe69b31e565de6f0546183e838a9e96531b4f5ddb04914431a5db1e91fd6.jpg",
+        "category": null,
+        "description": "The Ultimate EX Edition is a content-rich bundle that brings together the Daisenryaku SSB 2 base game, separately sold Season 1 and Season 2 downloadable content, digital content, and various bonus weapons.\n\nIn addition to the Additional Production Type Season Pass and Season Pass 2, it also includes the Weapon Catalog 2 & Soundtrack Pack and Weapon Catalog 2 EX & Soundtrack EX Pack. Enjoy new Production Types, weapons, and maps while exploring the world of Daisenryaku SSB 2 even more deeply through weapon data and BGM.\n\nFor details on each DLC and digital content item, see the respective product pages.\n\nContents:\n- Base Game\n  - Daisenryaku SSB 2\n- Daisenryaku SSB 2 - Additional Production Type Season Pass (Season Pass 1)\n  - DLC \"\"UK\"\" Weapon, Map & BGM Pack\n  3 additional maps / 25 additional weapons / 1 additional BGM track\n  - DLC \"\"Iran\"\" Weapon, Map & BGM Pack\n  3 additional maps / 18 additional weapons / 1 additional BGM track\n  - DLC \"\"Sweden\"\" Weapon, Map & BGM Pack\n  3 additional maps / 18 additional weapons / 1 additional BGM track\n  - DLC \"\"France\"\" Weapon, Map & BGM Pack\n  3 additional maps / 26 additional weapons / 1 additional BGM track\n- Daisenryaku SSB 2 - Season Pass 2\n  - DLC \"\"Power-Up Kit\"\"\n  30 additional maps / 10 additional weapons / 1 additional BGM track\n  - DLC \"\"Australia\"\" Weapon, Map & BGM Pack\n  6 additional maps / 23 additional weapons / 1 additional BGM track\n  - DLC \"\"India\"\" Weapon, Map & BGM Pack\n  6 additional maps / 31 additional weapons / 1 additional BGM track\n- Daisenryaku SSB 2 - Weapon Catalog 2 & Soundtrack Pack\n  - Daisenryaku Weapon Catalog 2\n  - Soundtrack\n- Daisenryaku SSB 2 - Weapon Catalog 2 EX & Soundtrack EX Pack\n  - Daisenryaku Weapon Catalog 2 EX\n  - Soundtrack EX\n- Bonus (weapons usable in-game)\n  - Season Pass 1 Bonus: Test Ship Asuka\n  - Season Pass 2 Bonus: YF-23 Black Widow II\n  - Power-Up Kit Bonus: XB-70 Valkyrie\n  - Ultimate EX Edition Bonus: Su-47 Berkut",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "A Conviction Called Strategy",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 Ultimate EX Edition",
+        "nsuId": 70070000042495,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 10,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     }
 }

@@ -603031,6 +603031,49 @@
         "size": 251658240,
         "version": null
     },
+    "70010000114055": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9fd7f1e04700a7840b1d4ff27fe3b584bff903578969b4485a6d9b383808e76c.jpg",
+        "category": [
+            "ロールプレイング"
+        ],
+        "description": "※このソフトは、Nintendo Switch™ 2 専用です。Nintendo Switch™ では使用できませんので、ご注意ください。\n\n1995年に日本でミリオンセラーを記録した『ロマンシング サ・ガ３』が、フルリメイクでよみがえります。\nシリーズファンはもちろん、初めてプレイする方でも楽しめる作品となっています。\n\n■ストーリー\n…死食…\n300年に一度訪れる災厄は、\nその年に生まれた命を奪い尽くす。\nただ一人、'宿命の子'をのぞいて。\n\n先の死食から十数年後、ロアーヌ侯国で反乱が勃発する。\n侯国の姫モニカと偶然出会った仲間たちにより、\n反乱を収めることに成功するが、そこで新たな陰謀が発覚する。\n\nかつて世界を蹂躙した魔王の配下'四魔貴族'が、\nアビスゲートを開こうとしている…。\n\n世界の崩壊を防ぐため、\n宿命に導かれた8人の旅が始まる。\n\n■キャラクター\n8人の主人公から1人を選んで冒険を開始します。\n\n・ユリアン - 熱い正義感を持つシノンの村の若者。\n・トーマス - 名家ベント家の血を引く青年。\n・ミカエル - ロアーヌ侯国を治める若き領主。\n・ハリード - トルネードの名で知られる傭兵。\n・サラ - シノンの村の引っ込み思案な少女。\n・エレン - シノンの村の勝気な女性。サラの姉。\n・モニカ - ロアーヌ侯国の姫君。\n・カタリナ - ロアーヌ侯家に仕える貴族の女性。\n\nさらに、さまざまな職業や種族の仲間たちが登場。\n20人を超えるキャラクターたちとの出会いが待っています。\n\n■グラフィック\nオリジナル版の小林智美氏のイラストとドット絵の魅力を受け継ぎながら、あんべよしろう氏がキャラクターを再デザイン。\n街、ダンジョンなどのフィールドも3Dで再構築しています。\n\n■フリーシナリオ\nどの物語から始めるのか、どの順番で四魔貴族に挑むのか。\nプレイヤーの選択によって冒険の形は変化します。\n自由な探索と選択が生み出す、自分だけの物語を体験してください。\n\n■バトル、成長システム\nバトル中に新たな技を会得する「閃き」や様々な効果をもたらす「陣形」はそのままに、キャラクターが順番に行動するタイムラインバトルを採用し、仲間と協力する「連携技」が戦いをさらに熱く盛り上げます。\n\n■難易度\nカジュアル、ノーマル、オリジナルの3つの難易度から選べます。\nカジュアルは物語を中心に楽しみたい方、ノーマルはRPGに慣れている方、オリジナルは原作準拠の歯ごたえのあるバトルを楽しみたい方向けです。\n\n■音楽・ボイス\n原作の音楽を手掛けた伊藤賢治氏が、本作でも楽曲アレンジを指揮。\nオプションでは、アレンジ版BGMとオリジナル版BGMを切り替えることができます。\nまた、イベントシーンは本作のために新規収録されたフルボイスで描かれます。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "8人の主人公から1人を選び、\n\"宿命の子\"を巡る運命に挑むコマンドRPG。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de"
+        ],
+        "name": "ロマンシング サガ3 デスティニーユナイテッド",
+        "nsuId": 70010000114055,
+        "numberOfPlayers": 1,
+        "publisher": "スクウェア・エニックス",
+        "rating": 15,
+        "ratingContent": [
+            "セクシャル",
+            "暴力"
+        ],
+        "region": null,
+        "releaseDate": 20270204,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3a91b2f382bf8a141ae9edaaef27073af829951d54a1f046a9b28ae0120a321c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/38e61464f32ea73da24b5fd97e1f6287379842d806c5e7fefbb4fb47d61813d1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/849ac4c99b1546980fd3977b7419827b6f9726e79c2f03f2dcefca740867bd8d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dfb7b942cac4a9e44e2fad1189671139ea53ea28563d15029e6a9e8f529ae95c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/715cb29ca185a9d11d738e7db5a8b95d98564a5cf4cdcc211341523545d096f2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5f7b11e2a3886efe0de6cdbf8880ac73216e4d304e2fb4a4961edb36f86d18c7.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000114059": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/87160e28d1dc4297ef9dc8aaf572941918e12bf8f3e6badc0b683211de48bb1a.jpg",
         "category": [
@@ -618729,12 +618772,12 @@
         "releaseDate": 20261119,
         "rightsId": null,
         "screenshots": [
-            "https://img-eshop.cdn.nintendo.net/i/5f6303bee9a3d5c378bf049458c12ef056317485c62f264f8e459ecb34545df4.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/b0a87fb34e1c9ccc3c4c2c103313e354911844fa0d6beb2fc43f5dfb16871477.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/2e8277e2425ebb715ac09ab8a13c96fbe31e414cceb5561364882d003f4a45b7.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/ee0aa2a1a39c6768a89aa98bac0e274079991ba3952f6b9dc0ea97999668376f.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/8c99879367ec637b40cb02971d343370572914e3ba8f34cb825f61c14d76dddd.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/b0a73740beefff1c6efdd929ee3343c2b737cf496618829775c000aefb3c88fb.jpg"
+            "https://img-eshop.cdn.nintendo.net/i/1af52dd7a54c135c97eb4cd8262365008d48011572c3e45d580bc150d52a0911.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/062dbb75f61eb139690323970d3e1f01ef1e6d12f6ff3d332884377ef4151e02.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/89ecf570723f981074054f3414b6288ce472d004cce186af8775b0a2effb7f2a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c082f10f8230480d61b0a86488e37eea1820574833b470b207f9aca48bfe85be.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d7bdcf472541ad70f19a42ce9211d6149ba32377f57cef7abc296cdcd326bd40.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/446f3e6c65e8d3fb9cb1b41135f890ad8c0a9779863bcee438314678604a3a83.jpg"
         ],
         "size": 0,
         "version": null
@@ -620382,7 +620425,7 @@
         "name": "The Witch's Bakery",
         "nsuId": 70010000117767,
         "numberOfPlayers": 1,
-        "publisher": "Silver Lining",
+        "publisher": "Silver Lining Interactive",
         "rating": 12,
         "ratingContent": [
             "性的ほのめかし",
@@ -640336,6 +640379,42 @@
             "https://img-eshop.cdn.nintendo.net/i/a1f942511c28dc1a16c878a8e2b3fa2c4663092d309ca41840137f20e01730bb.jpg"
         ],
         "size": 332398592,
+        "version": null
+    },
+    "70010000121768": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5a5256a8e59a66bbdd6d658c8c2f7ec43859f5b4dff06161b36da3bfe1923468.jpg",
+        "category": [
+            "パズル"
+        ],
+        "description": "※ゲーム本編は国内版のみの収録となります。ゲーム中のテキストは日本語のみ対応しております。\n\n「めざせ！戦球王」は、1996年にセイブ開発から32ビットの家庭用ゲーム機向けに発売されました。\n本作は、画面上から落ちてくる同じ種類の「色玉」を、4つ以上つなげて消していくパズルゲームです。\n\n操作は簡単、誰にでも大連鎖の快感が味わえます。\n自分の実力を見るのに最適な腕前判定モードも！\n\n「戦球大会」に出場する個性的なキャラクターたちとの戦いを勝ち抜き、みごと「戦球王」となりましょう！\n\n「コンソールアーカイブス（コンアカ）」シリーズは、様々な家庭用ゲーム機でリリースされた名作を忠実に再現し、\nNintendo Switch™ 2 等で気軽に楽しめることをコンセプトに開発しています。\nボタンや画面のカスタマイズやどこでもセーブ＆ロードといった便利な機能も充実しています。\n当時遊んだ人も、初めて触れる人も、コンソールゲームの歴史を盛り上げた名作たちをどうぞお楽しみください！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/9fc67a1ec2b72f1b25de2838d6edd0350aa638fbfe6584c3d21bf0944456355a.jpg",
+        "id": "04008B5027A3A000",
+        "intro": "2種類のゲームモードと\n対戦モードで楽しさ3倍！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja"
+        ],
+        "name": "コンソールアーカイブス めざせ！戦球王",
+        "nsuId": 70010000121768,
+        "numberOfPlayers": 2,
+        "publisher": "ハムスター",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a810187d48aa3d2d493a395a707d365abcbe42f02f95090330c8d5bb1a83b4ac.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/69e4187d387654bfe2de2627e88af5815b0af3529bbe078f944bef21ccfa9f4a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/df7485331889e028f5599bbd6b9cbef5d34369d63e9d320bd8d35daba745a924.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f6b5ac2ef09bb8f05f73bd89831582422dc08900c39bd9653a1f77640d3fd901.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/713093b536c2f98629716c38e6f58e2a7c86dc6ffd5a018fdcdcc09a88169da2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6a5864b5b8aa79391048743f0b9d08f06558ec49c9acca23f9dc13701941b04f.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000121775": {
@@ -665741,9 +665820,9 @@
         "nsuId": 70010000127401,
         "numberOfPlayers": 1,
         "publisher": "Akupara Games",
-        "rating": 7,
+        "rating": 12,
         "ratingContent": [
-            "暴力 (軽度)"
+            "ののしり言葉 (軽度)"
         ],
         "region": null,
         "releaseDate": 20261015,
@@ -666338,6 +666417,56 @@
         "size": 3363831808,
         "version": null
     },
+    "70010000127596": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/354f993cd80441238da5c43cefee5005017594a3ea39ae64c39bd2db53ff57c7.jpg",
+        "category": [
+            "シューティング",
+            "アクション"
+        ],
+        "description": "『Warhammer 40,000: Boltgun』のラストから直接続く本作では、『ウォーハンマー40,000』の重厚でダークな世界観とスピード感のある一人称シューターが見事に融合した、分岐のあるシングルプレイキャンペーンが新天地にて展開される。\n\n新たな戦士\n\n固有のアビリティ、武器とプレイスタイルを持った、二人のプレイヤーキャラクターから選んで戦え。\n\n異端者の浄化活動に定評のある、屈強な後守古参（スターンガード・ベテラン）のマルム・カエドとして容赦なく戦場を制圧せよ。もしくは、素早く器用なバトルシスターのナイラ・ベイラスとなって戦況を支配し、全ての敵を灰燼に帰すのだ。\n\n新たな世界を探索せよ\n\nこれまで見たことのないような世界へ赴き、潜む敵を滅ぼせ。巨大なハイヴシティの高層部からマングローブの生い茂る難攻不落の湿地帯など、場所ごとに異なる困難を乗り越えて任務を遂行せよ。\n\n流血アクション満載の戦闘\n\n『Warhammer 40,000: Boltgun』の激しい戦闘は健在だ。超強力なスペースマリーンの武器を手に、名誉ある戦いへ突撃せよ。チェーンソードで切り刻むもよし、ショットガンで木っ端微塵にしてもよし！\n\nいまだかつてない敵\n\n強くなったのはこちらの兵器だけではない、敵も同様だ！血を求めて突撃してくる狂暴なブラッドレターや悪魔のようなジャガーノートは、誰にも止められない脅威となるだろう！\n\n特徴\n\n二人の主人公 - 屈強なマルム・カエドか百戦錬磨のナイラ・ベイラス、どちらも独自のプレイスタイルを持つ。\n激戦のFPS - スピード全開の戦闘で敵を滅ぼせ！\n分岐式の物語 - 固有のステージが用意された分岐式のキャンペーンで己の道を選べ。\n新たな敵 - 様々な派閥からなる未知なる敵と対面せよ。\n新たな武器 - 破壊力抜群の武器で、容赦なく襲ってくる異端者どもを殲滅せよ。\n新たな場所 - 多種多様な惑星とバイオームを探索せよ。\nナビゲーションガイド - 常に戦場の中心に立てる、便利なナビゲーションガイドを用意。\nその他にも盛りだくさん！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/901e160850ef7a969c08e63272d946f79d6b8f0aa4369769bf21be641dbd55f2.jpg",
+        "id": "0400A7F02896C000",
+        "intro": "レトロFPS『Warhammer 40,000: Boltgun』の続編である『Warhammer 40,000: Boltgun 2』は暴力的でスピーディなゲームプレイが特徴だ。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Warhammer 40,000: Boltgun 2",
+        "nsuId": 70010000127596,
+        "numberOfPlayers": 1,
+        "publisher": "Devolver Digital",
+        "rating": 18,
+        "ratingContent": [
+            "暴力"
+        ],
+        "region": null,
+        "releaseDate": 20261120,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7502424ee69cd09a395f7d42d2754e91e66ba2c72fcbb50fc79cafe7eccb282a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e9a711a15e62307df4a8f0ad3930b36a555ba5c494394e5cbb9b65a58dfcb07f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/807320bf9a8b689c8562c6b84e48f6ce444e4fc09f03c276f8791f922ddd3288.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e2d264027eb90128930bc1419ca1f3b0b406114942c3b6af0dbc0848692a5487.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d055f566e131a5682892825ca1f6c30a3c6eba0a8e4aad743174fa0aa5904e5e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2a1c40cb45aed149ad951a9ef3176c80ba1ce57f6a2148842f1c25020dd2d7fe.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000127601": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3cd1b3127cbd735b661b60b165d7d6836d1b59e22d6e3de58d89ed11aa91a73b.jpg",
         "category": [
@@ -666430,6 +666559,49 @@
             "https://img-eshop.cdn.nintendo.net/i/a6c0694ea5477bf725eae611a11d0447e6611116e9df571535c91f1c48c41dbe.jpg"
         ],
         "size": 428867584,
+        "version": null
+    },
+    "70010000127694": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6657bcbbf696ce61331991a2d9b5b4cba8476afa58c9890671f2a4a759d8f750.jpg",
+        "category": [
+            "シミュレーション",
+            "ロールプレイング"
+        ],
+        "description": "ライバルと戦って、目指すは最高の料理店！やりましょう、シェフ！\n\nのんびりとした町、クーロニク（KuloNiku）で、かつて人気店だったミートボールレストランを祖母から引き継いだあなた。町の人々からの無茶振りを聞いて、美味しい料理をお出しして、引き継いだお店の名声を取り戻しましょう。\n\nでも気をつけて。高圧的でロックスターなシェフのステラが経営する、この町一番の人気店「Souper Starz」が手強い競合店として立ちはだかります。\n\n- 切る、煮る、揚げる、炙る、味付け、焼く、薄く切る、串に刺す…まだまだある調理法は、実際に料理をしているかのように気持ちがよくて、お腹が空いちゃう操作感。\n- 「もうちょっとニンニクが欲しいな…」「塩をちょい足し！」どうぞどうぞ。シェフはあなた！お客さんの舌を満足させる最高の料理をたくさん見つけて、嬉しいチップをどんどん稼ぎましょう！\n- 期間限定のスペシャルフェス！見事クーポンをゲットしたら、特別アイテムと引き換えましょう！\n\n- クーロニクで一番美味しいレストランの称号を狙うライバルのシェフたち。勝負を決める場はただひとつ、ミートボール・ブロール(Meatball Brawls)です！\n- スリル満点の料理対決は1対1で行われ、審査員たちを唸らせた方が勝ち。ですが、ただのスピード勝負ではありません。戦略や独創性、そして段取りの良さがカギを握ります。\n- その場でされる審査員や生放送の視聴者からのリクエストに応えられたら、スコアが上がるミニゲームも！\n\n- 道具も具材も新鮮なものを！新しい道具と調理台のアンロック、質の高い食材の購入、新作レシピの発見を通して、メニューは常に心躍るものにしましょう。\n- いろんなスタイルがある楽しい装飾で、あなた好みのレストランを作れます。装飾は外観を変えるだけではありません。中には、プレイ中に効果が発動し、お客さんをあっと言わせるアイテムも。\n\n- クローニクに登場する個性豊かなキャラクターたち。フレンドまたはライバル（もしくは両方？？）は、たくさんのストーリーを織りなします。\n- 仲間との親密度を上げて、行きつけの場所や、手書きイラスト、楽しいデコレーションをアンロック！\n- 過去に隠された驚きの事実とは？おばあちゃんが切り盛りしてきたお店を守って、お店のみんなと一緒にトップの座を掴みましょう！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8c229046ee3d450480ddd9b52b2a33dd7737da9af3df6d2d14c3c4b2c38c1e79.jpg",
+        "id": "04001640289CE000",
+        "intro": "切って煮て揚げて炙って、味付けて焼いて薄く切って串に刺して。気持ちよく調理ができる、クッキングゲーム！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "de",
+            "zh-Hans",
+            "zh-Hant",
+            "th"
+        ],
+        "name": "KuloNiku: Bowl Up!",
+        "nsuId": 70010000127694,
+        "numberOfPlayers": 1,
+        "publisher": "Raw Fury",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/133f2d178ae7ac09183fa8176a05a5ea4b75d12932bbe80486033988361fda52.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c3c2a67d1aa67bdc5ed5f17141b87054ce9aee814d6c7e5569be2ef9c025a64f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/99d69a535499365591e9dc79012e948a6c64048543c03ad3de68d35d62e638e0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b4ff206e92c42c650fc0d7b385829fdd0783ced58489bdac7e376fb74640c16c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8bc4098b9c68c0a9b560a5743c6c7d74cf3fa0d2c8a9f0786646011fde2a6ffd.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000127705": {
@@ -675122,7 +675294,7 @@
         "name": "Supermarket Simulator",
         "nsuId": 70010000130095,
         "numberOfPlayers": 1,
-        "publisher": "Silver Lining",
+        "publisher": "Silver Lining Interactive",
         "rating": 12,
         "ratingContent": [
             "軽い暴力"
@@ -682293,6 +682465,56 @@
         "size": 3285188608,
         "version": null
     },
+    "70010000132276": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/23c7593019b44b1bf0864a1a0debef8e620db59218289664ad57bd2ff6f236c0.jpg",
+        "category": [
+            "アクション",
+            "アドベンチャー",
+            "その他"
+        ],
+        "description": "2021年に絶賛を博したメトロイドヴァニア風のアクションアドベンチャーの続編「GRIME II」で、ありとあらゆる形を盗め。あなたはフォームレス。それは芸術の模倣者であり、生き物を吸収して、その形をモールドとして召喚する力を操る者。\n\n舞台となるのは、「GRIME」世界の新たな謎に満ちた土地。そこでは、危険と驚異があなたを待っている。召喚したモールドと周囲の物を組み合わせて、強力な敵やボスを打ち倒し、多彩な文化とキャラクターに満ちた世界の深みを探検しよう。\n\nいろいろなアビリティ、武器、モールドの召喚を使いこなすことで、自分だけのプレイスタイルを構築することも可能。敵の姿を召喚して戦闘を有利に進め、世界に隠された秘密を暴くためにも、敵がどのようにして造られたかを学ぼう。\n\n特長\n\nモールド - 倒した敵を吸収することで得られるモールドは、特殊攻撃を使うための道具。\nモールドを使って敵を投げ、炎を飛ばし、スタンさせ、召喚しよう。\n\n環境を利用した戦闘 - どこに行こうともマップには道具が満ちており、近くの敵にダメージを与えたり、敵から距離を取ったりできる。敵もそれを利用してくるから注意しよう！\n\nパリィとグラスプ - 触手を使えば、敵の攻撃をパリィすることも、グラスプして吸収することも、敵を引き寄せて形を調べることもできる。\n\n生きた世界 - 描かれた釘や巨大な花瓶でできた驚きの世界を探検しよう。各地には独自の文明と文化が花開いており、個性的なキャラクターたちが生きている。\n\n30種以上の武器、20種以上の防具、40種以上のアビリティを使いこなして、自分だけのプレイスタイルを構築しよう。\n\n本作にはNintendo Switch™版もございます。本作とセーブデータの互換性、また追加コンテンツの互換性はございません。\n重複購入や誤購入にご注意ください。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/9becddf8a3aa25908f7630e5b7a3678b9ad98159f6e09831d22b254c35846576.jpg",
+        "id": "040082F02954A000",
+        "intro": "ありとあらゆる形を盗め",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "GRIME II",
+        "nsuId": 70010000132276,
+        "numberOfPlayers": 1,
+        "publisher": "Kwalee",
+        "rating": 12,
+        "ratingContent": [
+            "軽い暴力",
+            "ののしり言葉 (軽度)"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9b34a88a026851a9636263cce2a8f0c2a648cdf81a41f92dbccf8e1f7fb10197.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8217eb9395aceb65be59fa0f81fbe543d113e17eb4599975b0e10861cf1b4a2c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/309c12df09c7b71cc03a7d36b1f0c047345c7cfc659fd00899918d128e0ccfbe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/65598468e7073545aee9998730843ca9db1de5991b25b2be6dd6bffad52d0619.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a186d2a09445b3183d72b0e0853788e9663cf156847cba2f82a2848bd3818a1a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1d28c863475b428c35bd736299e24cffe7fbf8838f10fb7d8fef6448a01115b7.jpg"
+        ],
+        "size": 8388608000,
+        "version": null
+    },
     "70010000132305": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8a4518ce8e1a056f41ac97f66a542f68a5faa9b3e12b7ba8307d74edee9da202.jpg",
         "category": [
@@ -682429,6 +682651,54 @@
             "https://img-eshop.cdn.nintendo.net/i/f9d0eaabcbd9abbf1fade59017e3188c2288aed8e0ba1e4b286bc5cd91b7ec76.jpg"
         ],
         "size": 74448896,
+        "version": null
+    },
+    "70010000132365": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c8acd015ef3dbe6c1cdf335cfc874522d0ac7da7d472888346a430b0d1daa977.jpg",
+        "category": [
+            "パズル",
+            "ストラテジー",
+            "トレーニング",
+            "パーティー"
+        ],
+        "description": "ピクロスSシリーズ9作品から1020問を厳選収録！\n\nシリーズを初めて遊ぶ方でも楽しめるよう、問題はイージー・ノーマル・ハードの3段階の難易度で構成。自分のレベルに合わせて気軽に挑戦できます。\n\nピクロスSシリーズでおなじみの「ピクロス」「メガピクロス」「カラーピクロス」「クリップピクロス」の4モードに加え、大盤面のピクロス「エクストラ」を収録しています。\n\n問題数は「ピクロス」450問、「メガピクロス」450問、「カラーピクロス」90問、「クリップピクロス」15問、「エクストラ」15問。\n\nさらにシリーズ経験者に向けた特典として、「ピクロスS」から「ピクロスS9」までのプレイデータと連動し、本作のために描き下ろされた特別な高難度ボーナス問題40問が開放されます。\n※プレイデータがない場合、ボーナス問題は遊べません\n\nパズル中のBGMは、歴代シリーズの楽曲から自由に選択できます。\n「サウンドプレイヤー」では、お気に入りの楽曲をいつでも聴くことができます。\n\nタッチスクリーンやJoy-Con™ 2 (R) のマウス操作に対応。\nボタン操作では最大4人までの同時プレイが可能です。\n直感的かつ快適な操作で、自分に合ったプレイスタイルで遊べます。\n\n『ピクロス』は、数字をヒントにイラストを完成させる「ピクチャークロスワードパズルゲーム」です。\nシンプルで分かりやすいルールで、誰でも手軽に楽しめます。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e116b23b518e904564095bb7b55639e199edee5b06a88ff0067bde5c3c8990e7.jpg",
+        "id": "0400028029572000",
+        "intro": "Nintendo Switch™ のピクロス™ Sシリーズ9作品の集大成！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "ピクロスS CLIMAX",
+        "nsuId": 70010000132365,
+        "numberOfPlayers": 4,
+        "publisher": "ジュピター",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/6953ffc9ddf45c2a847d3eac98b97ca71b6b3adb14c95eb0f3b4464e00d7d8a9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9f15f8fe24b32a8a8ccbc3df17032a5e508fae9cf6c46c9d9923f136c875f848.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2c503eeca3a69b8ee56bf156f78fc37941c9b90e6eca1d507854726717c16d5e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eaa40125b00ce75564b916685f21671221d7b60d1f96f6f2621236fb3114431c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/19da7b551700e24dc4e138873c91da647eccbde833254abf66bdff9faac84d4d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0c043f43dcf2444dbbb1a4f740336349d51b43d0afd15e37be5dac4920dd8eda.jpg"
+        ],
+        "size": 639631360,
         "version": null
     },
     "70010000132388": {
@@ -684379,6 +684649,48 @@
             "https://img-eshop.cdn.nintendo.net/i/c982e91f02ac477e12210a8516d13cdd831c07a2728d9b7892d25453cbd4cc57.jpg",
             "https://img-eshop.cdn.nintendo.net/i/c4862a923094fd2e6ad03d68dd92ed3dfae485d607c18e52d04a152896d15877.jpg",
             "https://img-eshop.cdn.nintendo.net/i/b735910c9e72039bcdebc8424041868d98f0dc1b59f2693cc31fc1045d3b2ab8.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70010000132949": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dbb276d19714584e510facf6892c970adcbd03cb2aa4fce61a54776f44ba6855.jpg",
+        "category": [
+            "アーケード",
+            "アクション"
+        ],
+        "description": "「レインボーアイランド」は1987年にタイトーから発売されたアクションゲームです。\n「バブルボブル」の続編で、人間の姿にもどったバビーとボビーが虹の魔法を身に着けて、暗黒大魔王に捕まった村人を救うためレインボーアイランドを旅します。\n虹は敵を攻撃したり、ジャンプで踏み台にしたりと様々な使い道があります。\n難易度変更などが施されたバージョンアップ版である「レインボーアイランド EXTRA」も収録されています。\n\n「アーケードアーカイブス」シリーズは、アーケードゲームの名作を忠実に再現することをコンセプトに開発をしています。ゲームの難易度や画面などの設定機能や、巻き戻し、連射、複数のセーブスロットなど便利な機能も実装されています。またオンラインランキングで世界中のプレイヤーとスコアを競ったりすることもできます。\n「アーケードアーカイブス2」には、「アーケードアーカイブス」に収録されている「オリジナルモード」、「ハイスコアモード」、「キャラバンモード」に加え、「タイムアタックモード」が新しいモードとして追加されています。「タイムアタックモード」は、ゲームをクリアするまでの時間を競います。獲得したスコアは関係なく、いかに早くゲームをクリアするかを競うモードです。\n\n一時代を築いたアーケードゲームの名作を、「アーケードアーカイブス」シリーズでぜひお楽しみください。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/f74f52cb401d794887eb261ee387fc2b5024735ff0cf9c7fec3751a222350f50.jpg",
+        "id": "0400508029706000",
+        "intro": "虹の魔法で真の宿敵・暗黒大魔王をやっつけろ！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "アーケードアーカイブス2 レインボーアイランド",
+        "nsuId": 70010000132949,
+        "numberOfPlayers": 2,
+        "publisher": "ハムスター",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/ebc8f537c1a85b4791e79c8497a9a1f34e2cccda30535890446fc4814615cf70.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/95c5e602df9fb7560fb98986b9679585ba10ad6fab26ddd880ffe3c7054477f9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/26da181ae1f9c437b5cc644df7895d1592fcc787556e3db2e9be41793b69a4d3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7ce82fc1fe63387cfe8990dd9eaf273a1507ccd1b397930e710cd0b337cb8001.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dd2e717d6401d4758cd6ae3d9021680d6e7bf42c25c4d2def1e8b056993b61d8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/df90bc18f7173c5bd33258068afe64176da41a96607ff0b54e9da41ee60a8cd2.jpg"
         ],
         "size": 0,
         "version": null
@@ -688706,7 +689018,7 @@
             "https://img-eshop.cdn.nintendo.net/i/0ebe02181e10a9d5fe76c3e7e5bb9553c9b0615af73e0403a86f61ff6265a8b6.jpg",
             "https://img-eshop.cdn.nintendo.net/i/f4f3c225939c1128bfc577c87e9c5172c2feb36e5ee6bc17a886e070b59938b2.jpg"
         ],
-        "size": 1487929344,
+        "size": 1656750080,
         "version": null
     },
     "70010000134377": {
@@ -689560,6 +689872,48 @@
             "https://img-eshop.cdn.nintendo.net/i/2763dc17c04f3734159498fb8e8d61ee5e252d96e751e3fff7440210ab631baa.jpg"
         ],
         "size": 266338304,
+        "version": null
+    },
+    "70010000134594": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/972157b009732015327e5a5e743a5368e856c2503d3ad53bab7abd5a6bdcf79c.jpg",
+        "category": [
+            "アーケード",
+            "レース"
+        ],
+        "description": "「ダートダッシュ」は1995年にナムコ（現：バンダイナムコエンターテインメント）から発売されたレースゲームです。\nスキー場の斜面を下っていくスノーステージや、片側が絶壁になった山道を走るマウンテンステージ、さらにはビル街の路地を進むシティステージなど、コース環境に趣向を凝らしたオフロードレースを楽しみましょう。\nルートの情報が表示されるコースナビゲーションシステムを活用しながら、行く手に現れる数々のアクションイベントを巧みにクリアし、ゴールを目指しましょう！\n\n「アーケードアーカイブス」シリーズは、アーケードゲームの名作を忠実に再現することをコンセプトに開発をしています。ゲームの難易度や画面などの設定機能や、巻き戻し、連射、複数のセーブスロットなど便利な機能も実装されています。またオンラインランキングで世界中のプレイヤーとスコアを競ったりすることもできます。\n「アーケードアーカイブス2」には、「アーケードアーカイブス」に収録されている「オリジナルモード」、「ハイスコアモード」、「キャラバンモード」に加え、「タイムアタックモード」が新しいモードとして追加されています。「タイムアタックモード」は、ゲームをクリアするまでの時間を競います。獲得したスコアは関係なく、いかに早くゲームをクリアするかを競うモードです。またVRRに対応し、これまでよりもオリジナルのアーケードゲームに近い挙動を再現することができるようになりました。\n\n一時代を築いたアーケードゲームの名作を、「アーケードアーカイブス」シリーズでぜひお楽しみください。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/01ddb845f12fcde5552260aead96c79b3db69b92425966dab2f8d8be5eb9592a.jpg",
+        "id": "0400C7E029BB0000",
+        "intro": "危険な道も走り抜けろ！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "アーケードアーカイブス2 ダートダッシュ",
+        "nsuId": 70010000134594,
+        "numberOfPlayers": 1,
+        "publisher": "ハムスター",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/747a3343f79c59f63f68d83218107239ac5eed41a34721486e4a423803f8e787.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/46be227e5027774b901405c9624949a259602c3b5b6a61df374c8e8d9903755c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8cd5582bd31ed520b9cac7a8423b84b0ac0a8109209c067d44d10812c1da00d8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a87f13253d23f66da97f5c7545154a4719b821b776d904c5756171dce094dc5f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9888d9772519d9d4d2a296e87eb899fa9b7a54b2edeadeafd7c2bcf5c0e60ba1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/badf8922f1a6779ec4d1643b49e2a9ed0a3297d31cf9bb1bbe27e6b7e818061c.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000134631": {
@@ -695477,6 +695831,56 @@
         "size": 1580204032,
         "version": null
     },
+    "70010000136992": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fa3e75f9b536b5027b76aaae7d6c97203ee059dc9ce7694249882fbc81ee3385.jpg",
+        "category": [
+            "パズル",
+            "シミュレーション",
+            "ストラテジー",
+            "その他"
+        ],
+        "description": "作る。最適化する。くつろぐ。\n\nエンジニアよ、ジェイデン・インダストリーズへようこそ。ここは、探索されるのを待つ空飛ぶ島々からなる穏やかな群島です。\n飛行船の探検隊に参加したエンジニアとして、採取・輸送・精製の洗練されたシステムを設計し、空の各地に生産拠点を築くことがあなたの任務です。もしかすると、群島の中心に秘められた謎を解き明かすこともできるかもしれません。\n\n小さな工場建設体験\nそれぞれの島が独立したエンジニアリングパズルとなっており、精密さと創造力が結果を左右します。\nコンベア、ミキサー、加工機械をつなぎ、元素資源を複雑な錬金術製品へと変えましょう――未加工の粉末から、瓶詰めのエリクサーやアストラル織物まで。予算内に収めれば、より高い報酬を獲得できます。技術を研究して新たな機械をアンロックし、新しい島での効率を高めたり、以前の島を再訪して設計を磨き上げたりしましょう。\n\n初心者に優しく、ストレスフリー\n焦る必要も、プレッシャーもありません。あるのは、自動化が奏でる瞑想的なリズムと、すべてが完璧な調和のもとで動く静かな満足感だけです。\nジェイデン・インダストリーズは、考え、試し、バランスの中に美しさを見いだすひとときへ、あなたを誘います。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/232bee176fdb037cfae88a89edbcfaafd9d62486573454839ff508d6d445c779.jpg",
+        "id": "040056602A1E6000",
+        "intro": "ジェイデン・インダストリーズは、くつろぎながら楽しめる工場建設パズルゲームです。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "ジェイデン・インダストリーズ：癒やしの自動化パズル",
+        "nsuId": 70010000136992,
+        "numberOfPlayers": 1,
+        "publisher": "PUSHKA INTERACTIVE SOFTWARE",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261123,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3bf144317d4bfc989e4ffa6f265857b98767dc0830d776af08f94b300c1afc0b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e97542257d071b7c1b5c2301815fc513bdec183a4f824de4e47d02ee4d63d06c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fe309a0c222966a55ddc17cf0fd1a5c23c041781e6d213734833ea3911cdcd01.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/63bd0e2cae9197ef51576137a2b563dbd8f8fa836fa0438af86e690762ef3dd3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4eb799f818968b686180d615e5e0246676c94ed13636cd6202edde26cdae0237.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4eb799f818968b686180d615e5e0246676c94ed13636cd6202edde26cdae0237.jpg"
+        ],
+        "size": 629145600,
+        "version": null
+    },
     "70010000137004": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2ab8b19066dc34355acf0028938c1efd4941b213df7f2e422921cebe394db8bb.jpg",
         "category": [
@@ -698101,7 +698505,7 @@
             "https://img-eshop.cdn.nintendo.net/i/c2f4af4fb835c8af059ce9ba6b058f9e54ac2d99ade56b70ee0dc752d411b1c4.jpg",
             "https://img-eshop.cdn.nintendo.net/i/022a8694c336462f664f3b3a03bbe5df5122710787eeb203289a9d067464f4b6.jpg"
         ],
-        "size": 1842348032,
+        "size": 1918894080,
         "version": null
     },
     "70010000137937": {
@@ -706732,6 +707136,46 @@
         "size": 359661568,
         "version": null
     },
+    "70010000143469": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ddfa447b91bba7b8489c9e289f6cc4e2d906359a760276c1218812a0f9831c28.jpg",
+        "category": [
+            "ロールプレイング",
+            "アドベンチャー"
+        ],
+        "description": "■封印されし６神獣の物語\n千年も前の昔のこと。神はまずこの地上世界を創り、その後、６つの卵を創生した。\nそこから生まれた神獣達は、神の代理人として世界の繁栄を任されたのだが、やがて神へ叛逆した。\n怒った神は、神獣達を再び卵に封印すると、神獣の代わりとして新たな生物【人族】を創りだし、地上世界を彼らに託すと、【神の剣】と【希望の種】を残して姿を消した。\n人族は、神獣達の叛逆を戒めとし、限りある命を繋ぎ続け、千年かけて、地上世界を発展させていった――\n\n■勇者はすごろくで強くなる！\n戦闘で入手したRPを消費してすごろくで遊ぼう！\nパラメータマスではステータスが爆上がりして、パーティーが一気に育つ！\n宝箱マスやゴールのご褒美など、豪華報酬もあるぞ。\n\n■神獣を育てよう！\nパーティーに帯同する神獣・ウーヴは、世界中に落ちている木の実で強化できるぞ！\nウーヴは物語の進行と共に成長し、属性によって姿も変わる！\n成長すると強力なワンダースキルを覚える！　戦闘の切り札だ！\n\n■多彩なジョブを使い分けよう！\nジョブはバリエーション豊富で、強力な上位ジョブも存在する。\n全キャラクター、ジョブ毎の専用グラフィックもあるぞ。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/00667cd528948603385ff59d7c9e2c917ab81edf99842dd4b4b0c55348d32961.jpg",
+        "id": "0100EDC02609A000",
+        "intro": "バトルとすごろく 二度楽しいＲＰＧ",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "ドラゴンスピラ ～すごろく勇者と六神柱～ Nintendo Switch 2 Edition",
+        "nsuId": 70010000143469,
+        "numberOfPlayers": 1,
+        "publisher": "ケムコ",
+        "rating": 12,
+        "ratingContent": [
+            "犯罪"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7a14a9dfda53572c81761e3eaf35b446c19dea9f27fbe827c1bb828d352eddcc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f4e8b0a79bc7967c8ec153c8eff91ac999aad6adb9426f0ed46cd033bf2ebdca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f9c629cb02a474a6b953226570058917901e6f3d4cbf249f646af13b7cd667b1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/52e9bbf4b0cef4410ab73988001c894aaf5cd8263b21360da51bf6b4d52f241d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b54134dc58d30e2933d8728b7aa457b31c4a3fd4ecaa699e0aca3945308668f6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e45986f0e0c700d6c1198f1ba9a88a8331597baf7739a383da6195c0a016c6b7.jpg"
+        ],
+        "size": 247463936,
+        "version": null
+    },
     "70010000143595": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6e630933175596a3ae06c24e7176be777270e562bb52f82f08dc49e58363ad3f.jpg",
         "category": [
@@ -706850,6 +707294,48 @@
             "https://img-eshop.cdn.nintendo.net/i/4812c28bdf646b14cb7ccc86143713c98aa9431a07b381c42c70c1f8e9e4a808.jpg"
         ],
         "size": 966787072,
+        "version": null
+    },
+    "70010000144159": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/55c25981c30d6c7b60ea0fd46b5944fa02173bd568d3cf86f1d402611b3b2256.jpg",
+        "category": [
+            "シミュレーション",
+            "アドベンチャー",
+            "ストラテジー",
+            "その他"
+        ],
+        "description": "服を作って、テナントを呼び込んで、\nオシャレなトレンドの発信地をつくっちゃおう！\n\n服の形やアクセントになる飾りを組み合わせて、新しい服を制作しよう。\n作った服がお店に並ぶと、お客さんがドンドン集まってくるぞ！\n\n洋服のお店のほかにも、\nネイルアートやフレグランスなど、色々なお店が建てられるよ。\nオシャレなものなら何でもそろっちゃう、夢のモールを作り上げよう。\n\nコーディネートに悩めるお客さんには、キミのセンスで提案してあげてね。\nとっておきの勝負服でお客さんの夢がかなうと\nお店のモデルとして協力してくれるようになるかも！\nステキにコーディネートしてランウェイを輝かせよう。\n\nお店の活躍がSNSで話題になると…\nカリスマ店員から、ファッションバトルを挑まれることも！？\n見事バトルに勝利すると、新たなジャンルの服を開拓できちゃうかも。\n\n街のファッションはキミ次第！\nファッション通をうならせる最高のファッションモールをつくろう！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/b735b731522798e03f7c5f3e76d73e3cfdbb58bc5837d0b7bad1a6309e716cd2.jpg",
+        "id": "010041702A29C000",
+        "intro": "ステキなファッションモール経営SLG",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "ファッションモール物語 – Nintendo Switch 2 Edition",
+        "nsuId": 70010000144159,
+        "numberOfPlayers": 1,
+        "publisher": "カイロソフト",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4f9495deac105b95a37d010d20b0903ec96e67189d3c938faf1334fcdbe4c736.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/aaa924529013eaf70631e9bdd6a150a655f4fbcadadb08659cf4648c60b9170e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b9439a3cdf34b0c060a1bedf82d28d1dd1d6e9af73492436417ca5b6faf7e649.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/665a32677243855f98fe3ef9218a33737aa6a2d99401d27843610cc7f88bfaca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c985cf5fbcd7de0fc695a21f5475e9f0f62de68f00cc5d71a0334c07576a52ab.jpg"
+        ],
+        "size": 186646528,
         "version": null
     },
     "70030000000021": {
@@ -744555,6 +745041,32 @@
             "犯罪",
             "飲酒・喫煙"
         ],
+        "region": null,
+        "releaseDate": null,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70030000025655": {
+        "bannerUrl": null,
+        "category": null,
+        "description": null,
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": true,
+        "key": null,
+        "languages": null,
+        "name": "PICROSS S CLIMAX 体験版",
+        "nsuId": 70030000025655,
+        "numberOfPlayers": null,
+        "parentId": "0400028029572000",
+        "publisher": null,
+        "rating": 0,
+        "ratingContent": null,
         "region": null,
         "releaseDate": null,
         "rightsId": null,
@@ -1178047,7 +1178559,7 @@
         "version": null
     },
     "70050000076109": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/557f957826f0cc7c8c4964dc8c45bbebc4b4c5ada5fda520df6e63342b7554b5.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/718e9e8c874a52603e3857853ea20a975d71f8780f0e685043d093888a9b5d99.jpg",
         "category": null,
         "description": "戦闘終了時にMPが少し回復する腕輪です。\n※本コンテンツは、後日有料で頒布される可能性がございます。",
         "developer": null,
@@ -1178079,7 +1178591,7 @@
         "version": null
     },
     "70050000076117": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0b18a309e62bc2f54f66b908c7f5f7dd910c79f9f6bd8d841dda5efc96cc1360.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f6e6dce8e008c651c8856ad9c37e6c2823ed2f1c259b82211be4e57afa2d8700.jpg",
         "category": null,
         "description": "FINAL FANTASY VII REVELATIONのアイテムセットです。\n\n本商品には以下のデジタルコンテンツが含まれております。\n・アクセサリ：トリートチョーカー（敵を倒した時にわずかにHPが回復する）\n・冒険アイテムセット（序盤の冒険に役立つアイテムのセット）\n※各種デジタルコンテンツは、後日有料で頒布される可能性がございます。",
         "developer": null,
@@ -1195108,7 +1195620,7 @@
         "name": "Supermarket Simulator: DLC Bundle",
         "nsuId": 70050000081810,
         "numberOfPlayers": null,
-        "publisher": "Silver Lining",
+        "publisher": "Silver Lining Interactive",
         "rating": 12,
         "ratingContent": [
             "軽い暴力"
@@ -1327587,6 +1328099,41 @@
         "size": 15309209600,
         "version": null
     },
+    "70070000038894": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/61120a238711830ee4e726b69c0d38704f6b5248155f70c60ad128be8a8f020d.jpg",
+        "category": null,
+        "description": "※このソフトは、Nintendo Switch™ 2 専用です。Nintendo Switch™ では使用できませんので、ご注意ください。\n※このソフトには、Nintendo Switch™ 版もございます。重複購入にご注意ください。\n\n『ロマンシング サガ3 デスティニーユナイテッド』ゲーム本編に加え、着せ替え衣装、装備品、戦闘BGM切替、陣形、トレード用アイテム、マスコンバット用アイテムのデジタル特典をまとめて購入できるセットです。\n\n■デジタルデラックス版内容：\n『ロマンシング サガ3 デスティニーユナイテッド』ゲーム本編\n\n『主人公8人のオリジナル版風着せ替え衣装パック』\n　・ユリアンの着せ替え衣装\n　・トーマスの着せ替え衣装\n　・ミカエルの着せ替え衣装\n　・ハリードの着せ替え衣装\n　・サラの着せ替え衣装\n　・エレンの着せ替え衣装\n　・モニカの着せ替え衣装\n　・カタリナの着せ替え衣装\n\n『主人公8人のキャラクター缶バッジ』\n　・主人公のドット絵が描かれた缶バッジの装備品8点\n\n『サガシリーズ戦闘BGMパック』楽曲10曲\n　・ロマンシング サ・ガ\n　　バトル1、バトル2\n　・ロマンシング サガ -ミンストレルソング-\n　　戦いの序曲、神々への挑戦 -四天王バトル-\n　・ロマンシング サ・ガ２\n　　バトル1、クジンシーとの戦い\n　・ロマンシング サガ2 リベンジオブザセブン\n　　バトル1、クジンシーとの戦い\n　・サガ フロンティア\n　　Battle #1、Battle #5\n※収録楽曲は、ゲーム内のバトルBGMとして設定できます。\n\n『追加陣形パック』\n　・インペリアルクロス\n　・アサルトファング\n　・ホーリーウォール\n\n『トレード用アイテムパック』\n　・アイテム：シノンの酒場権利書\n　・追加物件：シノン酒場\n　・追加グループ技：シノンの開拓魂\n\n『マスコンバット用アイテムパック』\n　・アイテム：ゴブリン秘伝の兵法書\n　・陣形：ゴブリンアタック\n　・作戦：咆哮\n\n■デジタルデラックス版予約特典：\n『72時間アーリーアクセス権』\n\n※『主人公8人のオリジナル版風着せ替え衣装パック』『サガシリーズ戦闘BGMパック』はダウンロード後、ゲーム内に戻り、メインメニュー＞オプション＞特典にて確認できます。\n※『主人公8人のキャラクター缶バッジ』『追加陣形パック』『トレード用アイテムパック』『マスコンバット用アイテムパック』はゲーム開始後、ロアーヌの町かミュルスの港、いずれかの宝箱から入手できます。\n※こちらのセットに含まれる商品は単体でもご購入いただけます。重複購入にご注意ください。\n※この商品をご利用いただくには、最新バージョンへアップデートする必要があります。\n\n【ロマンシング サガ3 デスティニーユナイテッドとは】\n1995年に日本でミリオンセラーを記録した『ロマンシング サ・ガ３』が、フルリメイクでよみがえります。\nシリーズファンはもちろん、初めてプレイする方でも楽しめる作品となっています。\n\n※2026年11月24日　デジタルデラックス版の特典内容に関する説明文を更新しました。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "8人の主人公から1人を選び、\n\"宿命の子\"を巡る運命に挑むコマンドRPG。",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "ロマンシング サガ3 デスティニーユナイテッド デジタルデラックス版",
+        "nsuId": 70070000038894,
+        "numberOfPlayers": null,
+        "publisher": "スクウェア・エニックス",
+        "rating": 15,
+        "ratingContent": [
+            "セクシャル",
+            "暴力"
+        ],
+        "region": null,
+        "releaseDate": 20270201,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3a91b2f382bf8a141ae9edaaef27073af829951d54a1f046a9b28ae0120a321c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/38e61464f32ea73da24b5fd97e1f6287379842d806c5e7fefbb4fb47d61813d1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/849ac4c99b1546980fd3977b7419827b6f9726e79c2f03f2dcefca740867bd8d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dfb7b942cac4a9e44e2fad1189671139ea53ea28563d15029e6a9e8f529ae95c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/715cb29ca185a9d11d738e7db5a8b95d98564a5cf4cdcc211341523545d096f2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5f7b11e2a3886efe0de6cdbf8880ac73216e4d304e2fb4a4961edb36f86d18c7.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70070000038903": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6577a9d82d42361d442c054e3f8bb0d3f3a00b798eb0acfeeb529e42b60a2672.jpg",
         "category": null,
@@ -1329607,6 +1330154,33 @@
             "https://img-eshop.cdn.nintendo.net/i/1e0d8c073ea6a0c7eafa24a9e33bdd9c33bbd059bc243dc00eadd640d1c47d44.jpg"
         ],
         "size": 1870659584,
+        "version": null
+    },
+    "70070000039261": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a4d1761760b898dfc67fbd3a26baee05b71d97cead51c2c6c5b263d85473aba9.jpg",
+        "category": null,
+        "description": "パワーアップ版は、『大戦略SSB2』本編と、単品販売されるDLC「パワーアップキット」、パワーアップキット特典兵器をまとめたセットです。\n\n「パワーアップキット」には、育てた部隊を引き継ぎながら全30マップを戦い抜くキャンペーンモードと、追加生産タイプ「パキスタン」などを収録。部隊を育て、生産できる兵器を増やしながら、5つの作戦エリアを攻略していきます。\n\nDLC「パワーアップキット」に収録されるマップ・兵器などの詳細は、同DLCの商品ページをご確認ください。\n\n収録内容：\n●ゲーム本編\n　・『大戦略SSB2』\n●DLC「パワーアップキット」\n　・キャンペーンモード\n　・追加生産タイプ「パキスタン」\n　・追加30マップ\n　・追加10兵器\n　・追加BGM1曲\n●特典（ゲーム内で使用できる兵器）\n　・パワーアップキット特典：XB-70 バルキリー\n\n購入前のご注意\n・本商品はNintendo Switch™ 2 版です。Nintendo Switch版『大戦略SSB2』とは別商品です。\n　両版間でセーブデータおよび追加コンテンツの互換性はありません。Nintendo Switch版からNintendo Switch 2 版へのアップグレードパスもありません。誤購入・重複購入にご注意ください。\n・本商品に含まれる追加コンテンツの一部は単品でも販売しています。購入内容をご確認のうえ、重複購入にご注意ください。\n・ご利用には『大戦略SSB2』の最新バージョンが必要です。\n・本商品に含まれる特典は、後日無料で付与される可能性があります。\n・配信内容や日程は予告なく変更になる場合があります。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "戦略という名の信念",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "大戦略SSB2 - パワーアップ版",
+        "nsuId": 70070000039261,
+        "numberOfPlayers": null,
+        "publisher": "システムソフト・ベータ",
+        "rating": 12,
+        "ratingContent": [
+            "暴力"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     },
     "70070000039266": {
@@ -1338390,6 +1338964,33 @@
             "https://img-eshop.cdn.nintendo.net/i/1400611df378b14ee6e77d95f69bb71e3afd35f58b9198fc28b00bf938a2e574.jpg"
         ],
         "size": 968884224,
+        "version": null
+    },
+    "70070000041427": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cb5e9f26c756def3ad23bc74ec8e9c8f9400780aaad2280ec06beba59964e267.jpg",
+        "category": null,
+        "description": "アルティメットEX版は、『大戦略SSB2』本編に、単品販売されるシーズン1・2の追加コンテンツ、デジタルコンテンツ、各種特典兵器をまとめて収録した、内容充実のセットです。\n\n追加生産タイプ・シーズンパス／シーズンパス2に加え、兵器図鑑2＆サウンドトラックパック／兵器図鑑2EX＆サウンドトラックEXパックも収録。新たな生産タイプや兵器・マップを楽しみながら、兵器データやBGMまで『大戦略SSB2』の世界をとことん深く味わえます。\n\n各DLCやデジタルコンテンツの詳細は、それぞれの商品ページをご確認ください。\n\n収録内容：\n●ゲーム本編\n　・『大戦略SSB2』\n●大戦略SSB2 - 追加生産タイプ・シーズンパス（シーズンパス1）\n　・DLC「イギリス」兵器・マップ・BGMパック\n　　追加3マップ／追加25兵器／追加BGM1曲\n　・DLC「イラン」兵器・マップ・BGMパック\n　　追加3マップ／追加18兵器／追加BGM1曲\n　・DLC「スウェーデン」兵器・マップ・BGMパック\n　　追加3マップ／追加18兵器／追加BGM1曲\n　・DLC「フランス」兵器・マップ・BGMパック\n　　追加3マップ／追加26兵器／追加BGM1曲\n●大戦略SSB2 - シーズンパス2\n　・DLC「パワーアップキット」\n　　追加30マップ／追加10兵器／追加BGM1曲\n　※「パキスタン」は「パワーアップキット」に含まれます。\n　・DLC「オーストラリア」兵器・マップ・BGMパック\n　　追加6マップ／追加23兵器／追加BGM1曲\n　・DLC「インド」兵器・マップ・BGMパック\n　　追加6マップ／追加31兵器／追加BGM1曲\n●大戦略SSB2 - 兵器図鑑2＆サウンドトラックパック\n　・大戦略 兵器図鑑2\n　・サウンドトラック\n●大戦略SSB2 - 兵器図鑑2EX＆サウンドトラックEXパック\n　・大戦略 兵器図鑑2EX\n　・サウンドトラックEX\n●特典（ゲーム内で使用できる兵器）\n　・シーズンパス1特典：試験艦あすか\n　・シーズンパス2特典：YF-23 ブラックウィドウⅡ\n　・パワーアップキット特典：XB-70 バルキリー\n　・アルティメット版特典：Su-47 ベルクート",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "戦略という名の信念",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "大戦略SSB2アルティメットEX版",
+        "nsuId": 70070000041427,
+        "numberOfPlayers": null,
+        "publisher": "システムソフト・ベータ",
+        "rating": 12,
+        "ratingContent": [
+            "暴力"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     },
     "70070000041428": {

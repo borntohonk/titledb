@@ -370475,8 +370475,13 @@
         "nsuId": 70010000111546,
         "numberOfPlayers": 4,
         "publisher": "Ubisoft",
-        "rating": null,
-        "ratingContent": null,
+        "rating": 0,
+        "ratingContent": [
+            "폭력성",
+            "공포",
+            "사용자 상호작용",
+            "인게임 구매"
+        ],
         "region": null,
         "releaseDate": 20261203,
         "rightsId": null,
@@ -384614,6 +384619,48 @@
         "size": 0,
         "version": null
     },
+    "70010000115401": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/70248fb87c53cec98e4212ff872e773518e47d6dd85906e87c86264282d9fe36.jpg",
+        "category": [
+            "RPG"
+        ],
+        "description": "※이 소프트웨어는 Nintendo Switch™ 2 전용입니다. Nintendo Switch™에서는 사용할 수 없으므로 주의하여 주시기 바랍니다.\n\n1995년에 일본에서 밀리언셀러를 기록한 『로맨싱 사가 3』가 풀 리메이크로 돌아옵니다.\n「사가」 시리즈의 팬은 물론이고 처음 접하는 유저도 즐겁게 플레이할 수 있는 작품입니다.\n\n■스토리\n...사식...\n300년에 한 번 찾아오는 이 재앙은 그 해에 태어난 생명을 앗아간다.\n단 한 명, 「숙명의 아이」를 제외하고.\n\n지난 번 사식으로부터 십수 년 후, 로안느 후국에서 반란이 일어난다.\n후국의 공주 모니카와 우연히 만난 동료들이 반란을 진정시키는 데 성공하지만, 그때 또 새로운 음모가 밝혀진다.\n\n과거에 세계를 유린했던 마왕의 부하인 「네 마귀족」이 어비스 게이트를 열려고 한다는 것이었다.\n\n세계의 붕괴를 막기 위해 숙명에 이끌린 8명의 여행이 시작된다.\n\n■캐릭터\n8명의 주인공 중 하나를 선택하여 모험을 시작합니다.\n\n・율리안 - 시논 마을의 정의감 강한 젊은이\n・토마스 - 명문 벤트 가문의 피를 잇는 청년\n・미카엘 - 로안느 후국을 통치하는 젊은 영주\n・하리드 - 토네이도라는 이름으로 알려진 용병\n・사라 - 시논 마을의 내성적인 소녀\n・엘렌 - 시논 마을의 승부욕 강한 여성. 사라의 언니\n・모니카 - 로안느 후국의 공주\n・카탈리나 - 로안느 후작 가문을 섬기는 귀족 여성\n\n다양한 직업과 종족의 동료들도 등장.\n20명 이상의 캐릭터들과의 만남이 기다리고 있습니다.\n\n■그래픽\n원작의 Tomomi Kobayashi 씨의 일러스트와 도트 그래픽의 매력을 계승하여 Yoshiro Ambe 씨가 캐릭터를 재디자인.거리와 던전 등의 필드도 3D로 재구축하였습니다.\n\n■프리 시나리오\n어느 스토리부터 시작할지, 어떤 순서로 네 마귀족에게 도전할지...\n플레이어의 선택에 따라 모험의 형태가 변화합니다.\n자유로운 탐색과 선택이 만들어 내는 나만의 스토리를 체험해 보십시오.\n\n■배틀, 성장 시스템\n배틀 중에 새로운 기술을 터득하는 「번뜩임」과 다양한 효과를 발휘하는 「진형」은 예전과 같이 유지하면서 캐릭터가 순서대로 행동하는 타임라인 배틀 형식을 채택하였습니다.\n동료들과 협력하는 「연계 기술」도 배틀의 재미를 더해 줍니다.\n\n■난이도\n캐주얼, 노멀, 오리지널의 3가지 난이도 중에서 선택할 수 있습니다.\n스토리를 중심으로 플레이하고 싶은 경우에는 캐주얼, RPG 장르에 익숙한 경우에는 노멀, 원작과 유사한 짜릿한 배틀을 즐기고 싶은 경우에는 오리지널을 추천합니다.\n\n■음악/음성\n원작의 음악을 작업한 Kenji Ito 씨가 본 작품에서도 편곡을 지휘하였습니다.\n옵션에서 편곡 버전 BGM과 원작 버전 BGM을 변경할 수 있습니다.\n이벤트 장면에서는 본 작품에 새롭게 수록된 음성이 풀 보이스로 재생됩니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "8명의 주인공 중 하나를 선택하여 「숙명의 아이」를 둘러싼 운명에 도전하는 커맨드 RPG.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "로맨싱 사가 3 데스티니스 유나이티드",
+        "nsuId": 70010000115401,
+        "numberOfPlayers": 1,
+        "publisher": "Square Enix",
+        "rating": 15,
+        "ratingContent": [
+            "선정성",
+            "폭력성",
+            "약물"
+        ],
+        "region": null,
+        "releaseDate": 20270204,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/64ecdef354a9c65820c6361278160748b6119dec51717481aa86842c5e1087aa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4bab0e3f1497eaa2646c52e24787b4d921d03101133fdb8aa869a9a11178da4a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e54ad57b21e1f85dea7b4ffc3544ca1decc7ff4619c4feeb9b8481502d352eb3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cd2307c6ded3584ff415c4063c7035a4e8a2e1e764658a3a0725090a3a8e8da8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9c05877bc8d4ca853efdc510c5389d65e7a99336a30b053cb69f6cb13c2b2617.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eded174eb203ddca39aea4423fc5f73e7456e236bcd9a2708e5f75d230bdf6f8.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000115405": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/506fdd52a81613bf5be42e5cab8cf9fa46fe80d04743563d5a480a52a4b590e9.jpg",
         "category": [
@@ -394118,7 +394165,7 @@
         "name": "The Witch's Bakery",
         "nsuId": 70010000117769,
         "numberOfPlayers": 1,
-        "publisher": "Silver Lining",
+        "publisher": "Silver Lining Interactive",
         "rating": 12,
         "ratingContent": [
             "언어의 부적절성"
@@ -410302,6 +410349,42 @@
         "size": 332398592,
         "version": null
     },
+    "70010000121770": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3f3ff4bd4ce42896a0aaaefd506b150e1eff8d0f675c3933f49e53e8da3c196c.jpg",
+        "category": [
+            "퍼즐"
+        ],
+        "description": "*이 게임에는 일본어 버전만 포함되어 있습니다. 게임 내 모든 텍스트는 일본어로만 제공되오니 유의해 주시기 바랍니다.\n\n“Mezase! SENKYU-OH”는 1996년 SEIBU KAIHATSU에서 32비트 가정용 콘솔용으로 출시한 게임입니다.\n이 게임은 화면 상단에서 떨어지는 같은 종류의 “Colored Ball” 4개 이상을 연결하여 제거하는 퍼즐 게임입니다.\n\n조작법이 간단하여 누구나 대규모 연쇄 반응의 스릴을 즐길 수 있습니다!\n진정한 실력을 시험해 볼 수 있는 모드도 포함되어 있습니다!\n\n“SENKYU tournament”에 참가하는 개성 넘치는 캐릭터들을 물리치고, 최강의 “SENKYU-OH”가 되어 보세요!\n\n“Console Archives” 시리즈는 다양한 가정용 게임 콘솔에서 출시된 명작들을 충실히 재현하여 최신 하드웨어에서 손쉽게 즐길 수 있도록 개발되었습니다.\n이 시리즈는 커스터마이징 가능한 버튼 레이아웃과 화면 설정, 언제든지 저장 및 로드할 수 있는 기능 등 편리한 요소들로 가득합니다.\n과거에 플레이해 보셨든, 처음 접하시든, 콘솔 게임 역사를 만들어낸 걸작들을 즐겨 주십시오!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/bac880ac9df6ec8519f6134e9fa2af901878f30817ecccf0bdeb2ca8fdddaeae.jpg",
+        "id": "04008B5027A3A000",
+        "intro": "두 가지 게임 모드와 배틀 모드로 즐거움을 세 배로 누려보세요!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja"
+        ],
+        "name": "Console Archives Mezase! SENKYU-OH",
+        "nsuId": 70010000121770,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a810187d48aa3d2d493a395a707d365abcbe42f02f95090330c8d5bb1a83b4ac.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/69e4187d387654bfe2de2627e88af5815b0af3529bbe078f944bef21ccfa9f4a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/df7485331889e028f5599bbd6b9cbef5d34369d63e9d320bd8d35daba745a924.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f6b5ac2ef09bb8f05f73bd89831582422dc08900c39bd9653a1f77640d3fd901.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/713093b536c2f98629716c38e6f58e2a7c86dc6ffd5a018fdcdcc09a88169da2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6a5864b5b8aa79391048743f0b9d08f06558ec49c9acca23f9dc13701941b04f.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000121777": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9c38f5f4cded87e034edd954592552e9c706f0db3323901fb9fca490f4e262c7.jpg",
         "category": [
@@ -411400,7 +411483,7 @@
             "보드",
             "전략"
         ],
-        "description": "걱정도 두려움도 없는, 잔잔한 오싹함으로 가득한 세계를 설계해 보세요.\n\n예쁘게 꾸밀지, 아니면 고득점을 노릴지는 여러분에게 달렸습니다.\n\n모든 무드에 맞는 모드들\n팽토피아 모드 - 바로 뛰어들어 짧고 편안한 세션을 즐기며 오싹한 매력으로 가득한 세계를 만들어 보세요\n잔학무도 모드 - 날을 잡고 모든 종류의 괴물을 위한 매혹적인 우주를 만들어 보세요\n섬 모드 - 유령 기차용 선로 타일을 깔아 바다 가득한 군도를 연결해 보세요\n\n플레이 방법\n\n타일을 맞추세요\n무작위로 생성된 스택에서 풍경 육각형 타일을 배치하여 목표를 완수하고 점수를 얻으세요. 여러분의 세계가 안개 낀 산, 어두운 숲, 뱀처럼 구불거리는 강과 맛있는 주민들로 가득한 매력적인 마을(농담입니다!)과 같은, 귀신 들린 것처럼 아름다운 풍경으로 연결되는 것을 지켜보세요...\n\n랜드마크를 배치하세요\n고유 랜드마크를 발굴하여 대량의 점수를 얻으세요. 특수 지형 조합을 완료하여 더 많은 타일을 얻고 세계를 넓히세요. 으스스하면서도 신비로운 볼거리로 여러분의 오싹한 세계를 채워가는 동안, 어떤 새로운 것들을 발견하게 될까요?\n\n괴물을 찾으세요\n늑대인간을 어디서 살게 하면 좋을까요? 어떤 산자락이 예티가 살기 좋은 곳일까요? 별스러운 괴물들이 완벽한 자신의 집을 찾고자 기다리고 있답니다.\n\n장난은 없고 과자만 가득\n- 놀랄 요소 100% 없음: 팽토피아의 뿔난 친구들은 친절하지 무섭지 않아요!\n- 시간 압박 없음: 페이스에 맞춰 편하게 여러분의 세계를 만들어 가세요\n- 섬 만들기 퍼즐: 목표를 달성하여 희귀 육각형 타일을 얻고 새 괴물을 잠금 해제하세요\n-글로벌 및 친구 순위표: 팽토피아 왕관을 두고 경쟁하세요\n- 상호작용 가능한 스티커북: 특별한 목표를 달성하고 포근한 컬렉션을 늘려가세요",
+        "description": "걱정도 두려움도 없는, 잔잔한 오싹함으로 가득한 세계를 설계해 보세요.\n\n예쁘게 꾸밀지, 아니면 고득점을 노릴지는 여러분에게 달렸습니다.\n\n모든 무드에 맞는 모드들\n팽토피아 모드 - 바로 뛰어들어 짧고 편안한 세션을 즐기며 오싹한 매력으로 가득한 세계를 만들어 보세요\n잔학무도 모드 - 날을 잡고 모든 종류의 괴물을 위한 매혹적인 우주를 만들어 보세요\n섬 모드 - 유령 기차용 선로 타일을 깔아 바다 가득한 군도를 연결해 보세요\n창작 모드 - 목표는 없고 오싹한 친구만 가득합니다! 제한 없이 잠금 해제된 풍경 타일로 세계를 만들어 가세요\n\n플레이 방법\n\n타일을 맞추세요\n무작위로 생성된 스택에서 풍경 육각형 타일을 배치하여 목표를 완수하고 점수를 얻으세요. 여러분의 세계가 안개 낀 산, 어두운 숲, 뱀처럼 구불거리는 강과 맛있는 주민들로 가득한 매력적인 마을(농담입니다!)과 같은, 귀신 들린 것처럼 아름다운 풍경으로 연결되는 것을 지켜보세요...\n\n랜드마크를 배치하세요\n고유 랜드마크를 발굴하여 대량의 점수를 얻으세요. 특수 지형 조합을 완료하여 더 많은 타일을 얻고 세계를 넓히세요. 으스스하면서도 신비로운 볼거리로 여러분의 오싹한 세계를 채워가는 동안, 어떤 새로운 것들을 발견하게 될까요?\n\n괴물을 찾으세요\n늑대인간을 어디서 살게 하면 좋을까요? 어떤 산자락이 예티가 살기 좋은 곳일까요? 별스러운 괴물들이 완벽한 자신의 집을 찾고자 기다리고 있답니다.\n\n장난은 없고 과자만 가득\n- 놀랄 요소 100% 없음: 팽토피아의 뿔난 친구들은 친절하지 무섭지 않아요!\n- 시간 압박 없음: 페이스에 맞춰 편하게 여러분의 세계를 만들어 가세요\n- 섬 만들기 퍼즐: 목표를 달성하여 희귀 육각형 타일을 얻고 새 괴물을 잠금 해제하세요\n-글로벌 및 친구 순위표: 팽토피아 왕관을 두고 경쟁하세요\n- 상호작용 가능한 스티커북: 특별한 목표를 달성하고 포근한 컬렉션을 늘려가세요",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7895261ec09b8bfc39e0f4b1c6d95b6aa897fefbac080d1020549e42392430f9.jpg",
@@ -432353,6 +432436,56 @@
         "size": 283115520,
         "version": null
     },
+    "70010000127598": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/354f993cd80441238da5c43cefee5005017594a3ea39ae64c39bd2db53ff57c7.jpg",
+        "category": [
+            "슈팅",
+            "액션"
+        ],
+        "description": "Warhammer 40,000: Boltgun의 결말부에서 곧바로 이어지는 이번 작품에서, 여러분은 새로운 장소에서의 임무를 받아 잔혹한 Warhammer 40,000 세계관과 경쾌한 FPS가 자연스럽게 어우러진 싱글플레이 캠페인을 진행하게 됩니다.\n\n새로운 주인공\n\n플레이 가능한 캐릭터 둘 중 하나를 골라 보세요. 각 캐릭터는 개성적인 고유 능력, 무기, 그리고 플레이 스타일을 갖추고 있습니다.\n\n철저한 이단 박멸로 명성이 자자한 무적의 스턴가드 베테랑 말룸 카에도가 되어 전투를 지배하세요. 아니면 신속하고 민첩한 시스터 오브 배틀 셀레스티안 니라 베이라스가 되어 전장을 빠르게 지배하고 적들을 모조리 불태워 오직 잿더미만 남기세요.\n\n새로운 세계들\n\n지금껏 본 적도 없는 세계로 가서 곳곳에 숨은 적들을 물리치세요. 하이브 시티의 아찔하게 높은 고층 건물부터 정글의 맹그로브 늪지대는 물론, 심지어 아크 오브 오멘의 심장부에 이르기까지... 각 지역의 난관을 극복하고 임무를 반드시 완수하세요.\n\n피바다를 만드는 전투 액션\n\nWarhammer 40,000: Boltgun의 폭발적인 전투가 더욱 진화했습니다. 이제 무시무시한 스페이스 마린의 병기고에서 나온 치명적인 무기를 들고 영광스러운 전투에 냅다 돌격하세요. 치명적인 체인소드로 적들을 갈아버리거나, 산탄총으로 피와 픽셀을 사방에 튀기고, 플레이머로 액체 화염을 퍼부어 모조리 불태우세요!\n\n지금껏 본 적 없는 적들\n\n우리의 무기만 발전한 게 아닙니다. 적들도 강화되었지요! 카오스의 4대 신 너글, 젠취, 코른, 슬라네쉬의 세력에 속한 적들을 화끈하고 잔혹하게 갈아 버리세요! 흉포한 블러드레터가 올라탄 악마 저거넛은 피에 젖은 전투욕으로 똘똘 뭉쳐 도저히 멈출 수 없는 대포알처럼 전장으로 돌진합니다! 한편 데모넷은 파괴적인 음파 병기로 무장한 노이즈 마린 사이를 누비며 전장을 우아하게 뛰어다닙니다.\n\n특징\n\n플레이 가능한 캐릭터 2인 – 제각기 독특한 플레이 스타일을 갖춘 캐릭터, 무적의 말룸 카에도나 노련한 니라 베이라스로 플레이해 보세요.\n폭발적인 FPS 게임플레이 – 피가 끓어 오르는 전투로 적들을 학살하세요.\n분기형 캠페인 – 캠페인에서 자신만의 길을 선택하세요. 모든 분기는 고유한 레벨로 구성되어 있습니다.\n새로운 적 – 다양한 진영으로부터 출현한 새로운 적들에 맞서 싸우세요.\n새로운 무기 – 각종 파괴적인 무기들로 이단자 쓰레기들을 단체로 갈아 버리세요.\n새로운 지역 – 다양한 세계와 생태계를 직접 체험해 보세요.\n길안내 시스템 (선택 사항) – 언제 어디서든 가장 치열한 전투를 편하게 찾아다닐 수 있습니다.\nMick Gordon 참여곡 - Mick Gordon의 끝내주는 기타 리프를 들으며, 최종 보스를 처절하게 갈아 버리세요!\n그 외 다양한 콘텐츠!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/901e160850ef7a969c08e63272d946f79d6b8f0aa4369769bf21be641dbd55f2.jpg",
+        "id": "0400A7F02896C000",
+        "intro": "Warhammer 40,000: Boltgun 2는 인정사정 없는 묘사와 숨가쁜 템포로 진행되는 부머 슈팅 게임, Warhammer 40,000: Boltgun의 후속작입니다.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Warhammer 40,000: Boltgun 2",
+        "nsuId": 70010000127598,
+        "numberOfPlayers": 1,
+        "publisher": "Devolver Digital",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261120,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7502424ee69cd09a395f7d42d2754e91e66ba2c72fcbb50fc79cafe7eccb282a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e9a711a15e62307df4a8f0ad3930b36a555ba5c494394e5cbb9b65a58dfcb07f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/807320bf9a8b689c8562c6b84e48f6ce444e4fc09f03c276f8791f922ddd3288.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e2d264027eb90128930bc1419ca1f3b0b406114942c3b6af0dbc0848692a5487.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d055f566e131a5682892825ca1f6c30a3c6eba0a8e4aad743174fa0aa5904e5e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2a1c40cb45aed149ad951a9ef3176c80ba1ce57f6a2148842f1c25020dd2d7fe.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000127603": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c445b4b8ca8b1f5450898b7ce0e3acadfc5398c5c73dc7e982fcee76dec6c74b.jpg",
         "category": [
@@ -432486,6 +432619,50 @@
             "https://img-eshop.cdn.nintendo.net/i/a6c0694ea5477bf725eae611a11d0447e6611116e9df571535c91f1c48c41dbe.jpg"
         ],
         "size": 428867584,
+        "version": null
+    },
+    "70010000127707": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6657bcbbf696ce61331991a2d9b5b4cba8476afa58c9890671f2a4a759d8f750.jpg",
+        "category": [
+            "시뮬레이션",
+            "RPG"
+        ],
+        "description": "최고의 식당이라는 칭호를 두고 싸울 준비가 되셨나요? 네, 셰프!\n\n당신은 최근 쿨로니쿠라는 작은 마을에서 나름 유명했던 할머니의 미트볼 레스토랑을 물려받았습니다. 지금부터 할머니의 레스토랑에서 최고의 식당이라는 옛 명성을 되찾아야 합니다! 마을 주민들의 기상천외한 주문을 받고, 맛있는 요리를 만들어 내고, 가족의 유산을 되살리세요.\n\n하지만 이 마을에는 엄청난 라이벌이 있으니 조심하세요. 못된 록스타 셰프 스텔라가 운영하는 화려한 수퍼 스타즈와 치열한 경쟁을 해야 합니다!\n\n- 손에 잡힐 듯 몰입도 높은 컨트롤로 썰고, 삶고, 튀기고, 굽고, 붓고, 자르고, 꼬치에도 꿰어 보세요. 두뇌와 침샘이 끊임없이 자극되어 어느새 배에서 꼬르륵 소리가 날 겁니다!\n- 마늘이나 소금 한 자밤으로 요리에 킥을 더하고 싶으신가요? 얼마든지 좋아요. 당신이 셰프니까요. 다양한 방법으로 고객을 만족시킬 완벽한 요리를 준비하고 팁도 두둑이 받으세요!\n- 특별한 기간 한정 축제에 참가해서 교환권을 받고 고유 아이템으로 교환하세요!\n\n- 라이벌 셰프가 쿨로니쿠의 레스토랑 업계에서 최고의 자리를 호시탐탐 노리고 있습니다. 승부를 겨룰 방법은 단 하나, 미트볼 대난투뿐입니다!\n- 이 스릴 넘치는 요리 결투에서 요리의 진검승부를 펼치며 심사 위원 패널을 감동시켜야 합니다. 요리를 빠르게 하는 게 전부가 아니에요. 뛰어난 전략과 신선한 창의력을 발휘하고, 요리의 모든 단계에 완벽하게 숙달해야 합니다.\n- 미니 게임을 플레이하며 심사 위원과 생방송 시청자들을 모두 감동시키세요. 시청자의 즉석 요청을 들어주면 점수를 증폭시킬 수 있습니다!\n\n- 항상 신선한 감각을 유지하세요! 새로운 도구와 조리대를 잠금 해제하고, 고품질 재료를 구매하고, 새로운 조리법을 찾아내서 언제나 흥미로운 메뉴를 준비하세요.\n- 다양한 스타일의 재미있는 장식으로 레스토랑의 개성을 살리고, 원한다면 풀 세트도 구매해 보세요! 장식은 보기만 좋은 게 아닙니다. 일부 아이템은 고객들을 감동시킬 게임플레이 특전도 제공해 줍니다.\n\n- 다채로운 캐릭터들이 쿨로니쿠에서 기다립니다. 친구와 라이벌 모두 각자 하고 싶은 이야기가 참 많다고 하네요.\n- 여러 동료들과의 우정 레벨을 높여 특별한 만남의 장소와 손으로 그린 일러스트, 재미있는 장식까지 잠금 해제하세요!\n- 미심쩍은 과거의 수수께끼를 밝혀내고, 할머니의 레스토랑을 지키고, 새로운 요리 친구들의 도움을 받아 최고의 식당이라는 지위를 차지하세요!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8c229046ee3d450480ddd9b52b2a33dd7737da9af3df6d2d14c3c4b2c38c1e79.jpg",
+        "id": "04001640289CE000",
+        "intro": "아늑한 요리 게임에서 썰고, 삶고, 튀기고, 굽고, 붓고, 자르고, 꼬치에도 꿰어 보세요!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "zh-Hans",
+            "zh-Hant",
+            "th"
+        ],
+        "name": "KuloNiku: Bowl Up!",
+        "nsuId": 70010000127707,
+        "numberOfPlayers": 1,
+        "publisher": "Raw Fury",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/133f2d178ae7ac09183fa8176a05a5ea4b75d12932bbe80486033988361fda52.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c3c2a67d1aa67bdc5ed5f17141b87054ce9aee814d6c7e5569be2ef9c025a64f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/99d69a535499365591e9dc79012e948a6c64048543c03ad3de68d35d62e638e0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b4ff206e92c42c650fc0d7b385829fdd0783ced58489bdac7e376fb74640c16c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8bc4098b9c68c0a9b560a5743c6c7d74cf3fa0d2c8a9f0786646011fde2a6ffd.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000127714": {
@@ -440121,7 +440298,7 @@
         "name": "Supermarket Simulator",
         "nsuId": 70010000130097,
         "numberOfPlayers": 1,
-        "publisher": "Silver Lining",
+        "publisher": "Silver Lining Interactive",
         "rating": 12,
         "ratingContent": [
             "폭력성",
@@ -441000,8 +441177,8 @@
         "description": "별의 미래를 걸고 세피로스와의 최종 결전에......\n별을 멸망시킬 운석 메테오의 위협, 거대한 별의 수호자 웨폰의 각성, 격렬해지는 전화. 종말을 향해 가는 세계에서 클라우드와 그의 동료들은 별을 구하기 위해, 또한 오랜 싸움에 종지부를 찍기 위해 일어선다.\n\n「FINAL FANTASY VII 리메이크 시리즈」 3부작의 완결편인 본 작품에서는 시리즈 최대 스케일로 장대한 모험이 펼쳐진다. 비공정으로 하늘을 누비고 광활한 세계를 탐험하며, 동료들과 함께 한층 진화한 배틀에 도전하자. 미지의 여행은 이윽고 종착지에......\n\n모든 운명은 이곳으로 이어진다.\n\n■비공정으로 하늘을 누비는 전례 없는 모험\n비공정 하이윈드로 하늘을 날아 광활한 세계를 자유롭게 탐험하자.\n낙하 지점을 스스로 선택하여 낙하산을 타고 하늘에서 지상으로 다이브! 수많은 땅과 도시, 비경을 오가며 새로운 모험을 즐길 수 있다.\n\n■드디어 집결하는 동료들\n빈센트 밸런타인, 시드 하이윈드가 새로운 조작 캐릭터로 등장.\n화려한 건 액션을 선보이는 빈센트, 창을 휘두르며 지상과 공중에서 자유자재로 싸우는 시드가 합류하여 개성 넘치는 동료들이 드디어 모두 모인다. 각자 다른 전투 스타일과 능력으로 전략의 폭이 훨씬 넓어진다.\n\n■세련된 액션과 전략성\n실시간 액션과 커맨드 선택이 융합된 본 시리즈 특유의 배틀 시스템이 한층 진화하였다. 조작 캐릭터를 바꿔 가면서 커맨드를 선택하여 강력한 어빌리티와 연계기, 소환수의 힘을 사용하여 강적에 맞서자. 거대한 별의 수호자 웨폰과의 전투가 전례 없는 스케일로 펼쳐진다.\n\n■충실한 커스터마이즈 요소\n무기와 장비, 스킬, 마테리아를 조합하여 캐릭터의 능력을 자유롭게 커스터마이즈할 수 있다. 또한, 새로운 시스템 「WEAR」는 전용 의상을 장착하면 새로운 어빌리티나 스킬이 개방되어 각 캐릭터의 전투 폭이 더 넓어지는 시스템이다. 외형의 변화도 함께 즐기면서 나만의 전술이나 플레이 스타일을 찾아 보자.\n\n다음 저장 데이터를 가지고 있으면 특전을 받을 수 있습니다.\n■『FINAL FANTASY VII REMAKE INTERGRADE (Main Story)』\n・소환 마테리아: 초코보&모그리\n・『FINAL FANTASY VII REMAKE』 무기 스킨 세트\n\n■『FINAL FANTASY VII REBIRTH』\n・소환 마테리아: 피닉스\n・『FINAL FANTASY VII REBIRTH』 무기 스킨 세트\n\n※본편 클리어 후에는 저장 데이터를 가지고 있지 않아도 제공됩니다.\n※저장 데이터는 Nintendo Switch™ 2 본체에 저장되어 있어야 합니다.",
         "developer": null,
         "frontBoxArt": null,
-        "iconUrl": null,
-        "id": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/21e53ea1f1e5cb8d65fb4dfcf6a829791aec6a12ec0d2f229b9c588c737dcf21.jpg",
+        "id": "0400D7E029058000",
         "intro": "광활한 별에서 모든 운명이 이어진다.",
         "isDemo": false,
         "key": null,
@@ -441014,8 +441191,13 @@
         "nsuId": 70010000130413,
         "numberOfPlayers": 1,
         "publisher": "Square Enix",
-        "rating": null,
-        "ratingContent": null,
+        "rating": 15,
+        "ratingContent": [
+            "선정성",
+            "폭력성",
+            "약물",
+            "언어의 부적절성"
+        ],
         "region": null,
         "releaseDate": 20270408,
         "rightsId": null,
@@ -445916,6 +446098,57 @@
         "size": 3357540352,
         "version": null
     },
+    "70010000132278": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/23c7593019b44b1bf0864a1a0debef8e620db59218289664ad57bd2ff6f236c0.jpg",
+        "category": [
+            "액션",
+            "어드벤처",
+            "RPG",
+            "기타"
+        ],
+        "description": "2021년 출시되어 호평받은 액션 어드벤처 메트로배니아의 후속작 GRIME II에서 형상을 훔치는 존재가 되어보세요. 당신은 예술 모방자 '미형성체'로서 크리처를 흡수해 그 형상을 본뜬 주형을 소환할 수 있습니다.\n\nGRIME 세계관의 새롭고 신비로운 땅으로 나아가면, 곳곳에서 위험과 경이가 당신을 맞이합니다. 소환한 주형과 주변 환경을 함께 활용하여 치명적인 적과 웅대한 보스를 극복하고, 다양한 문화와 인물로 가득한 깊은 세계를 탐험하세요.\n\n다양한 능력, 무기, 주형 소환에서 마음에 드는 것을 선택하다 보면 어느새 당신만의 플레이 스타일이 완성됩니다. 적의 형상을 소환해 전투를 돕게 하고, 세계 곳곳의 비밀 경로를 탐색하는 과정에서 그들의 구조와 본질을 알아내게 됩니다.\n\n특징\n\n주형 - 쓰러뜨린 적을 흡수해 주형으로 만들고, 이를 특수 공격에 활용합니다.\n주형을 이용해 적을 던지거나, 투사체를 쏘거나, 기절시키거나, 소환수로 변신할 수 있습니다.\n\n환경 전투 - 어디로 가든, 주변 환경은 가까이 있는 적과 멀리 있는 적 모두에게 피해를 줄 기회를 제공합니다. 조심하십시오, 적도 같은 방식으로 당신을 공격할 수 있습니다!\n\n패링과 붙잡기 - 손 촉수를 뻗어 적의 공격을 패링하거나 적을 붙잡아 흡수하세요. 상대의 형상을 익히는 데 더 가까워집니다.\n\n살아있는 세계 - 색칠된 못과 거대한 항아리로 이루어진 놀라운 장소들을 발견하세요. 각 장소에는 고유한 문명과 문화, 그리고 말이 통하는 깊이 있는 인물들이 존재합니다.\n\n30가지 이상의 무기, 20가지 이상의 방어구, 40가지 이상의 능력으로 플레이 스타일을 자유롭게 구성할 수 있습니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/9becddf8a3aa25908f7630e5b7a3678b9ad98159f6e09831d22b254c35846576.jpg",
+        "id": "040082F02954A000",
+        "intro": "형상을 훔치는 존재가 되어보세요",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "GRIME II",
+        "nsuId": 70010000132278,
+        "numberOfPlayers": 1,
+        "publisher": "Kwalee",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성",
+            "공포"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9b34a88a026851a9636263cce2a8f0c2a648cdf81a41f92dbccf8e1f7fb10197.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8217eb9395aceb65be59fa0f81fbe543d113e17eb4599975b0e10861cf1b4a2c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/309c12df09c7b71cc03a7d36b1f0c047345c7cfc659fd00899918d128e0ccfbe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/65598468e7073545aee9998730843ca9db1de5991b25b2be6dd6bffad52d0619.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a186d2a09445b3183d72b0e0853788e9663cf156847cba2f82a2848bd3818a1a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1d28c863475b428c35bd736299e24cffe7fbf8838f10fb7d8fef6448a01115b7.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000132307": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8a4518ce8e1a056f41ac97f66a542f68a5faa9b3e12b7ba8307d74edee9da202.jpg",
         "category": [
@@ -446012,6 +446245,54 @@
             "https://img-eshop.cdn.nintendo.net/i/87119422f1a2f71f21c0bc62a7cf11bd6dee6004ee6f6c7aa59e957214e47260.jpg"
         ],
         "size": 74448896,
+        "version": null
+    },
+    "70010000132367": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c8acd015ef3dbe6c1cdf335cfc874522d0ac7da7d472888346a430b0d1daa977.jpg",
+        "category": [
+            "퍼즐",
+            "전략",
+            "트레이닝",
+            "파티"
+        ],
+        "description": "피크로스 S 시리즈 9개 작품에서 엄선한 1,020개의 문제를 수록했습니다!\n\n시리즈를 처음 접하는 분들도 부담 없이 즐길 수 있도록 문제는 쉬움, 보통, 어려움의 3단계 난이도로 구성되어 있어 자신의 실력에 맞게 플레이할 수 있습니다.\n\n피크로스 S 시리즈의 친숙한 4가지 모드인 '피크로스', '메가 피크로스', '컬러 피크로스', '클립 피크로스'에 더해, 대형 퍼즐을 즐길 수 있는 '엑스트라'도 수록되어 있습니다.\n\n문제 수는 '피크로스' 450개, '메가 피크로스' 450개, '컬러 피크로스' 90개, '클립 피크로스' 15개, '엑스트라' 15개입니다.\n\n또한 시리즈를 플레이해온 분들을 위한 특별 보상으로, '피크로스 S'부터 '피크로스 S9'까지의 플레이 데이터를 연동하면 본 작품을 위해 새롭게 제작된 고난도 보너스 문제 40개가 개방됩니다.\n※플레이 데이터가 없는 경우 보너스 문제를 플레이할 수 없습니다.\n\n퍼즐을 풀면서 역대 피크로스 S 시리즈의 배경 음악 중 원하는 곡을 자유롭게 선택할 수 있습니다.\n\n'사운드 플레이어'에서는 좋아하는 곡을 언제든지 감상할 수 있습니다.\n\n터치스크린 조작 및 Joy-Con™ 2 (R) 의 마우스 기능을 지원합니다.\n버튼 조작으로는 최대 4명까지 함께 플레이할 수 있습니다.\n직관적이고 쾌적한 조작으로 자신에게 맞는 플레이 스타일을 선택해 즐길 수 있습니다.\n\n피크로스'는 숫자를 힌트로 그림을 완성하는 '그림 크로스워드 퍼즐 게임'입니다.\n간단하고 알기 쉬운 규칙으로 누구나 부담 없이 즐길 수 있습니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e116b23b518e904564095bb7b55639e199edee5b06a88ff0067bde5c3c8990e7.jpg",
+        "id": "0400028029572000",
+        "intro": "Nintendo Switch™ 용 피크로스 S 시리즈의 집대성!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "PICROSS S CLIMAX",
+        "nsuId": 70010000132367,
+        "numberOfPlayers": 4,
+        "publisher": "JUPITER",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a512b6376773bdd4c97c0e5a53258ed6c131f512a7d38a61132fc61ab4cd9ae1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c8bd1cd1a93051478cc70705775bff0f86beebd71471b2982f80116ab8022b00.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eb6cbc577f4ccff217be394855dafe1f9a469181bb375eb95c774a016a4eaf30.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/73a00d1434dee9ef79f80d8d0902240afc6a940c2b274fabaaaadebe3c18a47f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2a9cdc9f9ff1e3bded6710925abace1d3764084264c7b4a04923ba9631703871.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dbbfbd04f8eb051971b8001575ad37510369fd68cef64b66d1e60d47e8ae7326.jpg"
+        ],
+        "size": 639631360,
         "version": null
     },
     "70010000132376": {
@@ -447746,6 +448027,50 @@
             "https://img-eshop.cdn.nintendo.net/i/5b38194c395bb814edd65056e0fb45b7f95a7093cf52968b7d2711f1d8dbfb6e.jpg",
             "https://img-eshop.cdn.nintendo.net/i/09ae6c5ea85d58b159e8d50231734b147ed07ce3e9104ddc59a66d9df7ab7aa6.jpg",
             "https://img-eshop.cdn.nintendo.net/i/ade252d27bfb41647374b5dcd43bbfc6425d189f7ebf4e64043ee5fe4d457552.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70010000132951": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8cafb733f283685d9c297b34f11f1ce09fee9cc00af7883c8516661ce31e7fee.jpg",
+        "category": [
+            "아케이드",
+            "액션"
+        ],
+        "description": "“RAINBOW ISLANDS” 는 1987 TAITO가 출시한 액션 게임이다.\n인간의 모습으로 돌아온 Bubby와 Bobby가 무지개 마법을 사용하여 RAINBOW ISLANDS를 여행하여 Boss of Shadow의 손아귀에서 마을 사람들을 구출하는 BUBBLE BOBBLE의 속편입니다.\n무지개는 적을 공격하거나 점프할 수 있는 플랫폼과 같은 다양한 방법으로 사용될 수 있습니다.\n이 게임에는 난이도가 변경된 업데이트된 \"RAINBOW ISLANDS EXTRA\"가 포함되어 있습니다.\n\n“Arcade Archives” 시리즈는 클래식 아케이드 게임을 충실히 재현한다는 컨셉으로 개발되었습니다. 난이도 및 화면 설정, 되감기, 연사 기능, 다중 저장 슬롯 등 편리한 기능도 포함되어 있습니다. 또한 온라인 랭킹을 통해 전 세계 플레이어들과 최고 점수를 겨룰 수 있습니다.\n“Arcade Archives 2”는 기존 Arcade Archives 시리즈에 포함된 “ORIGINAL MODE”, “HI SCORE MODE”, “CARAVAN MODE”에 새로운 “TIME ATTACK MODE”를 추가했습니다. “TIME ATTACK MODE”에서는 획득한 점수와 관계없이 최대한 빠르게 게임을 클리어하는 것을 목표로 합니다.\n\n“Arcade Archives” 시리즈로 시대를 정의한 이 상징적인 아케이드 게임들을 즐겨보세요!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1db9db4bfedeab9496de98cdbce14348e42c89eaf674c490591288472a27b7fd.jpg",
+        "id": "0400508029706000",
+        "intro": "무지개 힘으로Boss of Shadow를 물리치세요!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives 2 RAINBOW ISLANDS",
+        "nsuId": 70010000132951,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/ebc8f537c1a85b4791e79c8497a9a1f34e2cccda30535890446fc4814615cf70.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/95c5e602df9fb7560fb98986b9679585ba10ad6fab26ddd880ffe3c7054477f9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/26da181ae1f9c437b5cc644df7895d1592fcc787556e3db2e9be41793b69a4d3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7ce82fc1fe63387cfe8990dd9eaf273a1507ccd1b397930e710cd0b337cb8001.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dd2e717d6401d4758cd6ae3d9021680d6e7bf42c25c4d2def1e8b056993b61d8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/df90bc18f7173c5bd33258068afe64176da41a96607ff0b54e9da41ee60a8cd2.jpg"
         ],
         "size": 0,
         "version": null
@@ -451456,7 +451781,7 @@
             "https://img-eshop.cdn.nintendo.net/i/c57c8775c7fd41f46b404b9fa1f8cb738e075fd2d2b6f06cc4c2d79dbb87fcd7.jpg",
             "https://img-eshop.cdn.nintendo.net/i/f4f3c225939c1128bfc577c87e9c5172c2feb36e5ee6bc17a886e070b59938b2.jpg"
         ],
-        "size": 1487929344,
+        "size": 1656750080,
         "version": null
     },
     "70010000134382": {
@@ -452159,6 +452484,48 @@
             "https://img-eshop.cdn.nintendo.net/i/c943e2a501a03466941d5ae8611539d57d8863f0c1b5455ab9d70d6ef4a820ba.jpg"
         ],
         "size": 266338304,
+        "version": null
+    },
+    "70010000134596": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d386ff14dbff338dbf6ac7372ffda1747c9a138e85a3103d43734f361e2c3eee.jpg",
+        "category": [
+            "아케이드",
+            "레이싱"
+        ],
+        "description": "“DIRT DASH”는 1995년 NAMCO LIMITED (현 Bandai Namco Entertainment Inc.)에서 출시한 레이싱 게임입니다.\n스키 슬로프를 내려가는 SNOW 스테이지, 가파른 절벽이 있는 산길을 달리는 MOUNTAIN 스테이지, 도시의 골목길을 누비는 CITY 스테이지 등 다양한 환경에서 오프로드 레이싱을 즐겨보세요.\n코스 내비게이션 시스템을 활용해 경로 정보를 확인하고, 도중에 등장하는 다양한 액션 이벤트를 능숙하게 극복하며 결승선을 향해 달려보세요!\n\n“Arcade Archives” 시리즈는 클래식 아케이드 게임을 충실히 재현한다는 컨셉으로 개발되었습니다. 난이도 및 화면 설정, 되감기, 연사 기능, 다중 저장 슬롯 등 편리한 기능도 포함되어 있습니다. 또한 온라인 랭킹을 통해 전 세계 플레이어들과 최고 점수를 겨룰 수 있습니다.\n“Arcade Archives 2”는 기존 Arcade Archives 시리즈에 포함된 “ORIGINAL MODE”, “HI SCORE MODE”, “CARAVAN MODE”에 새로운 “TIME ATTACK MODE”를 추가했습니다. “TIME ATTACK MODE”에서는 획득한 점수와 관계없이 최대한 빠르게 게임을 클리어하는 것을 목표로 합니다. 또한 VRR(가변 재생률) 지원이 추가되어 오리지널 아케이드 경험을 더욱 가깝게 재현할 수 있습니다.\n“Arcade Archives” 시리즈로 시대를 정의한 이 상징적인 아케이드 게임들을 즐겨보세요!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/4b38227b78e913f4e86aa96c0d1f7228517898d8603be47d0d27ee8c0fe4924e.jpg",
+        "id": "0400C7E029BB0000",
+        "intro": "위험한 도로를 거침없이 질주해 보세요!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives 2 DIRT DASH",
+        "nsuId": 70010000134596,
+        "numberOfPlayers": 1,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/747a3343f79c59f63f68d83218107239ac5eed41a34721486e4a423803f8e787.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/46be227e5027774b901405c9624949a259602c3b5b6a61df374c8e8d9903755c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8cd5582bd31ed520b9cac7a8423b84b0ac0a8109209c067d44d10812c1da00d8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a87f13253d23f66da97f5c7545154a4719b821b776d904c5756171dce094dc5f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9888d9772519d9d4d2a296e87eb899fa9b7a54b2edeadeafd7c2bcf5c0e60ba1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/badf8922f1a6779ec4d1643b49e2a9ed0a3297d31cf9bb1bbe27e6b7e818061c.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000134633": {
@@ -457801,6 +458168,56 @@
         "size": 0,
         "version": null
     },
+    "70010000136994": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fa3e75f9b536b5027b76aaae7d6c97203ee059dc9ce7694249882fbc81ee3385.jpg",
+        "category": [
+            "퍼즐",
+            "시뮬레이션",
+            "전략",
+            "기타"
+        ],
+        "description": "건설하세요. 최적화하세요. 느긋하게 즐기세요.\n\n엔지니어님, 제이든 인더스트리즈에 오신 것을 환영합니다. 탐험의 손길을 기다리는 고요한 부유섬 군도가 여러분을 맞이합니다.\n비행선 탐사대의 엔지니어가 되어 채굴, 운송, 정제 시스템을 정교하게 설계하고 하늘 곳곳에 생산 시설을 구축하세요. 어쩌면 군도 중심부에 숨겨진 미스터리까지 밝혀낼 수 있을지도 모릅니다.\n\n아담한 공장 건설의 즐거움\n각 섬은 정밀함과 창의력에 따라 결과가 달라지는 독립적인 공학 퍼즐입니다.\n컨베이어, 혼합기, 가공 기계를 연결해 원소 자원을 복잡한 연금술 제품으로 바꾸세요. 가공 전 분말부터 병에 담긴 영약이나 아스트랄 직물까지 만들 수 있습니다. 예산 안에서 완성하면 더 높은 보상을 획득합니다. 기술을 연구해 새 기계를 해금하고 새로운 섬에서 생산 효율을 높이거나, 이전 섬을 다시 찾아 설계를 더욱 다듬어 보세요.\n\n초보자도 부담 없이\n서두르거나 압박받을 일은 없습니다. 자동화의 명상적인 리듬과 모든 것이 완벽한 조화를 이루며 작동할 때의 잔잔한 만족감만 있을 뿐입니다.\n제이든 인더스트리즈는 여러분이 생각하고 실험하며 균형 속에서 아름다움을 발견하도록 초대합니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/232bee176fdb037cfae88a89edbcfaafd9d62486573454839ff508d6d445c779.jpg",
+        "id": "040056602A1E6000",
+        "intro": "제이든 인더스트리즈는 느긋하게 즐기는 공장 건설 퍼즐 게임입니다.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "제이든 인더스트리즈: 아늑한 자동화 퍼즐 게임 (JADEN INDUSTRIES: Cozy Automation Puzzler)",
+        "nsuId": 70010000136994,
+        "numberOfPlayers": 1,
+        "publisher": "PUSHKA INTERACTIVE SOFTWARE",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261123,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3f0c7a3c0d3b633bb9611424ebf8268163f3fce73547317059846ddf36a2ba91.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c7f591c31bd4363f04aeee486ad28a7fa392c687b2fad5c23aab64f731af6cdb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/98a58b89c938f58ba299b6e5c293a51e605771b028f3f047d8bdbdf1e15afe58.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e75924a88811c05e7f9f648a6b36d63cfaffeb2cd13ba655c0d870994c61fa0d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/660853ec2e4807df3c1cc905d5c76f3f940a32000acd1e7744cf88c62d0474cf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cf35d168f9454a3d4410b6a885b81a22af4a8da9ece40c59f0592edecae8606a.jpg"
+        ],
+        "size": 629145600,
+        "version": null
+    },
     "70010000137006": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2ab8b19066dc34355acf0028938c1efd4941b213df7f2e422921cebe394db8bb.jpg",
         "category": [
@@ -459956,7 +460373,7 @@
             "https://img-eshop.cdn.nintendo.net/i/c2f4af4fb835c8af059ce9ba6b058f9e54ac2d99ade56b70ee0dc752d411b1c4.jpg",
             "https://img-eshop.cdn.nintendo.net/i/022a8694c336462f664f3b3a03bbe5df5122710787eeb203289a9d067464f4b6.jpg"
         ],
-        "size": 1842348032,
+        "size": 1918894080,
         "version": null
     },
     "70010000137939": {
@@ -466450,6 +466867,47 @@
         "size": 417333248,
         "version": null
     },
+    "70010000141467": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1d5da67381c4b1f33c30dbabe02f62241f79120b5a4417b671c399b719594f0b.jpg",
+        "category": [
+            "시뮬레이션",
+            "전략"
+        ],
+        "description": "현대 병기 워 시뮬레이션 Daisenryaku SSB 2란?\n다양한 현대 육·해·공 병기를 지휘해 육각형 칸(헥스)으로 이루어진 전장에서 적 세력과 맞섭니다. 이해하기 쉬운 턴제 규칙에 5개 고도 구분, 자원, 지형, 세부적인 병기 성능, 무장 교체 등의 요소가 더해져 치밀한 전략을 즐길 수 있습니다.\n\n게임의 기본\n- 신중하게 지휘하는 턴제\n  최대 4개 세력이 차례대로 행동하는 턴제 워 시뮬레이션입니다. 병기를 생산하고 부대에 이동, 공격, 점령 등의 명령을 내립니다. 거점을 확보하고 전선을 넓혀 적 세력의 수도 점령을 목표로 합니다.\n\n- 국가와 지역별로 다른 생산 타입\n  한국, 북한, 미국 등 각 국가·지역의 병기 체계를 '생산 타입(Production Type)'이라고 부릅니다. 게임 본편에는 9종이 수록되어 있으며, 프리 모드에서는 각 세력이 사용할 생산 타입을 지정할 수 있습니다. DLC를 도입하면 선택지가 늘어나고, 게임에 등장하는 병기를 자유롭게 조합해 독자적인 생산 타입을 만들 수도 있습니다.\n\n전황을 좌우하는 3가지 전략 요소\n- 5개 고도 구분\n  전장은 고공, 저공, 지상, 해상, 해중의 5개 고도로 나뉩니다. 병기와 무장에 따라 이동하거나 공격할 수 있는 고도가 달라지므로 적 전력에 맞춘 부대 편성이 중요합니다.\n\n- 군자금, 보유 연료, 공업력\n  병기의 생산과 보급을 뒷받침하는 3가지 자원입니다. 도시, 정유소, 공장 중 어떤 거점을 우선 확보할지에 따라 전황이 달라집니다.\n\n- 지형과 거점\n  지형에 따라 부대의 이동, 방어, 탐지 성능이 달라집니다. 각 지형의 특성과 거점의 역할을 파악하여 유리한 진군 경로와 진형을 구상하는 것이 승리의 열쇠입니다.\n\n다채로운 전장과 300종 이상의 현대 병기\n- 다양한 크기의 전투 맵\n  작은 섬부터 여러 세력이 격돌하는 대규모 전장까지, 프리 모드에서 플레이할 수 있는 프리 맵 58개를 수록했습니. 전장과 세력, 승리 조건에 맞춰 다양한 전략에 도전해 보십시오.\n\n- 300종 이상의 현대 병기\n  전차, 전투기, 공격 헬리콥터, 함정, 잠수함 등 300종 이상의 병기가 등장합니다. 지형과 적 부대에 맞는 병기를 선택하여 부대를 편성합니다.\n\n- 전술을 좌우하는 세부 병기 성능\n  병기마다 연료, 사기, 이동력, 탐지 범위, 고도별 방어력 등이 설정되어 있습니다. 무장별 사거리, 위력, 탄약 수 역시 병기 선택에 영향을 줍니다.\n\n- 임무에 따라 역할을 바꾸는 무장 교체\n  일부 항공기는 무장을 교체해 임무를 변경할 수 있습니다. 대공·대지·대함 임무에 알맞은 장비를 선택하여 같은 항공기를 다른 역할에 활용할 수 있습니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/816d1ec3ac097bcc7c1f9fb64892c67fc1e9057818ec97f641d85b714f169b91.jpg",
+        "id": "04008D9025474000",
+        "intro": "전략이라는 이름의 신념",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Daisenryaku SSB 2",
+        "nsuId": 70010000141467,
+        "numberOfPlayers": 1,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a033e109b42c00155dedeed0c04cb016023e4a353c6c021e8128367c29dcf8c8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/929d97e36f66e40fca92ba281e4058d4e892247b83c66f014c31c0d4d9f0c49b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9fa70c4eca803faa51998d7a3e28fd4b64fac3076f33116edcf16d0db80ab31d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/39399335ee8de5c959a5ddf7cf80dfa261a3a23e518e40bb5d77660dd5036e1f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/42dbe68b1c3b5a8560d1ea4f91f32fc59ec7ff09d2349a33962d18f0df408914.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000141491": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/222c85dfe9d0806a2278706dac77bad0c4816c1f3f5a15e356bdcdc3c3e91f60.jpg",
         "category": [
@@ -467163,6 +467621,47 @@
         "size": 73400320,
         "version": null
     },
+    "70010000143470": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f07c540bc76b84478c48bfa1b529484d98df92d9a4426c951831a38fdf7a2008.jpg",
+        "category": [
+            "RPG",
+            "어드벤처"
+        ],
+        "description": "천 년 전, 신성은 세계와 여섯 개의 알을 만들었다. 그 알에서 태어난 영수는 번영을 맡았지만 반역했다. 분노한 신성은 그들을 봉인하고 사라지며, 인류와 신의 검, 희망의 씨앗을 남겼다. 이제 새로운 영웅이 깨어난다…\n\n향수를 자극하는 픽셀 아트 RPG! 클래식 턴제 전투, 보드 게임식 성장, 다양한 커스터마이즈 직업. 아이템을 모으고, 원더 스킬을 해방하며, 이야기와 함께 진화하는 영수 동료를 키워라. 룰렛을 돌려 강해지고, 봉인된 전설의 진실을 밝혀라!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/fb3f2ee078b9255bec46974b9598438a3fd528b54acf217705affcd67d97b6d0.jpg",
+        "id": "0100EDC02609A000",
+        "intro": "픽셀 아트 판타지 RPG에서 영수와 보드 게임 성장을 마스터!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Dragon Spira - Nintendo Switch 2 Edition",
+        "nsuId": 70010000143470,
+        "numberOfPlayers": 1,
+        "publisher": "KEMCO",
+        "rating": 15,
+        "ratingContent": [
+            "약물",
+            "인게임 구매"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/188c36180e04d8d219be399736dc5074b998606f3269e2adf93f0395b44a39f7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/79f264d5fe39d68e427249f7321d1c9303d2343de0328203c532d333da017394.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d2905236efdeb603dea3288f46faaec20a57493e96e19f9eeb87d0398877b590.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/54808e7c07d6263a03e2f77074aa4cb86586ee5ee0390314754f830ff9e3f626.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a9487fe0b7234e3f78d0482a1c10ba7ad9461333430c6df3e76b4b74d07ce83a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/74ea8280d03d278aad0a51735b577a17af1aa5cc366d696fd1a2b7340c38768f.jpg"
+        ],
+        "size": 247463936,
+        "version": null
+    },
     "70010000143809": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/91b0f6cf664185d5f2b9cf14c305ceed57248675fad85faa77735b431e16eca8.jpg",
         "category": [
@@ -467204,6 +467703,48 @@
             "https://img-eshop.cdn.nintendo.net/i/2467afee4dcbbf5e2b264ae23fd86bf3646a614f23770dc035e97b47145d228c.jpg"
         ],
         "size": 105906176,
+        "version": null
+    },
+    "70010000144161": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3bb0a05d3811c69d2473aef7689635e9763106b8e21e57ead1990c5b9bfa02a5.jpg",
+        "category": [
+            "시뮬레이션",
+            "어드벤처",
+            "전략",
+            "기타"
+        ],
+        "description": "옷을 제작하고 가게를 입점시켜\n멋진 트렌드의 중심지를 완성해 보세요!\n\n옷 형태와 포인트 장식을 조합해 새로운 옷을 제작할 수 있습니다.\n제작한 옷을 가게에 진열하면 손님이 더 몰려들 거예요!\n\n옷 가게 외에도\n네일 아트와 향수 등 다양한 가게를 건설할 수 있죠.\n세련된 아이템이 한곳에 모인 꿈의 패션몰을 만들어 보세요.\n\n코디로 고민하는 손님에게 당신의 감각으로 제안해 보세요.\n특별한 옷으로 손님의 꿈이 이루어지면\n가게 모델이 되어 활약해 줄지도 몰라요.\n멋지게 코디해서 런웨이를 빛내 보세요.\n\n가게의 활약상이 SNS에서 화제가 되면…\n실력 있는 점원이 패션 배틀을 신청하기도 한다는데?!\n배틀에서 멋지게 승리하면 새로운 의상 장르를 개척할 수 있을지도 모르죠.\n\n이제 도시의 패션은 당신에게 달렸습니다.\n패션 리더도 감탄할 최고의 패션몰을 만들어 보세요!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/b735b731522798e03f7c5f3e76d73e3cfdbb58bc5837d0b7bad1a6309e716cd2.jpg",
+        "id": "010041702A29C000",
+        "intro": "멋진 패션몰 경영 시뮬레이션 게임",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "패션몰 스토리 – Nintendo Switch 2 Edition",
+        "nsuId": 70010000144161,
+        "numberOfPlayers": 1,
+        "publisher": "Kairosoft",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/fdf3e4362d957b64da3104613ac930594ec74cbfdcc5a889dd12b0f3a5b8dce7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9759d296272e96d58011cffefd7063f0199434decca6a584331bce8dfccf23f4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/95a123aab7e04d5a7e9226aca28141282b2e4b0a9d820adc62184ff5f296c44b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eca49c5da80e15240cda323a28f37e4dc01346a8bd400c47c9ce21885e02822d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a842e526f3c0c8ecdaf48767a3d0e0991bb8f12daf35cb5b330006b4978e4e88.jpg"
+        ],
+        "size": 186646528,
         "version": null
     },
     "70030000006005": {
@@ -486786,6 +487327,32 @@
         "rightsId": null,
         "screenshots": null,
         "size": 4889509888,
+        "version": null
+    },
+    "70030000025657": {
+        "bannerUrl": null,
+        "category": null,
+        "description": null,
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": true,
+        "key": null,
+        "languages": null,
+        "name": "PICROSS S CLIMAX 체험판",
+        "nsuId": 70030000025657,
+        "numberOfPlayers": null,
+        "parentId": "0400028029572000",
+        "publisher": null,
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": null,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     },
     "70030000025686": {
@@ -763178,6 +763745,188 @@
         "size": 0,
         "version": null
     },
+    "70050000076126": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/51a69b7ad9052069372ba6e8b8dad59ac58ba81943411b6acaebde77145694e6.jpg",
+        "category": null,
+        "description": "게임에서 「폴리곤 알렉산더」를 불러내는 소환 마테리아입니다.\n※본 콘텐츠는 향후 유료로 판매될 수 있습니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "소환 마테리아: 폴리곤 알렉산더",
+        "nsuId": 70050000076126,
+        "numberOfPlayers": null,
+        "publisher": "Square Enix",
+        "rating": null,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270408,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076127": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b167b23966edb273f03f4b8b81b19baad4e46978c943569d56544977d17bf8b6.jpg",
+        "category": null,
+        "description": "『FINAL FANTASY VII REVELATION』의 추가 콘텐츠 「Story DLC 1: Sephiroth」입니다.\n본 콘텐츠는 2027년 겨울 이후, 2028년 봄 무렵까지 순차적으로 배포할 예정입니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "FINAL FANTASY VII REVELATION Story DLC 1: Sephiroth",
+        "nsuId": 70050000076127,
+        "numberOfPlayers": null,
+        "publisher": "Square Enix",
+        "rating": null,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20281231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076128": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6daa82529f504084b3108fbd8fd4cdbd46c58d2b2d6a7a3025852ec8fa1896cb.jpg",
+        "category": null,
+        "description": "『FINAL FANTASY VII REVELATION』의 추가 콘텐츠 「Story DLC 2: Vincent & the Turks」입니다.\n본 콘텐츠는 2027년 겨울 이후, 2028년 봄 무렵까지 순차적으로 배포할 예정입니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "FINAL FANTASY VII REVELATION Story DLC 2: Vincent & the Turks",
+        "nsuId": 70050000076128,
+        "numberOfPlayers": null,
+        "publisher": "Square Enix",
+        "rating": null,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20281231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076129": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/557f957826f0cc7c8c4964dc8c45bbebc4b4c5ada5fda520df6e63342b7554b5.jpg",
+        "category": null,
+        "description": "전투 종료 시 MP가 조금 회복되는 팔찌입니다.\n※본 콘텐츠는 향후 유료로 판매될 수 있습니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "방어구: 아스트라 브레스",
+        "nsuId": 70050000076129,
+        "numberOfPlayers": null,
+        "publisher": "Square Enix",
+        "rating": null,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270408,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076130": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8312ad750c94296230ed563875500720e0cc648aee8fe57fd4ce69251e7f5b29.jpg",
+        "category": null,
+        "description": "리미트기 사용 시 HP가 회복되는 효과가 있는 초커입니다.\n※본 콘텐츠는 향후 유료로 판매될 수 있습니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "액세서리: 블레이즈 초커",
+        "nsuId": 70050000076130,
+        "numberOfPlayers": null,
+        "publisher": "Square Enix",
+        "rating": null,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270408,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076131": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0b18a309e62bc2f54f66b908c7f5f7dd910c79f9f6bd8d841dda5efc96cc1360.jpg",
+        "category": null,
+        "description": "『FINAL FANTASY VII REVELATION』의 아이템 세트입니다.\n\n본 상품에는 다음 디지털 콘텐츠가 포함됩니다.\n・액세서리: 트리트 초커(적을 쓰러뜨리면 HP가 약간 회복)\n・모험 아이템 세트(모험 초반에 도움이 되는 아이템 세트)\n※각종 디지털 콘텐츠는 향후 유료로 판매될 수 있습니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "액세서리: 트리트 초커&모험 아이템 세트",
+        "nsuId": 70050000076131,
+        "numberOfPlayers": null,
+        "publisher": "Square Enix",
+        "rating": null,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270408,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076138": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9506139405c0419693d2089aaf020dea7071c1f8aca86c330f606e1a6ef83332.jpg",
+        "category": null,
+        "description": "『Square Enix Digital Content Viewer』는 PC 웹 브라우저에서 이용할 수 있습니다. 다음 URL을 사용해 주십시오.\n\nhttps://d-viewer.square-enix.com/\n\n1. 시작 화면에서 「Square Enix 계정으로 로그인」을 선택하여 로그인합니다.\n(계정 취득 방법은 (https://secure.square-enix.com/) 참조)\n2. 메인 메뉴에서 「시리얼 코드 입력」으로 이동합니다.\n3. 상품 결제 후 도착하는 메일에 기재된 시리얼 코드를 입력합니다.\n4. 타이틀 리스트에서 본 콘텐츠를 볼 수 있습니다.\n\n※디지털 아트북과 디지털 미니 사운드트랙(이하 「본 콘텐츠」)은 『Square Enix Digital Content Viewer』를 통해 감상하실 수 있습니다.\n※『Square Enix Digital Content Viewer』는 SQUARE ENIX가 제공하는 디지털 콘텐츠 감상 서비스입니다. 이를 사용하여 디지털 아트북이나 디지털 사운드트랙과 같은 SQUARE ENIX 작품의 디지털 콘텐츠를 감상하실 수 있습니다.\n※본 콘텐츠를 감상하시려면 SQUARE ENIX ACCOUNT 등록이 필요합니다.\n　등록 방법은 여기로(https://secure.square-enix.com/)\n※『Square Enix Digital Content Viewer』는 PC 웹 브라우저에서 이용하실 수 있습니다.\n※『Square Enix Digital Content Viewer』에 액세스하려면 닌텐도 e숍에서 결제가 완료된 뒤에 도착하는 메일에 기재된 액세스용 URL과 코드가 필요합니다. 메일 수신 설정을 미리 확인하여 주시기 바랍니다.\n※닌텐도 e숍의 결제 완료는 발매 7일 전부터 순차적으로 이루어지지만, 『Square Enix Digital Content Viewer』에 액세스할 수 있게 되는 것은 발매일 이후부터입니다.\n※이용 시 발생하는 데이터 통신 요금은 고객 부담입니다.\n※각종 디지털 콘텐츠는 향후 유료로 판매될 수 있습니다.\n\n■Square Enix Digital Content Viewer 대응 언어:\n・인터페이스: 한국어, 일본어, 영어, 프랑스어, 독일어, 이탈리아어, 스페인어, 중국어(번체자), 중국어(간체자)\n\n■디지털 아트북 및 디지털 미니 사운드트랙 대응 언어:\n・인터페이스: 일본어, 영어",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "디지털 미니 사운드트랙 & 디지털 아트북",
+        "nsuId": 70050000076138,
+        "numberOfPlayers": null,
+        "publisher": "Square Enix",
+        "rating": null,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270408,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
     "70050000076142": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b331aceb87c858efd790ca780f13d8e0402819e7864b4428d1a21c02b8dc656f.jpg",
         "category": null,
@@ -779783,7 +780532,7 @@
         "name": "Supermarket Simulator: DLC Bundle",
         "nsuId": 70050000081824,
         "numberOfPlayers": null,
-        "publisher": "Silver Lining",
+        "publisher": "Silver Lining Interactive",
         "rating": 12,
         "ratingContent": [
             "폭력성"
@@ -782279,6 +783028,366 @@
             "https://img-eshop.cdn.nintendo.net/i/3356fa4815cb53f310c1f37c335d23a9798785bf27d69a10c75ab3ba5b621a25.jpg"
         ],
         "size": 786432000,
+        "version": null
+    },
+    "70050000085463": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/73d7906985b1445a8c5f01c95909d5ecb0cfa3cb731e8f55f9f86acc7578c92b.jpg",
+        "category": null,
+        "description": "\"UK\" Weapon, Map & BGM Pack은 Daisenryaku SSB 2(Nintendo Switch™2 버전)에 추가 생산 타입 \"UK\"와 맵, 병기, BGM을 더하는 다운로드 콘텐츠입니다.\n\n수록 내용:\n- 추가 생산 타입 \"UK\"\n\n- 추가 병기\n  - Tempest\n  - EF-2000 Typhoon\n  - Apache AH.Mk.1\n  - Wildcat AH.1\n  - SA 330 Puma\n  - Challenger 3\n  - Challenger 2\n  - AJAX IFV\n  - Warrior IFV\n  - ARES APC\n  - FV432\n  - FV107 Scimitar\n  - AS-90 Braveheart 155mm SPH\n  - Starstreak\n  - CAMM\n  - Special Air Service\n  - Daring-class DD\n  - Inspiration-class Frigate\n  - Glasgow-class Frigate\n  - Duke-class Frigate\n  - Queen Elizabeth-class CVF\n  - Albion-class LPD\n  - Dreadnought-class SSBN\n  - Astute-class SSN\n  - Vanguard-class SSBN\n\n- 추가 맵\n  - European Front\n  - Falklands Conflict\n  - Beyond the Canal\n\n- 추가 BGM\n  - Union Force",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D9025475082",
+        "ids": [
+            "04008D9025475082"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"UK\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085463,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085464": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4cbc9a42fa7860759ca9fe8512c035d4cac1a3575cf28871ae53ca75edf9de26.jpg",
+        "category": null,
+        "description": "\"Iran\" Weapon, Map & BGM Pack은 Daisenryaku SSB 2(Nintendo Switch™2 버전)에 추가 생산 타입 \"Iran\"과 맵, 병기, BGM을 더하는 다운로드 콘텐츠입니다.\n\n수록 내용:\n- 추가 생산 타입 \"Iran\" (2026년 3월 출시)\n\n- 추가 병기\n  - F-14A(M) Tomcat\n  - F-4E Phantom II\n  - Sa'eqeh\n  - Azarakhsh\n  - AB-212 ASW\n  - Karrar\n  - Suleiman-402\n  - Boragh\n  - Raad-2\n  - Qiam\n  - Kowsar 3\n  - Guerrilla Infantry\n  - Moudge-class Frigate\n  - Alvand-class Frigate\n  - Makran (Converted Carrier)\n  - Hengam-class LST\n  - Type 877 SS\n  - F-14 ST21 (Production Type: USA)\n\n- 추가 맵\n  - European Front\n  - Falklands Conflict\n  - Beyond the Canal\n\n- 추가 BGM\n  - Shadow Lion",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D902547508C",
+        "ids": [
+            "04008D902547508C"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"Iran\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085464,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085465": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/97b3aa5c570b07f9acd230f232354734e70c11be71e61d429afa3941c8abbf08.jpg",
+        "category": null,
+        "description": "\"Sweden\" Weapon, Map & BGM Pack은 Daisenryaku SSB 2(Nintendo Switch™2 버전)에 추가 생산 타입 \"Sweden\"과 맵, 병기, BGM을 더하는 다운로드 콘텐츠입니다.\n\n수록 내용:\n- 추가 생산 타입 \"Sweden\" (2026년 4월 출시)\n\n- 추가 병기\n  - JAS 39E Gripen\n  - JAS 39 Gripen\n  - Hkp.9A\n  - NH90 NFH\n  - Hkp.14\n  - Hkp.15A\n  - Strv 123B / Leopard 2A8 (Production Type: Germany)\n  - Strv 103\n  - Pvrbv 551\n  - Strf 9040 IFV\n  - Archer\n  - Grkpbv 90120 SPM\n  - Lvkv 90 AA Vehicle\n  - Lvrbv 701\n  - Visby-class Corvette\n  - Göteborg-class Corvette\n  - Stockholm-class Corvette\n  - Gotland-class SS\n\n- 추가 맵\n  - Gotland War\n  - Ice Invasion\n  - Lion of the North\n\n- 추가 BGM\n  - Scandinavian Elk",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D9025475096",
+        "ids": [
+            "04008D9025475096"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"Sweden\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085465,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085476": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3405358672f0bfa10f2a863cf7eabba3bf3bc68d4d31c31bb1d3765f20e6e226.jpg",
+        "category": null,
+        "description": "\"France\" Weapon, Map & BGM Pack은 Daisenryaku SSB 2(Nintendo Switch™2 버전)에 추가 생산 타입 \"France\"와 맵, 병기, BGM을 더하는 다운로드 콘텐츠입니다.\n\n수록 내용:\n- 추가 생산 타입 \"France\" (2026년 5월 출시)\n\n- 추가 병기\n  - Rafale\n  - Jaguar A\n  - Rafale M\n  - Tiger HAD\n  - SA 342M Gazelle\n  - Lynx A.S.W.\n  - SA 330 Puma\n  - Leclerc XLR\n  - AMX-56 Leclerc\n  - AMX-10RC\n  - VBCI\n  - VAB\n  - EBRC Jaguar\n  - AMX 30 AuF1 155mm SPH\n  - Caesar 155mm SPH\n  - Foudre\n  - AMX-30R Roland\n  - SAMP/T\n  - Amiral Ronarc'h-class DD\n  - Forbin-class DD\n  - Aquitaine-class FF\n  - Charles de Gaulle\n  - Mistral-class LHD\n  - Suffren-class SSN\n  - Rubis-class SSN\n  - Le Triomphant-class SSBN\n\n- 추가 맵\n  - March on Paris\n  - Operation Overlord\n  - Napoleon 1815\n\n- 추가 BGM\n  - Noblesse Oblige",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750A0",
+        "ids": [
+            "04008D90254750A0"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"France\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085476,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085508": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/434768c31f5e62fba2bc4d13764d55f152cec56c510736c49a1275c28cc71f5f.jpg",
+        "category": null,
+        "description": "Weapon Catalog 2 & Soundtrack Pack은 Daisenryaku SSB 2의 병기 도감 2와 사운드트랙을 수록하여 게임의 세계관과 설정을 더욱 깊이 즐길 수 있는 콘텐츠입니다.\n\n수록 내용:\n- Daisenryaku - Weapon Catalog 2\n  Daisenryaku SSB 2에 등장하는 병기 192종의 데이터를 수록한 디지털 도감입니다. 각 병기의 설명과 게임 내 능력치를 한곳에서 확인할 수 있습니다.\n  일본어판에는 이카로스 출판사의 『MILITARY CLASSICS』 편집부 협력으로 제작한 28페이지 분량의 신규 특집 기사도 수록됩니다. 최신 자위대 장비를 비롯한 일본과 미국의 병기를 사진과 함께 소개합니다.\n  (전작에 등장한 병기는 \"Daisenryaku - Weapon Catalog\"에 수록되어 있습니다.)\n\n- Daisenryaku SSB 2 - Soundtrack\n  Daisenryaku SSB 2에 사용된 BGM 16곡을 담은 사운드트랙입니다.\n\n<수록곡>\n- Spirit '90\n- Wilderness\n- Signs of War\n- Close Call\n- All-Out Strike\n- Great Justice America\n- Hypothetical Enemy\n- Slave to Capitalism\n- Indomitable Spirit\n- Sculpted Physique\n- Price of Dominion\n- Iron Discipline\n- Pledged Resistance\n- Ready for Action\n- Glorious Victory\n- Price of Life",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750AA",
+        "ids": [
+            "04008D90254750AA"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Weapon Catalog 2 & Soundtrack Pack",
+        "nsuId": 70050000085508,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085509": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cef96aea97db4aed1bf02eb4447befa55ede2f8814c9bf2302d6b73257d4a2c3.jpg",
+        "category": null,
+        "description": "Daisenryaku SSB 2에 \"Asuka-class Test Ship\"을 추가합니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D9025475078",
+        "ids": [
+            "04008D9025475078"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Season Pass Bonus \"Asuka-class Test Ship\"",
+        "nsuId": 70050000085509,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085510": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7b58f8d5916343fc3e2d48ea8339757e9e80a44f9f6e6c39ca537e8ba3db6de1.jpg",
+        "category": null,
+        "description": "Daisenryaku SSB 2에 \"Su-47 Berkut\"이 추가됩니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D902547506E",
+        "ids": [
+            "04008D902547506E"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Ultimate Bonus \"Su-47 Berkut\"",
+        "nsuId": 70050000085510,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085511": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fb435ddd972a79a62a9ede26905a68e48dc2ace37434458936b52776ca31fee4.jpg",
+        "category": null,
+        "description": "Power-Up Kit은 Daisenryaku SSB 2(Nintendo Switch™2 버전)용 다운로드 콘텐츠입니다. 육성한 부대를 이어 가며 총 30개 맵을 공략하는 캠페인 모드, 추가 생산 타입 \"Pakistan\", 추가 BGM 등이 포함됩니다.\n\n캠페인 모드에서는 생산 타입을 선택하고 부대를 육성하며 5개 작전 구역을 공략합니다. 맵을 클리어하면 생산할 수 있는 새로운 병기가 늘어나며, 육성한 부대를 다음 전장으로 이끌어 전력을 발전시킬 수 있습니다.\n\n수록 내용:\n- 캠페인 모드\n\n- 추가 생산 타입 \"Pakistan\"\n\n- 추가 병기\n  - Haider\n  - Al-Khalid\n  - Hamza Armored Vehicle\n  - SH-15 Wheeled 155mm SPH\n  - Fatah MLRS\n  - Alamgir\n  - Tughril-class Frigate\n  - Jinnah-class Frigate\n  - Hangor-class Submarine\n  - Guerrilla Infantry\n\n- 추가 맵\n  - Battle of Yashima\n  - Battle for Hokuriku\n  - Battle of Dannoura\n  - Battle for Tohoku\n  - Battle for Kyushu\n  - Battle for Hokkaido\n  - Battle for the Highlands\n  - Eastern Plains Battle\n  - Mountain Campaign\n  - Battle of the Strait\n  - Southern Seas Campaign\n  - Tengen Campaign\n  - War of Independence\n  - Mexican-American War\n  - Siege of Vicksburg\n  - Battle of the East Coast\n  - Cuban Missile Crisis\n  - Across the Bering Strait\n  - Far East II\n  - Signal Fires of Gyerim\n  - Talons and Fangs of Garuda\n  - Storm Clouds Over the Malacca Strait\n  - Crossroads of the Archipelago\n  - Mekong Twilight\n  - Battle for Citadel Albion\n  - Battle for Iron Heritage\n  - Battle of Hürtgen Forest\n  - Alpine Triangle\n  - Compass of Four Kings\n  - Rhineland Breakthrough\n\n- 추가 BGM\n  - Markhor of the Cliff\n\n- 특전(게임 내에서 사용할 수 있는 병기)\n  - Power-Up Kit 특전: XB-70 Valkyrie",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750D2",
+        "ids": [
+            "04008D90254750D2"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Power-Up Kit",
+        "nsuId": 70050000085511,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085512": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b6c3e474cde9eb9e725af1546bc31eeced89c685a2f62253374cff1a52b4d69a.jpg",
+        "category": null,
+        "description": "\"India\" Weapon, Map & BGM Pack은 Daisenryaku SSB 2(Nintendo Switch™2 버전)용 다운로드 콘텐츠입니다. 추가 생산 타입 \"India\", 맵, BGM을 수록하며, \"India\" 및 기존 생산 타입에도 새로운 병기를 추가합니다.\n\n수록 내용:\n- 추가 생산 타입 \"India\"\n\n- 추가 병기\n  - HAL AMCA\n  - Tejas\n  - Mi-35\n  - HAL Prachand\n  - Zorawar\n  - Arjun\n  - Bhim 155mm SPH\n  - Prithvi\n  - Visakhapatnam-class DD\n  - Shivalik-class FF\n  - Talwar-class FF\n  - Kamorta-class Corvette\n  - Vikrant\n  - Jalashwa\n  - Arihant-class SSBN\n  - Kalvari-class SS\n  - Sakura-class Patrol Vessel (Production Type: Japan)\n  - Type 100 MBT (Production Type: China)\n  - Fujian (Production Type: China)\n  - Hai Kun-class Submarine (Production Type: Other)\n  - KF-21 Boramae (Production Type: South Korea)\n  - LAH-1 Mireuon (Production Type: South Korea)\n  - Choe Hyon-class DD (Production Type: North Korea)\n  - Type 25 SSM (Production Type: Japan)\n  - NMESIS (Production Type: USA)\n  - K-300P Bastion-P (Production Type: Russia)\n  - YJ-12B (Production Type: China)\n  - Hsiung Feng III (Production Type: Other) *もしくはTaiwan（Steamの場合）\n  - SSM-700K Haeseong (Production Type: South Korea)\n  - Padasuri-6 (Production Type: North Korea)\n  - Anti-Ship Missile (Production Type: Common)\n\n- 추가 맵\n(DLC \"Power-Up Kit\"을 보유한 경우 캠페인 모드에도 추가됩니다.)\n  - Kurukshetra\n  - Tear of Ceylon\n  - Indus Watershed\n  - Impregnable Valley\n  - Sky Fortress\n  - Afterglow of Shambhala\n\n- 추가 BGM\n  - Bengal Tiger",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750B4",
+        "ids": [
+            "04008D90254750B4"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"India\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085512,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085513": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/88f7338b904969fb06efd1889abf9080276b230b5c902152c2354acd79ee4ee6.jpg",
+        "category": null,
+        "description": "Weapon Catalog 2 EX & Soundtrack EX Pack은 Daisenryaku SSB 2의 병기 도감 2 EX와 사운드트랙 EX를 수록하여 게임의 세계관과 설정을 더욱 깊이 즐길 수 있는 콘텐츠입니다.\n\n수록 내용:\n- Daisenryaku - Weapon Catalog 2 EX\n  Daisenryaku SSB 2에 등장하는 병기 170종의 데이터를 수록한 디지털 도감입니다. 각 병기의 설명과 게임 내 능력치를 한곳에서 확인할 수 있습니다.\n  *전작에 등장한 병기는 \"Daisenryaku - Weapon Catalog\"에, Daisenryaku SSB 2의 그 밖의 병기는 \"Daisenryaku - Weapon Catalog 2\"에 수록되어 있습니다.\n\n- Daisenryaku SSB 2 - Soundtrack EX\n  Daisenryaku SSB 2에 사용된 BGM 15곡을 담은 사운드트랙입니다.\n\n<수록곡>\n- Union Force\n- Shadow Lion\n- Scandinavian Elk\n- Noblesse Oblige\n- Campaign\n- Last Shield\n- Great Army\n- Red Bear\n- Power Innovation\n- Smart Balancer\n- Hot Soul\n- Shining Glory\n- Markhor of the Cliff\n- Bengal Tiger\n- Kangaroo Punch",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750E6",
+        "ids": [
+            "04008D90254750E6"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Weapon Catalog 2 EX & Soundtrack EX Pack",
+        "nsuId": 70050000085513,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085514": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/54425ad5b97a05423bcdd68926764367ff9a83c36a035696041b362051f90307.jpg",
+        "category": null,
+        "description": "Daisenryaku SSB 2에 \"YF-23 Black Widow II\"가 추가됩니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750DC",
+        "ids": [
+            "04008D90254750DC"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - Season Pass 2 Bonus \"YF-23 Black Widow II\"",
+        "nsuId": 70050000085514,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000085516": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4d1fac3a3337d5ebcbe9a44d0c075b1c8c5db718fb351376a941715fabf03263.jpg",
+        "category": null,
+        "description": "\"Australia\" Weapon, Map & BGM Pack은 Daisenryaku SSB 2(Nintendo Switch™2 버전)용 다운로드 콘텐츠입니다. 추가 생산 타입 \"Australia\", 맵, BGM을 수록하며, \"Australia\" 및 기존 생산 타입에도 새로운 병기를 추가합니다.\n\n수록 내용:\n- 추가 생산 타입 \"Australia\"\n\n- 추가 병기\n  - Tiger ARH\n  - CH-47 Chinook\n  - AS21 Redback\n  - Bushmaster\n  - AS9 Huntsman SPH\n  - NASAMS\n  - SEA3000\n  - SSN-AUKUS\n  - Hobart-class DDG\n  - Anzac-class Frigate\n  - Hunter-class Frigate\n  - Canberra-class LHD\n  - Collins-class SS\n  - M1A2 SEP Abrams (Production Type: USA, Australia, Other)\n  - PrSM (Production Type: USA, UK, Australia)\n  - MADIS (Production Type: USA)\n  - 2S35 Koalitsiya-SV (Production Type: Russia)\n  - S-500 Prometey (Production Type: Russia)\n  - IRIS-T SLM (Production Type: Germany, Sweden)\n  - Type 127 Frigate (Production Type: Germany)\n  - Eitan Wheeled APC (Production Type: Israel)\n  - XQ-58A Valkyrie (Production Type: USA)\n  - S-70 Okhotnik (Production Type: Russia)\n\n- 추가 맵\n(DLC \"Power-Up Kit\"을 보유한 경우 캠페인 모드에도 추가됩니다.)\n  - Blue Mountains\n  - Frontier Wars\n  - Taranaki Mist\n  - Tropical Front\n  - Ironbottom Sound\n  - Hegemony of the Ocean\n\n- 추가 BGM\n  - Kangaroo Punch",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04008D90254750C8",
+        "ids": [
+            "04008D90254750C8"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 - \"Australia\" Weapon, Map & BGM Pack",
+        "nsuId": 70050000085516,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     },
     "70070000001521": {
@@ -886957,8 +888066,13 @@
         "nsuId": 70070000036354,
         "numberOfPlayers": null,
         "publisher": "Ubisoft",
-        "rating": null,
-        "ratingContent": [],
+        "rating": 0,
+        "ratingContent": [
+            "폭력성",
+            "공포",
+            "사용자 상호작용",
+            "인게임 구매"
+        ],
         "region": null,
         "releaseDate": 20261203,
         "rightsId": null,
@@ -898265,6 +899379,42 @@
         "size": 15309209600,
         "version": null
     },
+    "70070000038898": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3cb061734545cd71fc8c4a554770ab4255f6122225fe6f6033166b909fbd1635.jpg",
+        "category": null,
+        "description": "※이 소프트웨어는 Nintendo Switch™ 2 전용입니다. Nintendo Switch™에서는 사용할 수 없으므로 주의하여 주시기 바랍니다.\n\n『로맨싱 사가 3 데스티니스 유나이티드』 게임 본편과 변경용 의상, 장비, 전투 BGM 변경, 진형, 트레이드용 아이템, 매스 컴뱃용 아이템으로 구성된 디지털 특전을 세트 구매할 수 있는 상품입니다.\n\n■디지털 디럭스 에디션 내용:\n『로맨싱 사가 3 데스티니스 유나이티드』 게임 본편\n\n「주인공 8명의 원작풍 변경용 의상 패키지」\n　・율리안의 변경용 의상\n　・토마스의 변경용 의상\n　・미카엘의 변경용 의상\n　・하리드의 변경용 의상\n　・사라의 변경용 의상\n　・엘렌의 변경용 의상\n　・모니카의 변경용 의상\n　・카탈리나의 변경용 의상\n\n「주인공 8명의 캐릭터 캔 배지」\n　・주인공의 도트 그래픽이 그려진 캔 배지 장비 8개\n\n「사가 시리즈 전투 BGM 패키지」 10곡\n　・『Romancing SaGa』\n　　The Conflict, Beat Them Up!\n　・『Romancing SaGa -Minstrel Song-』\n　　A Prelude to Bloodshed, Divine Provocation\n　・『Romancing SaGa 2』\n　　Battle of the Emperor, Clash with Kzinssie\n　・『로맨싱 사가 2 리벤지 오브 더 세븐』\n　　Battle of the Emperor, Clash with Kzinssie\n　・『SaGa Frontier』\n　　Battle #1, Battle #5\n※수록곡을 게임 속 배틀 BGM으로 설정할 수 있습니다.\n\n「추가 진형 패키지」\n　・임페리얼 크로스\n　・어설트 팽\n　・홀리 월\n\n「트레이드용 아이템 패키지」\n　・아이템: 시논 술집 권리서\n　・추가 물건: 시논 술집\n　・추가 그룹 기술: 시논의 개척 정신\n\n「매스 컴뱃용 아이템 패키지」\n　・아이템: 고블린 비전 병법서\n　・진형: 고블린 어택\n　・작전: 포효\n\n■디지털 디럭스 에디션 예약 특전:\n「72시간 얼리 액세스권」\n\n※「주인공 8명의 원작풍 변경용 의상 패키지」, 「사가 시리즈 전투 BGM 패키지」는 다운로드 후에 게임 속 메인 메뉴>옵션>특전에서 확인할 수 있습니다.\n※「주인공 8명의 캐릭터 캔 배지」, 「추가 진형 패키지」, 「트레이드용 아이템 패키지」, 「매스 컴뱃용 아이템 패키지」는 게임을 시작한 후에 로안느 마을이나 뮬스 항구에 있는 보물 상자에서 받을 수 있습니다.\n※이 세트에 포함되는 상품은 단품으로 구입할 수도 있습니다. 중복하여 구입하지 않도록 주의해 주시기 바랍니다.\n※이 상품을 이용하시려면 최신 버전으로 업데이트해야 합니다.\n\n【『로맨싱 사가 3 데스티니스 유나이티드』란?】\n1995년에 일본에서 밀리언셀러를 기록한 『로맨싱 사가 3』가 풀 리메이크로 돌아옵니다.\n「사가」 시리즈의 팬은 물론이고 처음 접하는 유저도 즐겁게 플레이할 수 있는 작품입니다.\n\n※2026년 11월 24일에 디지털 디럭스 에디션의 특전 내용에 관한 설명문을 갱신하였습니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "8명의 주인공 중 하나를 선택하여 「숙명의 아이」를 둘러싼 운명에 도전하는 커맨드 RPG.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "로맨싱 사가 3 데스티니스 유나이티드 디지털 디럭스 에디션",
+        "nsuId": 70070000038898,
+        "numberOfPlayers": null,
+        "publisher": "Square Enix",
+        "rating": 15,
+        "ratingContent": [
+            "선정성",
+            "폭력성",
+            "약물"
+        ],
+        "region": null,
+        "releaseDate": 20270201,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/64ecdef354a9c65820c6361278160748b6119dec51717481aa86842c5e1087aa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4bab0e3f1497eaa2646c52e24787b4d921d03101133fdb8aa869a9a11178da4a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e54ad57b21e1f85dea7b4ffc3544ca1decc7ff4619c4feeb9b8481502d352eb3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cd2307c6ded3584ff415c4063c7035a4e8a2e1e764658a3a0725090a3a8e8da8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9c05877bc8d4ca853efdc510c5389d65e7a99336a30b053cb69f6cb13c2b2617.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eded174eb203ddca39aea4423fc5f73e7456e236bcd9a2708e5f75d230bdf6f8.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70070000038904": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6577a9d82d42361d442c054e3f8bb0d3f3a00b798eb0acfeeb529e42b60a2672.jpg",
         "category": null,
@@ -902377,7 +903527,7 @@
     "70070000039925": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bc75de0c2e86fd2593de9c3fe5ea44913b788b721824b4eeeec36af83c323730.jpg",
         "category": null,
-        "description": "1991년 탄생 이후 90년대 격투 게임 붐을 이끌어 온 SNK의 인기 격투 게임 시리즈 『아랑전설』. 그 최신작인 『아랑전설 시티 오브 더 울브스』가 Nintendo Switch 2로 등장!\n\n<상품 내용>\n게임 본편\n\nSeason Pass 1\n・앤디 보가드\n・켄, 추가 스테이지\n・죠 히가시\n・춘리\n・미스터 빅, 추가 스테이지\n\nSeason Pass 2\n・김재훈, 추가 스테이지\n・나이트메어 기스\n・블루 마리, 추가 스테이지\n・볼프강 크라우저, 추가 스테이지\n・미스터 가라데, 추가 스테이지\n・켄시로, 추가 스테이지\n\nSeason Pass 3\n・DLC 캐릭터 '릭 스트라우드'\n・DLC 캐릭터 '덕 킹'\n・DLC 캐릭터 '김갑환'\n・DLC 캐릭터 '사노 만지로' '류구지 켄', 추가 스테이지\n・DLC 캐릭터 '라오콘', 추가 스테이지 (2026년 11월 19일 배포 예정)\n・DLC 캐릭터 '?????' (2026년 12월 배포 예정)\n・추가 스테이지\n\n■대전을 더욱 뜨겁게 해줄 'REV 시스템'을 새롭게 탑재!\n대전 시작부터 다양한 특수 공격을 사용할 수 있는 'REV 시스템'을 새롭게 탑재! 'REV 게이지'가 한계에 도달할 때까지 'REV 아츠'와 'REV 액셀', 그리고 S.P.G.존에서 'REV 블로' 등의 사용이 가능. 'REV 시스템'으로 더욱 짜릿한 배틀을 실현!\n\n■초보자부터 상급자까지 폭 넓게 즐길 수 있는 2가지 조작 스타일!\n테크니컬한 조작 스타일인 '아케이드 스탠스'와, 방향키와 버튼 하나 조합으로 화려한 필살기와 콤보를 사용할 수 있는 '스마트 스탠스' 중에서 하나를 선택할 수 있다. 격투 게임 초보자부터 상급자에 이르기까지 자신의 실력과 레벨에 맞춰 대전을 즐겨보자!\n\n■싱글 플레이용 RPG 모드로 'EOST (EPISODES OF SOUTH TOWN)'을 새롭게 탑재\n욕망으로 가득한 사우스 타운을 무대로 다양한 조건을 클리어 하면서 경험치와 보수를 획득. 레벨업과 스킬 장비를 통해 캐릭터를 육성. 각지의 보스를 쓰러뜨리고 사우스 타운을 제패하라!\n※'EOST'를 즐기기 위해서는 인터넷에 접속하여 데이트를 실시해야 합니다.",
+        "description": "1991년 탄생 이후 90년대 격투 게임 붐을 이끌어 온 SNK의 인기 격투 게임 시리즈 『아랑전설』. 그 최신작인 『아랑전설 시티 오브 더 울브스』가 Nintendo Switch 2로 등장!\n\n<상품 내용>\n게임 본편\n\nSeason Pass 1\n・앤디 보가드\n・켄, 추가 스테이지\n・죠 히가시\n・춘리\n・미스터 빅, 추가 스테이지\n\nSeason Pass 2\n・김재훈, 추가 스테이지\n・나이트메어 기스\n・블루 마리, 추가 스테이지\n・볼프강 크라우저, 추가 스테이지\n・미스터 가라데, 추가 스테이지\n・켄시로, 추가 스테이지\n\nSeason Pass 3\n・DLC 캐릭터 '릭 스트라우드'\n・DLC 캐릭터 '덕 킹'\n・DLC 캐릭터 '김갑환'\n・DLC 캐릭터 '사노 만지로' '류구지 켄', 추가 스테이지\n・DLC 캐릭터 '라오콘', 추가 스테이지 (2026년 11월 19일 배포 예정)\n・DLC 캐릭터 '레이나' (2026년 12월 배포 예정)\n・추가 스테이지\n\n■대전을 더욱 뜨겁게 해줄 'REV 시스템'을 새롭게 탑재!\n대전 시작부터 다양한 특수 공격을 사용할 수 있는 'REV 시스템'을 새롭게 탑재! 'REV 게이지'가 한계에 도달할 때까지 'REV 아츠'와 'REV 액셀', 그리고 S.P.G.존에서 'REV 블로' 등의 사용이 가능. 'REV 시스템'으로 더욱 짜릿한 배틀을 실현!\n\n■초보자부터 상급자까지 폭 넓게 즐길 수 있는 2가지 조작 스타일!\n테크니컬한 조작 스타일인 '아케이드 스탠스'와, 방향키와 버튼 하나 조합으로 화려한 필살기와 콤보를 사용할 수 있는 '스마트 스탠스' 중에서 하나를 선택할 수 있다. 격투 게임 초보자부터 상급자에 이르기까지 자신의 실력과 레벨에 맞춰 대전을 즐겨보자!\n\n■싱글 플레이용 RPG 모드로 'EOST (EPISODES OF SOUTH TOWN)'을 새롭게 탑재\n욕망으로 가득한 사우스 타운을 무대로 다양한 조건을 클리어 하면서 경험치와 보수를 획득. 레벨업과 스킬 장비를 통해 캐릭터를 육성. 각지의 보스를 쓰러뜨리고 사우스 타운을 제패하라!\n※'EOST'를 즐기기 위해서는 인터넷에 접속하여 데이트를 실시해야 합니다.",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -910862,6 +912012,60 @@
             "https://img-eshop.cdn.nintendo.net/i/dd30fc06bba6867352709aa703d14f92fc0bed92467b0bc9c05f503a131892aa.jpg"
         ],
         "size": 1163919360,
+        "version": null
+    },
+    "70070000042556": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8a8cbe69b31e565de6f0546183e838a9e96531b4f5ddb04914431a5db1e91fd6.jpg",
+        "category": null,
+        "description": "Ultimate EX Edition은 Daisenryaku SSB 2 게임 본편과 별도 판매되는 시즌 1·2 추가 콘텐츠, 디지털 콘텐츠, 각종 특전 병기를 한데 모은 구성입니다.\n\nAdditional Production Type Season Pass와 Season Pass 2뿐만 아니라 Weapon Catalog 2 & Soundtrack Pack, Weapon Catalog 2 EX & Soundtrack EX Pack도 포함됩니다. 새로운 생산 타입과 병기, 맵을 즐기는 것은 물론 병기 정보와 BGM을 통해 Daisenryaku SSB 2의 세계를 더욱 깊이 체험할 수 있습니다.\n\n각 DLC와 디지털 콘텐츠의 상세 정보는 해당 상품 페이지를 확인해 주십시오.\n\n수록 내용:\n- 게임 본편\n  - Daisenryaku SSB 2\n- Daisenryaku SSB 2 - Additional Production Type Season Pass (Season Pass 1)\n  - DLC \"UK\" Weapon, Map & BGM Pack\n  추가 맵 3개 / 추가 병기 25종 / 추가 BGM 1곡\n  - DLC \"Iran\" Weapon, Map & BGM Pack\n  추가 맵 3개 / 추가 병기 18종 / 추가 BGM 1곡\n  - DLC \"Sweden\" Weapon, Map & BGM Pack\n  추가 맵 3개 / 추가 병기 18종 / 추가 BGM 1곡\n  - DLC \"France\" Weapon, Map & BGM Pack\n  추가 맵 3개 / 추가 병기 26종 / 추가 BGM 1곡\n- Daisenryaku SSB 2 - Season Pass 2\n  - DLC \"Power-Up Kit\"\n  추가 맵 30개 / 추가 병기 10종 / 추가 BGM 1곡\n  - DLC \"Australia\" Weapon, Map & BGM Pack\n  추가 맵 6개 / 추가 병기 23종 / 추가 BGM 1곡\n  - DLC \"India\" Weapon, Map & BGM Pack\n  추가 맵 6개 / 추가 병기 31종 / 추가 BGM 1곡\n- Daisenryaku SSB 2 - Weapon Catalog 2 & Soundtrack Pack\n  - Daisenryaku Weapon Catalog 2\n  - 사운드트랙\n- Daisenryaku SSB 2 - Weapon Catalog 2 EX & Soundtrack EX Pack\n  - Daisenryaku Weapon Catalog 2 EX\n  - Soundtrack EX\n- 특전(게임 내에서 사용할 수 있는 병기)\n  - Season Pass 1 특전: Test Ship Asuka\n  - Season Pass 2 특전: YF-23 Black Widow II\n  - Power-Up Kit 특전: XB-70 Valkyrie\n  - Ultimate Edition 특전: Su-47 Berkut",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "전략이라는 이름의 신념",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 Ultimate EX Edition",
+        "nsuId": 70070000042556,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70070000042557": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6ee745383bf1103781e4fa496cc5abd79ebe9c615f1c850c50364a819aadd64c.jpg",
+        "category": null,
+        "description": "Power-Up Edition은 Daisenryaku SSB 2 게임 본편과 별도 판매되는 DLC \"Power-Up Kit\", Power-Up Kit 특전 병기를 함께 구성한 상품입니다.\n\n\"Power-Up Kit\"에는 육성한 부대를 다음 전장으로 이어 가며 총 30개 맵을 돌파하는 캠페인 모드와 추가 생산 타입 \"Pakistan\" 등이 포함됩니다. 5개 작전 구역을 공략하며 부대를 육성하고 생산 가능한 병기를 늘려 나갈 수 있습니다.\n\nDLC \"Power-Up Kit\"의 맵, 병기 등 자세한 수록 내용은 해당 DLC의 상품 페이지를 확인해 주십시오.\n\n수록 내용:\n- 게임 본편\n  - Daisenryaku SSB 2\n- DLC \"Power-Up Kit\"\n  - 캠페인 모드\n  - 추가 생산 타입: Pakistan\n  - 추가 맵 30개\n  - 추가 병기 10종\n  - 추가 BGM 1곡\n- 특전(게임 내에서 사용할 수 있는 병기)\n  - Power-Up Kit 특전: XB-70 Valkyrie",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "전략이라는 이름의 신념",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Daisenryaku SSB 2 Power-Up Edition",
+        "nsuId": 70070000042557,
+        "numberOfPlayers": null,
+        "publisher": "Systemsoft beta",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261126,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     }
 }
