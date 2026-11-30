@@ -18518,6 +18518,38 @@
         "size": 0,
         "version": null
     },
+    "70050000084895": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/74b3ac732e4202724ab4406c5f6d746b61bbb613cfd8b7d33958637b8ef64ff3.jpg",
+        "category": null,
+        "description": "Featuring three anime songs, arranged for an optimal workout:\n\n・Magical Carnival!!\n・CHA-LA HEAD-CHA-LA from Dragon Ball Z\n・We Are! from ONE PIECE",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "010020101F805015",
+        "ids": [
+            "010020101F805015",
+            "010020101F805014",
+            "010020101F805013"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Anime Tune Pack Vol. 2",
+        "nsuId": 70050000084895,
+        "numberOfPlayers": null,
+        "publisher": "Nintendo",
+        "rating": 3,
+        "ratingContent": [
+            "In-game purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261125,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 59768832,
+        "version": null
+    },
     "70070000029649": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/28ddf561761cfa42025ef01dd443103bf017acdc84d4fe2ccfae12fa0986b646.jpg",
         "category": null,
