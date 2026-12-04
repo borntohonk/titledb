@@ -7824,8 +7824,8 @@
         "description": "Join Noah, Mio and their friends as they traverse epic landscapes, battle ferocious creatures and fight to break the never-ending cycle of violence that binds their homelands.\n\nThe Nintendo Switch 2 Edition adds the mythical new Hero, Shimmer, who can join you on your adventure! Shimmer is a speedy Attacker who can unleash devastating rapid-fire combos on her foes. She also wields the power of Foresight to see the future!\n\nDefeat as many enemies as you can in a defensive battle mode, exclusive to the Nintendo Switch 2 Edition. The more enemies you defeat, the more you’ll fill a gauge that you can use to strengthen your forces. Enhance your abilities, gain additional allies, but choose wisely – you’ll need to prepare well to defeat the almighty foe awaiting you at the end!",
         "developer": null,
         "frontBoxArt": null,
-        "iconUrl": null,
-        "id": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/be4402ec6556f50be0ec05ee9745061d69fcd970c5cc6b8aa134cbab9291c07e.jpg",
+        "id": "010074F013262000",
         "intro": "A tale of life, tying past to future",
         "isDemo": false,
         "key": null,
@@ -7837,15 +7837,20 @@
             "de",
             "it",
             "ko",
-            "zh",
-            "zh"
+            "zh-Hans",
+            "zh-Hant"
         ],
         "name": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
         "nsuId": 70010000122697,
         "numberOfPlayers": 1,
         "publisher": "Nintendo",
         "rating": 12,
-        "ratingContent": [],
+        "ratingContent": [
+            "Bad Language",
+            "Violence",
+            "Horror",
+            "In-game purchases"
+        ],
         "region": null,
         "releaseDate": 20261203,
         "rightsId": null,
@@ -7857,7 +7862,7 @@
             "https://img-eshop.cdn.nintendo.net/i/631835ad19670ccd97e005b7e28d5a45b5f26b8197f5d473f9d4ed6a15f2cd73.jpg",
             "https://img-eshop.cdn.nintendo.net/i/b77dbb87572dcfeeb73624c6a523e2793fe883a7ea1895deee0890a6fadaff88.jpg"
         ],
-        "size": 0,
+        "size": 15422455808,
         "version": null
     },
     "70010000122819": {
@@ -8433,6 +8438,56 @@
         "rightsId": null,
         "screenshots": null,
         "size": 12069109760,
+        "version": null
+    },
+    "70010000135066": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5ff65aabd3001a8c5d4cc4f85a297adfdca37499b21c97c21aa37beab7c77463.jpg",
+        "category": [
+            "Action",
+            "Adventure"
+        ],
+        "description": "Get ready to freely explore the World Beyond using Copy Abilities in Kirby and the World Beyond.\n\nA peculiar wall\nStrange events are set in motion when Kirby meets the mysterious Thelecia. It looks like the peaceful Dream Land is enclosed by a giant wall, while beyond it the world is being devastated by a power devouring its Star Energy! Kirby and his new friend Thelecia will have to work together to uncover the secrets awaiting beyond the wall and save Planet Popstar.\n\nFreely explore fantastical worlds\nFrom lush green meadows to rocky heights and the open sea – explore vast, intriguing environments with the help of Kirby’s Copy Abilities! Hop onto the Cutter to quickly cut across distances, stick the Sword into tree trunks to climb and much more.\n\nBreak through walls with Star Energy\nTransform certain Copy Abilities with Star Energy to give them even greater power. Call forth a huge blade with Ultra Sword Star Form, throw your weight around with Titan Star Form, and more – destroying the walls that stand in Kirby’s way!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Venture beyond everything Kirby once knew!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Kirby and the World Beyond",
+        "nsuId": 70010000135066,
+        "numberOfPlayers": 2,
+        "publisher": "Nintendo",
+        "rating": 7,
+        "ratingContent": [
+            "Fear",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20270304,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/ae7e84d74b78ecb3531293bce7ceb96c6f36f4d1a4c22a98960e2dae08699e71.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/972e7a3f962a773cc760b54a8309f9389c01698536678bcccc75cbf4d3e47376.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/697f3c6057a0e4e87f0e12156415f8f0b7e7f3682a701ad19d1e22ffc6517169.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/28200a78454932f8fd70a2a2880d3f3b50a639f1504479df9b498cc646c8e8fe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d4faef0c0611641a23223c121ae963aed3fcde6696ef664268681ff406bbf9b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c2a6243e9a3e81c597c0f4d05423e0f9996d2e903542b33bc11f14bdd8c2e57b.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000135072": {
