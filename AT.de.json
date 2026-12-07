@@ -580655,6 +580655,54 @@
         "size": 162529280,
         "version": null
     },
+    "70010000082398": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1564d15eebddd66c94bbe7135406ecc0f535b831f1b5bc2812f00d297a29b754.jpg",
+        "category": [
+            "Party",
+            "Kampf",
+            "Platformer",
+            "Arcade"
+        ],
+        "description": "BEHERRSCHE DIE ERDE\nErschaffe, schleudere und manipuliere Felsen, um deine Gegner anzugreifen.\n\nPHYSIKBASIERTER CHAOS\nJeder Felsen hat sein eigenes Gewicht und seinen eigenen Schwung und zerbricht beim Aufprall. Nutze die Physik zu deinem Vorteil.\n\nPOWER-UPS\nSammle und kombiniere mächtige Upgrades, die deine Art zu kämpfen verändern.\n\nLOKALER MULTIPLAYER\nKämpfe mit bis zu 6 Spielern oder Bots auf demselben Bildschirm.\n\nEINFACH ZU LERNEN\nEinfache Steuerung, schnelle Matches und jede Menge Raum, um das Chaos zu meistern.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/fd27a16a48335978a71c569d9b242ee16da123ded2cc95d033ac8e916fa585c1.jpg",
+        "id": "010092001F6A4000",
+        "intro": "Erschaffe und schleudere Felsen auf bis zu sechs Freunde oder Bots in diesem chaotischen, physikbasierten Couch-Brawler. Sammle und kombiniere Power-ups, um zum ultimativen Erdbä",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "zh-Hans"
+        ],
+        "name": "Island Bender",
+        "nsuId": 70010000082398,
+        "numberOfPlayers": 6,
+        "publisher": "IslandBenderGames",
+        "rating": 12,
+        "ratingContent": [
+            "Moderate Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261207,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/feccc8c359b7e9a2c954d36d127b436f5ae10f4dd2fd47e350dc7e934cb1e63e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/65962babd790e253a6a6374131b5f7a240558b1fc1f6480612e27f836e057050.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/851297ead0b42f4c16c95d9020187a49d3865212f688b63995144ed1f4a613fb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f69df787cbfffd7186197525fae7368f6a3f393419bed24d99e4e3acca3a561a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fbc415b0e4f22529db091ef9d3cde81477e23b88170bc6db12802d38267443e3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0f998b4aff10fa7cc81e225b2574fd5541222d7e9db7c752ff4db36fd81aac18.jpg"
+        ],
+        "size": 424673280,
+        "version": null
+    },
     "70010000082405": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d86d6b758768bac119c60a2ed3b7d5cc856dc46b9b1f6911adbdb66c528ca703.jpg",
         "category": [
@@ -692826,7 +692874,7 @@
             "https://img-eshop.cdn.nintendo.net/i/1e1e22fbd5d967926ac54a13efc88c4a4f4b11b591d7c3afdb4810f07ca8974f.jpg",
             "https://img-eshop.cdn.nintendo.net/i/532a2b1bbba9405dc62f063c1c28d47a44125715e6e657edf3c7b4691698b829.jpg"
         ],
-        "size": 464519168,
+        "size": 580911104,
         "version": null
     },
     "70010000098139": {
@@ -706656,7 +706704,7 @@
         "version": null
     },
     "70010000100155": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0e0386d2273b3c39418b9084e161409da3cc669de4e75d8c3ab8aaa4aa441b5f.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3becb807b676d6e79f6a341a16cd8a9e7ec4336bf569416a1365744a3d698392.jpg",
         "category": [
             "Action",
             "Adventure",
@@ -706695,14 +706743,14 @@
         "releaseDate": 20261126,
         "rightsId": null,
         "screenshots": [
-            "https://img-eshop.cdn.nintendo.net/i/803cd3e31fecb0b689a7fd9ba67485b76ed4e4e1f74ce1b92a7d88c09be09ac9.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/9dda85cd4d62b160372bda644432f9950889385699928dd3eb5f4364506bcf8b.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/4f910209dd9b26c31839aad3924048832b800fda658c7b8d861465e446892e87.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/d5dda417edbbad6fc19a2e2358ecb309ea9db2861656066bcb443d4341f20bdb.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/44f87870efc15efe4a2b1a83f048f256c3983827581db9334b8840e6af9d8f6f.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/eca104a2452cd4b5e1ea8a23fa884c092fd87e873850b0bb0fb810bc2ee428e4.jpg"
+            "https://img-eshop.cdn.nintendo.net/i/9f27d5a1a5581356e87ebcf321f5bba792bdd422502d911e95564eafea859c47.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dfbd821978ff5e6afa02c3ed35ba4f0bb04a0106f62a2515d31b43716d8f5568.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/48e7ac1151cd1457729333b2dff81e8bfdad19bdf68843a77d287e8b77f9aa8e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/addde7b3dc5046d187783cc9ac22d33090f1eb8d4c98eed2ff40ef6fe399025a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9a86409d60416724fe984dd1254a75d1d44653ec1c8d1a56f850da7347052fba.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a1d688ddb9bc9db58b234816bbc0647e36d6c84e56626b3bd252434e88ea2ad5.jpg"
         ],
-        "size": 867172352,
+        "size": 896532480,
         "version": null
     },
     "70010000100160": {
@@ -741867,7 +741915,7 @@
             "https://img-eshop.cdn.nintendo.net/i/60f0e0880dd46caaf4759bf6d18eabf7facbb529793844b63f1e1f56f1ddf64f.jpg",
             "https://img-eshop.cdn.nintendo.net/i/f57b6121563c094d13adac56202f488e8a123038584e150413cf0b26cbc4064d.jpg"
         ],
-        "size": 1184890880,
+        "size": 1222639616,
         "version": null
     },
     "70010000106076": {
@@ -789913,12 +789961,12 @@
             "RPG",
             "Strategie"
         ],
-        "description": "Das Paradies, wo alle Geheimnisse der Welt schlafen\nZeta, eine Welt, in der Magie und Maschinen nebeneinander existieren. Die verdrängte Illunes-Sekte verbarg alle Geheimnisse der Welt im „Paradies“ und ließ es von Drachen bewachen.\nDu hast einen Bund mit Ethelin geschlossen, der Letzten der Illunes, und steigst hinab in die Tiefen des Paradieses: Vorbei an neun Entdeckern, die von ihrer eigenen Begierde verschlungen wurden, suchst du das Buch, das jedes Geheimnis der Welt birgt. Niemand hat je alle neun bezwungen.\n\n■ Im Spiel lebt eine KI — ohne Server, ohne Abo, ohne Internet\nDie KI läuft direkt auf deiner Nintendo Switch™ und erschafft im Moment die Fertigkeiten und Ausrüstung dieses Runs, die Techniken der Gegner und die Sprüche der Bosse. Steig hundertmal in denselben Dungeon hinab — derselbe Run kommt nie wieder.\n\n■ Nicht im Menü? Schreib es einfach\n„Ich kappe den Kronleuchter.“ „Ich zünde die Spinnweben mit der Fackel an.“\nDie KI bewertet deine Aktion als gewöhnlich / clever / spielentscheidend — und dieses Urteil verändert den tatsächlichen Ausgang des Kampfes.\n\n■ Was die KI in jedem Run neu erschafft\n・Fertigkeiten — Name, Form, Element, sogar Statuseffekte: Von der KI entworfene Fertigkeiten winken als Belohnung.\n・Unterklassen — „Stiller Schlächter“, „Priester der Aschenschrift“. Selbst Werte und Entwicklung legt die KI fest.\n・Ausrüstung & Relikte — Jede Beute trägt einen Namen und eine Legende, die im selben Moment entstehen.\n・Gegnertechniken — Derselbe Goblin greift jedes Mal mit anderen Techniken an, zugeschnitten auf deine Gruppe.\n・Bosse — Bei jedem Auftritt fünf neue Techniken, ein eigener großer Auftritt und Sprüche für jede Phase.\n・Synergien, Schwüre & Weltmutationen — „Feuerangriffe verursachen Blutung“, „Keine Heilung, +30 % Angriff“. Die Spielregeln selbst ändern sich.\n・Geschichte — Ziel und Bedrohungen des Runs, jede Kampfrunde, die Sprüche der Händler, bis zu deinem letzten Atemzug.\n\n■ Spielsysteme\n・4 Klassen × 3 Unterklassen + KI-Unterklassen, rundenbasierte Kämpfe mit einer Gruppe von bis zu 4\n・Verzweigter Dungeon mit Kampf-, Elite-, Laden-, Rast-, Händler- und Abenteuer-Knoten, auf jeder Ebene ein Boss\n・Bedrohungssystem — je öfter du das Blatt wendest, desto wachsamer wird die Welt\n・Permanente Verbesserungen, Reliktkammer, Klassenfreischaltungen, Errungenschaften\n\n■ Komplett offline, einmal kaufen und fertig\nKeine Daten verlassen deine Konsole. Kein Abo, keine Token-Gebühren. Alles funktioniert sogar im Flugzeug.\nKI auf Koreanisch, Englisch und Japanisch integriert (andere Oberflächensprachen nutzen die englische KI)",
+        "description": "■ Was für ein Spiel ist das?\nEin rundenbasiertes Roguelike-RPG. Führe eine Gruppe von bis zu vier Helden durch einen verzweigten Dungeon: kämpfe, handle und raste dich bis zum Boss jeder Ebene vor. Ein Run dauert 10 bis 40 Minuten, und wenn deine Gruppe fällt, kehrst du zu deiner Basis zurück.\nIn der Basis baust du Zutaten an, kochst Gerichte für den nächsten Run, rekrutierst und trainierst Gefährten, schaltest den Fertigkeitenbaum frei und kaufst permanente Verbesserungen. Dann steigst du wieder hinab, stärker als zuvor.\n\nDas Paradies, wo alle Geheimnisse der Welt schlafen\nZeta, eine Welt, in der Magie und Maschinen nebeneinander existieren. Die verdrängte Illunes-Sekte verbarg alle Geheimnisse der Welt im „Paradies“ und ließ es von Drachen bewachen.\nDu hast einen Bund mit Ethelin geschlossen, der Letzten der Illunes, und steigst hinab in die Tiefen des Paradieses: Vorbei an neun Entdeckern, die von ihrer eigenen Begierde verschlungen wurden, suchst du das Buch, das jedes Geheimnis der Welt birgt. Niemand hat je alle neun bezwungen.\n\n■ Im Spiel lebt eine KI — ohne Server, ohne Abo, ohne Internet\nDie KI läuft direkt auf deiner Nintendo Switch™ und erschafft im Moment die Fertigkeiten und Ausrüstung dieses Runs, die Techniken der Gegner und die Sprüche der Bosse. Steig hundertmal in denselben Dungeon hinab — derselbe Run kommt nie wieder.\n\n■ Nicht im Menü? Schreib es einfach\n„Ich kappe den Kronleuchter.“ „Ich zünde die Spinnweben mit der Fackel an.“\nDie KI bewertet deine Aktion als gewöhnlich / clever / spielentscheidend — und dieses Urteil verändert den tatsächlichen Ausgang des Kampfes.\n\n■ Was die KI in jedem Run neu erschafft\n・Fertigkeiten — Name, Form, Element, sogar Statuseffekte: Von der KI entworfene Fertigkeiten winken als Belohnung.\n・Unterklassen — „Stiller Schlächter“, „Priester der Aschenschrift“. Selbst Werte und Entwicklung legt die KI fest.\n・Ausrüstung & Relikte — Jede Beute trägt einen Namen und eine Legende, die im selben Moment entstehen.\n・Gegnertechniken — Derselbe Goblin greift jedes Mal mit anderen Techniken an, zugeschnitten auf deine Gruppe.\n・Bosse — Bei jedem Auftritt fünf neue Techniken, ein eigener großer Auftritt und Sprüche für jede Phase.\n・Synergien, Schwüre & Weltmutationen — „Feuerangriffe verursachen Blutung“, „Keine Heilung, +30 % Angriff“. Die Spielregeln selbst ändern sich.\n・Geschichte — Ziel und Bedrohungen des Runs, jede Kampfrunde, die Sprüche der Händler, bis zu deinem letzten Atemzug.\n\n■ Spielsysteme\n・4 Klassen × 3 Unterklassen + KI-Unterklassen, rundenbasierte Kämpfe mit einer Gruppe von bis zu 4\n・Verzweigter Dungeon mit Kampf-, Elite-, Laden-, Rast-, Händler- und Abenteuer-Knoten, auf jeder Ebene ein Boss\n・Bedrohungssystem — je öfter du das Blatt wendest, desto wachsamer wird die Welt\n・Permanente Verbesserungen, Reliktkammer, Klassenfreischaltungen, Errungenschaften\n・Basis — Farm, Küche, Gefährtenkaserne, Bibliothek (Fertigkeitenbaum), Ausbau der Hauptbasis und Schrein wachsen zwischen den Runs\n\n■ Komplett offline, einmal kaufen und fertig\nKeine Daten verlassen deine Konsole. Kein Abo, keine Token-Gebühren. Alles funktioniert sogar im Flugzeug.\nKI auf Koreanisch, Englisch und Japanisch integriert (andere Oberflächensprachen nutzen die englische KI)",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": "https://img-eshop.cdn.nintendo.net/i/07a07d6e661b09f3ab5ba5ba9b38fc02b09e59b73df4e0e5e51791179e962daf.jpg",
         "id": "0100274026DBC000",
-        "intro": "Eine KI lebt im Spiel und erschafft Fertigkeiten, Ausrüstung, Relikte und Boss-Techniken in jedem Run neu. Nicht im Menü? Schreib es selbst – die KI urteilt. Komplett offline.",
+        "intro": "Ein rundenbasiertes Roguelike-RPG mit eingebauter KI. Führe vier Helden durch den Dungeon und baue zwischen den Runs deine Basis aus. Fertigkeiten, Ausrüstung und Bosse stets neu. Offline.",
         "isDemo": false,
         "key": null,
         "languages": [
@@ -789950,10 +789998,10 @@
         "screenshots": [
             "https://img-eshop.cdn.nintendo.net/i/a172a6681e7a56e6a353286b2bd7ce57e0beec706490135b37b7685d7782954d.jpg",
             "https://img-eshop.cdn.nintendo.net/i/4fe27fed564d2cec43717f538165ab66940ee588970b37618fdc7f0c9d6f2b87.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/a2a1b2fa33c9cf5994e7fd449cba8cadb394a9749e5963a9e7099f56f541eef2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/df7618e5424d1c2ab9f00c0c88e4b09f03551533a8fac62f23460bff3896af2e.jpg",
             "https://img-eshop.cdn.nintendo.net/i/f8d3257ea8a9aaa7938f57ba8710baa1f43bd6c7f74d7d07434e5585b9371e83.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/339b7c2f3a706a373288dfd1b90d5253867c7171d1c7c64b105adcc0604b72ae.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/deaa795f8b96251d7e9c1d61d7b219a62aee9027eb81f86b0e232004d886b605.jpg"
+            "https://img-eshop.cdn.nintendo.net/i/5702191c78720e73c44b3485e21547126943e53af2c80bd8ca6b777ec7466b70.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/da4ba46e80cea3b333c897fec5df4bcd97b9eaeff48b5857f490888aa94dbdce.jpg"
         ],
         "size": 2653945856,
         "version": null
@@ -792121,6 +792169,51 @@
             "https://img-eshop.cdn.nintendo.net/i/0eb239a43de238412275328e0f3c2924459d35e60db30bebdc98a1a06a7b972b.jpg"
         ],
         "size": 527433728,
+        "version": null
+    },
+    "70010000116936": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/783214d5aac7ba2054f2887a2e5d142caa54e1d0de44a4a74af2a9b7b9349176.jpg",
+        "category": [
+            "Lernspiel",
+            "Study",
+            "Training",
+            "Puzzle"
+        ],
+        "description": "Math Pals – Zahlenzirkus ist ein Lernspiel für Kinder im Vorschul- und Grundschulalter.\n\nKinder lernen grundlegende Rechenfertigkeiten (Zählen, Addition, Subtraktion, Multiplikation und Division) durch lustige Multiple-Choice-Quizze mit Monster-Thema. Jedes Thema ist in 20 Level mit steigendem Schwierigkeitsgrad unterteilt. Es beginnt mit kleinen Zahlen und Bildern und führt zu größeren Zahlen und komplexeren Aufgaben.\n\nJedes Level hat eine maximale Punktzahl und ein Sternesystem, sodass Kinder, Eltern und Lehrkräfte den Lernfortschritt und das Selbstvertrauen der Kinder in jedem Thema klar erkennen können.\n\nDie Aufgaben variieren ständig: Monster zählen, Würfel und Finger addieren, fehlende Zahlen finden, Tiere oder Kreaturen zuordnen und vieles mehr. Integrierte Wiederholungsübungen sorgen dafür, dass gelernte Konzepte auf natürliche Weise wiederholt werden und die Kinder Informationen ohne Druck behalten.\n\nFreundliche Monster feiern Erfolge, ermutigen zum Mitmachen und machen das Lernen von Mathematik unterhaltsam und lohnend. Fehler werden als wichtiger Bestandteil des Lernprozesses akzeptiert.\n\nMath Pals – Number Circus verwandelt das Erlernen von Mathematik in ein spielerisches Abenteuer voller Spaß, Sternen und wachsendem Selbstvertrauen.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e2405500e5f9846fa3ca8b1bd7e9e086d22451582a07253b7570d754e0cf8cc9.jpg",
+        "id": "01003E1026EC6000",
+        "intro": "Durch unterhaltsame Quizze, farbenfrohe Welten und gezielte Wiederholungen entwickeln Kinder solide mathematische Fähigkeiten, haben dabei Spaß & sind stolz auf ihre Fortschritte.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl"
+        ],
+        "name": "Math Pals – Number Circus",
+        "nsuId": 70010000116936,
+        "numberOfPlayers": 1,
+        "publisher": "EpiXR Games",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/1a093525aa91c471318d904f53ca7cdd75a489c1bf620bb06525824052a4a9cf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1cec6852de1a2dc90e90ae59c0c62fac320b6744095207bb2d9f7a5d348ddf21.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6bba301c4cfa3c068d2a8230171ed6c5eeffc43537cb97382d2d737441621e0f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b3694f8af711cb21a143cb11b1bfa1d848addcb6977247e92c2666c0309890a6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ef7324042f575d3d3d0d636fd7a4734e60d7801b2f621ec5162a449c6e302f6c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ee504975711357948d6c8f0e715ee7d73224c3e0cbe21167bc2d42fea194b6ba.jpg"
+        ],
+        "size": 698351616,
         "version": null
     },
     "70010000116940": {
@@ -805886,6 +805979,7 @@
             "en",
             "pt",
             "es",
+            "fr",
             "de",
             "zh-Hans",
             "zh-Hant",
@@ -813453,6 +813547,50 @@
             "https://img-eshop.cdn.nintendo.net/i/0c49c3170d653ffc13b026e9e788c1708ac175d5396f3d3c242e96cc7e452d64.jpg"
         ],
         "size": 1694498816,
+        "version": null
+    },
+    "70010000120813": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/84e05353295b0120368a8de086d2bee37630d302fc4f20daf2c4d6dd1adc00ef.jpg",
+        "category": [
+            "Adventure",
+            "RPG",
+            "Arcade",
+            "Andere"
+        ],
+        "description": "Kehre zurück nach Fabletown in The Wolf Among Us Remastered, der finalen Edition von Telltales gefeiertem Noir-Thriller.\n\nVon der Kritik gefeiert, wurde The Wolf Among Us zu einem der meistgelobten storybasierten Abenteuer seiner Generation, gelobt für seine unvergesslichen Charaktere, seine vielschichtigen Dialoge und die bedeutungsvollen Entscheidungen der Spieler.\n\nKomplett überarbeitet mit verbesserter Grafik und moderner Präsentation, erweckt diese finale Edition Bigby Wolfs erste Ermittlung mit mehr Atmosphäre, Immersion und Detailtreue als je zuvor zum Leben. Sie würdigt das ursprüngliche Spielerlebnis und stellt Fabletown gleichzeitig einer neuen Generation von Spielern vor.\n\nErlebe den brandneuen Noir-Modus, mit dem du die gesamte Geschichte in einer eindrucksvollen Schwarz-Weiß-Darstellung spielen kannst, die vom klassischen Noir-Kino inspiriert ist. Schalte ihn jederzeit ein, damit sich jedes Verhör, jede Hintergasse und jede schwierige Entscheidung so anfühlt, wie es der Detektivfilm Fabletown schon immer verdient hat.\n\nErmittle in brutalen Mordfällen, verhöre Verdächtige, erkunde Tatorte und decke eine Verschwörung auf, die sich unter den Straßen von Fabletown verbirgt, wo Mythen und Legenden heimlich unter uns leben.\n\nJede Entscheidung hat Konsequenzen. In Fabletown ist die Gerechtigkeit nicht immer schwarz und weiß, und manchmal ist der große böse Wolf der Einzige, der bereit ist, das zu tun, was getan werden muss.\nErlebe den Ort noch einmal, wo alles begann.\n\n\nHauptmerkmale\n- Die komplette preisgekrönte Geschichte. Erlebe alle fünf Episoden von Telltales gefeiertem storygetriebenen Thriller, der das entscheidungsbasierte Storytelling neu definiert hat.\n- Der brandneue Noir-Modus. Erlebe Fabletown wie in einem klassischen Detektivfilm und spiele die komplette Geschichte in einer stilvollen Schwarz-Weiß-Noir-Optik. Mit einem Fingertippen kannst du jederzeit zwischen dem Noir-Modus und der komplett überarbeiteten Grafik wechseln.\n- Verbesserte Grafik und filmreife Präsentation. Verbesserte Beleuchtung, feingeschliffene Animationen, verfeinerte Umgebungen und eine modernere Präsentation erwecken die Neon-Noir-Welt von Fabletown zum Leben wie nie zuvor.\n- Erforsche ein düsteres Märchen-Rätsel.  Verhöre Verdächtige, untersuche Tatorte und decke eine brutale Verschwörung auf, in der Folklore auf modernes Krimidrama trifft.\n- Entscheidungen, die Fabletown prägen. Jede Entscheidung beeinflusst Beziehungen, Dialoge und die Art und Weise, wie die Bürger von Fabletown Bigby Wolf fürchten, ihm vertrauen oder ihn ablehnen.\n- Bonusinhalte und Material hinter den Kulissen. Wirf einen Blick hinter die Kulissen mit Kommentaren der Entwickler, Konzeptzeichnungen, Interviews, wiederhergestellten Inhalten und anderem Archivmaterial, das die Entstehung von The Wolf Among Us beleuchtet.\n- Die ultimative Art, Fabletown zu erleben. Für moderne Plattformen neu aufgelegt, bietet The Wolf Among Us Remastered die komplette Geschichte mit verbesserter Präsentation und neuen Zusatzinhalten für langjährige Fans und Neulinge gleichermaßen.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/223c1dea90cac728e8d873e3daa957d6baa267165d4b93d21430c03369b1ff06.jpg",
+        "id": "0100E000276F6000",
+        "intro": "Ein düsterer Detektiv-Thriller, in dem Folklore echt ist, die Gewalt einem das Blut in den Adern gefrieren lässt und jede Entscheidung Konsequenzen hat.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "es",
+            "fr",
+            "de"
+        ],
+        "name": "The Wolf Among Us Remastered",
+        "nsuId": 70010000120813,
+        "numberOfPlayers": 1,
+        "publisher": "Telltale",
+        "rating": 18,
+        "ratingContent": [
+            "Extreme Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4b26830627e6e7ac37779a262a9580b5dc49d5c3603092053e7c65882b015018.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ffa798f0ebdae2715e7257cec21370abe7a52847555a177399e03b0cca64eb58.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0cf6621f9bab1638c5a0cc3ec6add529af1f5b58d4550cbf3252e432d0b3df68.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7a3c9ed965787565dc3afad5aa3abb20d75c5812a769fd33a7393bf95976175b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f1193b381cf5d75d6b98aed04983b0e03e66f3255127c9ae42ed704b0b61d89d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b0e331226b5dc6238e32f2f595ba4bb74a0ef6f776e972f796ad5b3d800b01d6.jpg"
+        ],
+        "size": 10505682944,
         "version": null
     },
     "70010000120825": {
@@ -823797,6 +823935,48 @@
         "size": 886046720,
         "version": null
     },
+    "70010000122894": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e2fb932064f8d852116fffa895a3c0d90087dcab1eb806687a5692cb7ce7a17e.jpg",
+        "category": [
+            "Action",
+            "Adventure",
+            "Simulation"
+        ],
+        "description": "Krankenhäuser sollen Menschen heilen. Doch dieses hier lässt sie nie wieder gehen.\n\nIn Distorted – Der letzte Patient werden Sie beauftragt, ein seit Langem geschlossenes Krankenhaus zu untersuchen, über das niemand offen sprechen will. Ihre Mission scheint Routine: Täglich zurückkehren, die Stationen durchstreifen und herausfinden, ob die gemeldeten Phänomene übernatürlicher Natur sind.\n\nDas Gebäude empfängt Sie mit einer kalten, neonbeleuchteten Stille. Steril. Organisiert. Ein unheimliches, undefinierbares Gefühl.\n\nDoch irgendetwas ist anders. Ein Rollstuhl, wo vorher keiner war. Ein Vorhang um ein leeres Bett. Eine Gestalt am Ende eines Korridors, die verschwindet, sobald Sie sie ansehen.\n\nJeder Tag folgt dem gleichen Muster: Durchstreifen Sie das Krankenhaus, beobachten Sie die Veränderungen und vertrauen Sie Ihren Erinnerungen. Sollte ein übernatürliches Ereignis stattgefunden haben, müssen Sie vor Ihrer Abreise ein Reinigungssiegel im alten Verbrennungsofen des Krankenhauses verbrennen. Verläuft der Tag ohne Zwischenfälle, kehren Sie nach Hause zurück und kommen am nächsten Tag wieder.\n\nDoch Urteilsvermögen ist entscheidend. Das Verbrennen eines Siegels an einem ruhigen Tag oder das Verlassen des Gebäudes ohne Verbrennen, obwohl eindeutig etwas vorhanden war, löst eine Untersuchung aus.\n\nIm ganzen Gebäude verstreut finden sich Krankenakten, Mitarbeiterprotokolle und handschriftliche Notizen ehemaliger Angestellter und Patienten. Nach und nach enthüllen sie, was sich innerhalb dieser Mauern ereignet hat und was nie wirklich verschwunden ist.\n\nDas Krankenhaus verhält sich nie wieder wie zuvor. Der Grundriss ändert sich. Zimmer verschwinden. Die Wesen, die dich beobachten, werden immer dreister.\n\nSie erinnern sich an jeden Besuch. Sie warten darauf, dass du einen Fehler machst.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ccfecbb9011aca3c92402acab54d054378041d22f5e87b7d5b54b6d817135db0.jpg",
+        "id": "010002E027CEA000",
+        "intro": "Ein progressives Horror- und Spannungsspiel, das dich dazu bringen wird, etwas zu entdecken, das nicht sein sollte.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Distorted - The Last Patient",
+        "nsuId": 70010000122894,
+        "numberOfPlayers": 1,
+        "publisher": "EpiXR Games",
+        "rating": 7,
+        "ratingContent": [
+            "Angst",
+            "Implizite Gewalt",
+            "Gemäßigte Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3446b92b469c6e5906c934bfc1172e0be794c9e2f7064420ac9b2e18463903c2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/253d7bb686e2c2dcdac43dfd897b08337ed6b08077099cdde543543dec8f673f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b506c1d4a3d6adbd69dd856c326d3eed5e77b1069d883a586b6f7b888db6a377.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4f7dc2138d2cf6ac7285f859d96ef51ccc4444695ed98da3ec54dfde6d9481a1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1e2ab856190b57fcfb059652b775c6c74a189cddd6e6bd7f07df668ff30ea306.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2254fedeee8c6acde6b3c9d3ed578c10977f9046d6c6acd9bed5243448d5aaf2.jpg"
+        ],
+        "size": 1319108608,
+        "version": null
+    },
     "70010000122897": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dbfce18a5dfc8807236b6224336b6a391d83e116001a27c26b95e0a4f7f61bc9.jpg",
         "category": [
@@ -825150,10 +825330,12 @@
         "nsuId": 70010000123153,
         "numberOfPlayers": 1,
         "publisher": "NOSTRA GAMES",
-        "rating": 3,
-        "ratingContent": [],
+        "rating": 12,
+        "ratingContent": [
+            "Moderate Gewalt"
+        ],
         "region": null,
-        "releaseDate": 20260723,
+        "releaseDate": 20261203,
         "rightsId": null,
         "screenshots": [
             "https://img-eshop.cdn.nintendo.net/i/29b4c3dd5e7486004e23d7c8ca3646801b8465c12f6340a753f656165becd3f5.jpg",
@@ -825163,7 +825345,7 @@
             "https://img-eshop.cdn.nintendo.net/i/7b03740e0d6cda30d651bb523e1d8d22373b351b7f3589926fc224a02f1e5b5f.jpg",
             "https://img-eshop.cdn.nintendo.net/i/19c71c436c1ee3e593f47224d3a5eaa436dc9cc92da1816f8eba756ede99a678.jpg"
         ],
-        "size": 1002438656,
+        "size": 1082130432,
         "version": null
     },
     "70010000123156": {
@@ -834869,6 +835051,44 @@
         "size": 284164096,
         "version": null
     },
+    "70010000125138": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5a6bc602c49cfc368c0e56bf43d79bc4d191c4fd6e639a67d2fe804d2af99620.jpg",
+        "category": [
+            "Adventure"
+        ],
+        "description": "Ein süßes, häusliches Boys’ Love Visual Novel.\n\nYuel verstand sich nie gut mit seinem Vater Khalil. Yuel empfand ihn als herrisch und schroff, und die angespannte Beziehung zwischen den beiden zerbrach endgültig, als Yuel zur Universität ging.\n\nEines Tages wendet sich Khalils Anwalt und enger Vertrauter, Armand, an Yuel. Sein Vater ist völlig unerwartet verstorben und hat seinem verlorenen Sohn ein beträchtliches Erbe hinterlassen.\n\nNoch schockierender jedoch ist die Enthüllung, dass Yuel nicht das einzige Kind ist, wie er immer dachte. In den acht Jahren ohne Kontakt ist Khalil in seinen Sechzigern noch einmal Vater geworden: eines kleinen Jungen namens Reza.\n\nNiemand will den Jungen aufnehmen, und es sieht so aus, als würde er ins Waisenhaus kommen, bis Yuel sich seiner annimmt.\n\nYuel ist entschlossen, so gut er kann für Reza zu sorgen, und er ist nicht allein. YueIs älterer Cousin Tavi bietet seine Hilfe an – und dadurch verändert sich YueIs Leben für immer.\n\nFeatures:\n* 110.000 Wörter Text (ca. 4–6 Stunden Lesedauer)\n* Eine lineare Geschichte ohne Entscheidungen oder Verzweigungen\n* Ein individuell komponierter Soundtrack\n* Eigene Illustrationen\n* Eine bodenständige Liebesgeschichte",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/21100b0fa7cbc0a0afdd3a6cb401cf874a4c19e774034411f6b92fa6f687c259.jpg",
+        "id": "01002D90282F4000",
+        "intro": "Yuel ist fest entschlossen, seinem jüngeren Bruder gerecht zu werden.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Where the Heart Rests",
+        "nsuId": 70010000125138,
+        "numberOfPlayers": 1,
+        "publisher": "Ratalaika Games",
+        "rating": 12,
+        "ratingContent": [
+            "Gemäßigte Kraftausdrücke"
+        ],
+        "region": null,
+        "releaseDate": 20261204,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/76d5bcc30734a87bd55c667fd23df5184327f2084ffa6f65d05965782be62681.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3fdd0a1320298722f8fe9b8a63b6182a1460053a576353ba67a434cf700ca297.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0d0b68ebd2cd75d2f90058104b2831cfaec26408e82d20ba9a281637cc4fda41.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6a557b6bc25b3df2c2d370c67929c888e625656093a758f260462cd0b98b3fd4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/702f342f044b503d7572509331690580416f6953ac1e030b798cdcd4858272e9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d52fcd02add08d0b50c14f9be0ae872833267056fcf569cb327e2722b1154bde.jpg"
+        ],
+        "size": 612368384,
+        "version": null
+    },
     "70010000125146": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1c311d937802aa93c1f48f9922a58f916eb3ddc9370050b131ec3d2c3d1502ac.jpg",
         "category": [
@@ -840971,7 +841191,7 @@
             "https://img-eshop.cdn.nintendo.net/i/8808e8ddd6b64ed6bdbc25ccc46a6a12d7d6011fc87586384239108f3a228c62.jpg",
             "https://img-eshop.cdn.nintendo.net/i/1e8dbd4cd630f54c7c40fa0eaabf9e6ef1bf9eb865ceca4d894fc9a35a514f4e.jpg"
         ],
-        "size": 2528116736,
+        "size": 2591031296,
         "version": null
     },
     "70010000126477": {
@@ -858297,6 +858517,45 @@
         "size": 0,
         "version": null
     },
+    "70010000130626": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/df444bb9358a4e8edfe476b4c9f9f2d9f9b4f883ad237c3ef21a0cdc4b3d6722.jpg",
+        "category": [
+            "Action"
+        ],
+        "description": "Released by Bothtec in 1985, this top-down action game puts you in the shoes of the Yokai Tantei—the Yokai Detective—as you battle various monsters across six stages.\n\nThe game's defining feature is the Yokai Detective's unique attack style. Clear each stage by defeating 20 yokai while freely steering and detonating fireballs. However, success requires masterful technique. Fireballs cannot be rapid-fired; their movement links to the Yokai Detective's positioning. Catching yourself in your blast is fatal. The thrill lies in mastering map layouts, reading enemy placement, and precisely controlling your fireball.\nDefeating three or more yokai in one explosion spawns the \"Yokai Car.\" Boarding this vehicle triggers an instant stage clear, bypassing the 20-kill requirement. Though challenging, it is worth attempting once you master controls.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/935cfea7b8efde6bcb5b84a60d1515efcdc519044eb16231c95f6f756d199444.jpg",
+        "id": "0100B02029106000",
+        "intro": "Control the fireball to defeat Yokai, but avoid your own blast. Become the YOKAI TANTEI, use strategy to rescue the trapped girl.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "EGGCONSOLE YOKAI TANTEI MSX",
+        "nsuId": 70010000130626,
+        "numberOfPlayers": 1,
+        "publisher": "D4 Enterprise",
+        "rating": 7,
+        "ratingContent": [
+            "Gemäßigte Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7f77f2c742d93ed5692f3d70078072c1bf829a91ee1fadb5b82d6d4b5de84b8a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/758792745e3940267d9c4d4a03fd3a390cc3b9be67d93ee372f71aebc8851c7d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2402dee60014c191bbe515d745165436eb3e9e7f63dac104bbdae178055a94fa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/264c5d80d82f1e34fe2b5dffad0e45ca061c207adfba8541ebd59a7886b23863.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8312ce9fdf708d7e40357075bd7c896d3641ca3c71c5a9d6289109dff37117c5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/710b3b9f31d828554697861633463dd7a3b5c38e03aad52c8c6a2d9a4ff8cde7.jpg"
+        ],
+        "size": 49283072,
+        "version": null
+    },
     "70010000130654": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5e39889489bce0881607d4a29bfbe66c6d7f2055453f6d3370d978074d495dd3.jpg",
         "category": [
@@ -859811,6 +860070,54 @@
         "size": 4883218432,
         "version": null
     },
+    "70010000131053": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e74e090cf906ec232444dab0ce782fca3fb79ef43284b37c036c3a314518b830.jpg",
+        "category": [
+            "Action",
+            "Kampf",
+            "Rennspiel",
+            "Strategie"
+        ],
+        "description": "Bist du bereit, deine Freundschaften auf die Probe zu stellen? Roombattle ist ein „Vacuum-Party-Battler“, den du allein oder mit bis zu sechs Freunden spielen kannst – sowohl online als auch im lokalen Multiplayer! Dein Ziel? Zerplatze mit deiner treuen Waffe alle Ballons deiner Rivalen. Sei der letzte verbleibende Staubsauger und triumphiere in verrückten Schlachten auf einzigartigen Karten, in Minispielen und verschiedenen Spielmodi!\n\nRoombattle ist für Spieler aller Art konzipiert und lässt sich mit nur zwei Tasten und einem Stick steuern.\n\nSchnapp dir deine Freunde, passe deinen Staubsauger an und mach dich bereit für die ultimative Gaming-Party!\nMiss dich mit deinen Freunden in detailreichen, abwechslungsreichen Räumen voller interaktiver Elemente, Gefahren, Fallen und Hindernisse, die jedes Szenario zum Leben erwecken. Stoß ein Aquarium um, rase in Büroausstattung oder zertrümmere ein 240 Millionen Jahre altes Dinosaurierskelett – alles im Namen des freundschaftlichen Wettkampfs!\n\nLerne die Besonderheiten jeder Karte kennen und werde zum Meister des Chaos, indem du die Umgebung zu deinem Vorteil nutzt, um als letzter Staubsauger übrig zu bleiben.\nTanze, schieße Tore, nimm ein Bad im Pool oder tu das, was ein Staubsauger am besten kann: das Zimmer tatsächlich aufräumen.\n\nSpiele Minispiele zwischen den Kampfrunden, um dir Power-ups zu sichern, oder verlasse den normalen Modus und stürze dich in den Minispiel-Modus, der für eine völlig neue Ebene der Spannung sorgt!\nSoll dein Staubsauger wie ein Pirat, ein Einhorn oder ein Kappa aussehen? Wie wäre es mit einem Wikinger, der einen Zauberstab schwingt? Wähle Farbe, Hut, Augen und deinen liebsten spitzen Gegenstand aus, um die Ballons der anderen zum Platzen zu bringen.\n\nJede Partie trägt zu einem umfassenden Fortschrittssystem bei, das neue Spielelemente und kosmetische Belohnungen freischaltet. Mit fast 200.000 Anpassungsmöglichkeiten können Spieler ihre ganz persönliche Reinigungsmaschine erschaffen – und je mehr sie spielen, desto mehr schalten sie frei!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ab6d4a39c9fa7fef23708f4770253543baddf37713ec1a13cda08f297622144a.jpg",
+        "id": "01002FC029204000",
+        "intro": "Die niedlichste Art, Freunde zu verlieren. Roombattle ist ein Party-Kampfspiel für bis zu 6 Spieler, in dem du und deine Freunde zu anpassbaren Staubsaugern werdet.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Roombattle",
+        "nsuId": 70010000131053,
+        "numberOfPlayers": 6,
+        "publisher": "Flynns Arcade",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e1437bb600c2fa05f0a2340388f635f41ba606957141b3debe7092183280e542.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/921ffc13adc4b4615c43b1d105d417d03710e199de87f35908574c988592149f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/20a1e407c543a72773c71ac1cd26e1440559cfff8218b43e3c187386a123c470.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d6cfa4b1894d1d592e9b6cea4b220bbac171c859ff492b436ed602e650f8f8b0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b19f75b2dd3b6fd99d272e451540190cf2ec235c5574e884ff41b4c4ba95103c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9ef63796687a3318fada10a3c0f80ad77539aec6a300ea24541e556fd0157c2f.jpg"
+        ],
+        "size": 538968064,
+        "version": null
+    },
     "70010000131081": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9e43eb3ab7ca4b37fbe6e889a0a62669063a5e9f707aa37157f7e49fdfec1d67.jpg",
         "category": [
@@ -861058,6 +861365,48 @@
         "size": 3920625664,
         "version": null
     },
+    "70010000131411": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4b7ede58f08997808419174da44dbb4daca356eabf933dc27ef6baf87bb9e200.jpg",
+        "category": [
+            "Action",
+            "Strategie"
+        ],
+        "description": "Moma sets off on a journey in search of her friend, who she believes is in the million-floors-deep underground world of Million Depth. However, what awaits is a constantly changing world. The true story behind Million Depth differs between timelines, and Moma's fate too changes with the world around her.\n\nMoma's past decisions have consequences that ripple into the future and even other timelines in unimaginable ways. She will have to piece together fragmented clues from her journey to solve the many mysteries she comes across.\n\nCraft original weapons and engage in strategic time-freezing battles as you dive into the million-floor deep underground world.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8b1d7d90e84aec6ff4211c2828e1d604cbf4a8cc2d55a0282b6f9c82c6368de2.jpg",
+        "id": "0100896028E9E000",
+        "intro": "A Deep Descent in Search of You",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Million Depth",
+        "nsuId": 70010000131411,
+        "numberOfPlayers": 1,
+        "publisher": "PLAYISM",
+        "rating": 7,
+        "ratingContent": [
+            "Gemäßigte Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/f8619e41e6cfde9d7e7256797a0418369d9e86e4509825d2b138abab4d9617e7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b97dcef817a9072c074e1c44fbd4f2f06a9d93c99ec6295222b7e633a43e04e8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1a4367a40912a1be027ed7147a4b237fb6d7f7e99df9950c23dd8e0b0dbd6d17.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5282546e3231640c3c1d1b5fa8b924112b0288dd8cedd97a28fcda00639210b8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/80a09d88495f284033a416ec47a297e4b3279d70294d1d97bf65ed8b783feede.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8811ffc8592da44e9c35cbe9fc296beba791afeafb3a78a1f56eb2563f7004c6.jpg"
+        ],
+        "size": 2603614208,
+        "version": null
+    },
     "70010000131417": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/15d6b76910ea40d098a82391e64e55ba35a4e3216e7d9cd9da1db6da8915e2b8.jpg",
         "category": [
@@ -861349,6 +861698,55 @@
             "https://img-eshop.cdn.nintendo.net/i/3650f2333be2beddbf46a50e6c7868377c370f371adf16933c3711f8694b28d9.jpg"
         ],
         "size": 187695104,
+        "version": null
+    },
+    "70010000131500": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/79b9a0ce50a5f2232096712f32dbafbbd8c0a92f9d9065efceef7e7b854db33d.jpg",
+        "category": [
+            "RPG"
+        ],
+        "description": "Erlebe eine packende Geschichte mit atemberaubender Grafik und einem strategischen Kampfsystem – die Chronik eines verheerenden Krieges, in dem Magier der Moderne ihr Leben aufs Spiel setzen, um ihren Herzenswunsch zu erfüllen.\n Das Original-RPG der Fate-Reihe kehrt zurück!\n\n ■ Der Heilige Gralskrieg des Mondes ... Eine Geschichte der Selbstfindung\n Kämpfe ums Überleben im Heiligen Gralskrieg, in dem Meister und ihre Diener um den Heiligen Gral kämpfen, ein allmächtiges Artefakt, das angeblich jeden Wunsch erfüllt. In SE.RA.PH, einer riesigen digitalen Welt, die auf dem Mond versteckt ist, kämpfen 128 Paare aus Meister und Dienern in einem tödlichen Wettstreit, angetrieben von ihren Bindungen und tiefsten Sehnsüchten. Wessen Wunsch wird der Heilige Gral am Ende erfüllen?\n\n ■ Führe einen Informationskrieg: Erkunde Dungeons und decke die wahren Namen deiner Gegner auf\n Schlüpfe in die Rolle eines Meisters und erkunde Dungeons in der digitalen Welt, um deinen Diener stärker zu machen. Unterwegs wirst du auf rivalisierende Meister und ihre Diener stoßen, was zu unerwarteten Begegnungen führt. Sammle Informationen über deine Gegner, um ihre wahren Namen aufzudecken und dir einen entscheidenden Vorteil für den finalen Kampf am letzten Tag zu verschaffen.\n\n ■ Actiongeladene, strategische Kommandokämpfe\n Stelle dein Deck zusammen und stürze dich in hochstrategische Kommandokämpfe. Rasante Action und spektakuläre Fähigkeitsanimationen sorgen dafür, dass jeder Sieg über einen mächtigen Gegner sich besonders befriedigend anfühlt. Deine Diener verfügen alle über ein einzigartiges Aussehen und einzigartige Fähigkeiten, sodass deine Strategie beim Zusammenstellen des Decks der Schlüssel zum Sieg im Heiligen Gralskrieges ist.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/63b757022e5c7d01f2d1ce027938feeeb8551ba054d3cc24b82edddea88ecf18.jpg",
+        "id": "01007B6029332000",
+        "intro": "Das erste echte RPG der Fate-Reihe wird neu geboren!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Fate/EXTRA Record",
+        "nsuId": 70010000131500,
+        "numberOfPlayers": 1,
+        "publisher": "Marvelous Europe",
+        "rating": 12,
+        "ratingContent": [
+            "Bad Language",
+            "Sex",
+            "Violence",
+            "Käufe im Spiel"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/98f5b3b3463a118852ff096aa92546b46d52ab2eadd07a8f38906eda38d9fb32.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e67a29c11962fb686458d23bb9fa4e9bc04524e05d7bd74c4d49b5410781db82.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ff59890921378b31feed61e7be62b745567e55d59db070bd6fe992822b323860.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/495857473cc5bcd1b67cfddf285e3a86ccc74d8dc02ea2caa822d8ee1c4fc6b1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a849272a3052eb77d486e0913b30b47c71139a3a53ab2018cc3f2e425dbfd487.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/aaac225899f5e654d2bcbb4342159dd571a639dce6659ffa7c11ed6b05a836a1.jpg"
+        ],
+        "size": 11369709568,
         "version": null
     },
     "70010000131511": {
@@ -861665,7 +862063,7 @@
         "rating": 3,
         "ratingContent": [],
         "region": null,
-        "releaseDate": 20261105,
+        "releaseDate": 20261203,
         "rightsId": null,
         "screenshots": [
             "https://img-eshop.cdn.nintendo.net/i/762bceeccfc4df88a3ce307b8f6a0d12a0eaddfec2be652d7a6874f92f0d4970.jpg",
@@ -861675,7 +862073,7 @@
             "https://img-eshop.cdn.nintendo.net/i/eaca6f2b259fa4fc57e46dd181aa4f85895abbec721f100dd80fe12115671dd2.jpg",
             "https://img-eshop.cdn.nintendo.net/i/93367c015e27496b28e19ad3f674b1c22ce5ad16b5f6da53d397773af54cb2ef.jpg"
         ],
-        "size": 429916160,
+        "size": 557842432,
         "version": null
     },
     "70010000131579": {
@@ -862712,6 +863110,48 @@
         "size": 1959788544,
         "version": null
     },
+    "70010000131786": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dcde77369dd42dcf0e898ecafda08eb05b02fb6349a427eaa7d5f7e327d9f0bd.jpg",
+        "category": [
+            "Arcade",
+            "Sport"
+        ],
+        "description": "\"TECMO CUP\" is a sports game released by TECMO (KOEI TECMO GAMES) in 1986.\nThis soccer game drew attention in arcades at the time for its distinct cabinet design and unique controls.\nWin all 7 matches to aim for the championship.\nPlaying against other players doubles the fun!\n\nThe \"Arcade Archives\" series has faithfully reproduced many classic Arcade masterpieces.\nPlayers can change various game settings such as game difficulty, and also reproduce the atmosphere of arcade display settings at that time. Players can also compete against each other from all over the world with their high scores.\nPlease enjoy the masterpieces that built a generation for video games.\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/d525a66b4e59c7fe188c3d04a8641b6841caaa3e67fcbd0c3693fdb5d46c9dc2.jpg",
+        "id": "01005FD0293CE000",
+        "intro": "It's kickoff time! Enter the star player!!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives TECMO CUP",
+        "nsuId": 70010000131786,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/857ea3ec9fda96df511b70ae8c6c4a3d7b93e43cdba80299fb508521eafac1f4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a1860aeaf085630ff3359e26e096f01c6712aec6256df322a218e7597932e1b7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fa048e1c87b2d886ab840dcedb1757e0f42c962b9642984d20ce2af767f936e3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8f0871e9ddd1dbd4023ad1b5d5d738b7ec6f0929d5be5119631bf31c6033a76a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b83408758e4a06488d02c62de1e6b2f253252bc8ae65255be0abb38519095e36.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8907800bbb3d415df859f40f9dd9a4ba2444f7c02ca684771a9ea2eb2098f86f.jpg"
+        ],
+        "size": 132120576,
+        "version": null
+    },
     "70010000131792": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/de41fa1cbeb2e9e083b3a5d2c393ed3361c553a1025e06635b44088a350f8aae.jpg",
         "category": [
@@ -862837,6 +863277,46 @@
             "https://img-eshop.cdn.nintendo.net/i/46d7187b53a63abe9d02cc41233f8b77cc6fc34666d210a5bf487cfd1985f5ed.jpg"
         ],
         "size": 261095424,
+        "version": null
+    },
+    "70010000131816": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1d4eb61f5ac8a141954b000e0168870f622e94b50cb55af0a975932e2678ca89.jpg",
+        "category": [
+            "Musik",
+            "Action"
+        ],
+        "description": "STEP THEATER is a music-and-rhythm game where you step to the beat to bring each “film” to life.\n\nWith every step, the story begins to unfold, the stage comes alive with color, and each film takes shape. As you progress, STEP THEATER gradually regains its buzz, and new films begin their run.\n\nEach film offers a unique world and style, from tales of school life to side-scrolling-game-inspired stages. The music, backgrounds, characters, and actions all change from stage to stage, keeping every play session fresh.\n\nAdorable characters in motion, catchy original songs, and stories brought to life by your own steps.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/575677a05aa2dbc1051728615442b58da8b8c8ff7a5aeb4ab7fcfe111f0d83f4.jpg",
+        "id": "010022B0285C0000",
+        "intro": "WELCOME TO THE “STEP THEATER” :)",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "STEP THEATER",
+        "nsuId": 70010000131816,
+        "numberOfPlayers": 1,
+        "publisher": "NB Games",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261202,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/febae95e4d8b8fb21da84ffa26fcc592e2939f61500cd82a6533a7739d631efe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/553369045112479cdb58d8969f00a6dda2bab3d9d62eae788f7e63a0e2e86838.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f0ad1eaaaea9596a1add3d769acffd48803735e746364ecc699bf4aff37f10d2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8d9f041dde80b42bc404a97064f88a151ec7740e2c4603919e89b6d6b23950e5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/25cb0166323a9e0e34f1f0271faae0cd89c2fee37057003ce4290809869ccd14.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6054d0b1aa0c0824b8d498eae6986f9c077c34c27024fa5447c504867dd5247b.jpg"
+        ],
+        "size": 1309671424,
         "version": null
     },
     "70010000131823": {
@@ -866984,6 +867464,55 @@
         "size": 205520896,
         "version": null
     },
+    "70010000132901": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8e90c4da311d6652d50ecdb1414cf1e084273777f621a72879c67989f0cfa0e1.jpg",
+        "category": [
+            "RPG"
+        ],
+        "description": "Dies ist eine Welt, die von anthropomorphen Mädchen namens „Mamokko“ bewohnt wird, die über die Kräfte von Monstern verfügen.\nDu reist zu verschiedenen Orten, triffst unterschiedliche Mamokko, vertiefst deine Bindung zu ihnen und wirst der stärkste Mamokko-Meister.\nNeben der Freundschaft mit wilden Mamokko kannst du auch neue Mamokko erschaffen, indem du mit anderen Mamokko-Trainern „Mamokko schmiedest“.\nEs gibt insgesamt 100 verschiedene Mamokko-Arten. Freunde dich mit ihnen allen an!\n\n・Geschichte\nDer Protagonist hat sich zum Ziel gesetzt, der beste Mamokko-Trainer der Welt zu werden, der „Mamokko-Meister“.\nNachdem er erwachsen geworden ist, begibt er sich auf die Reise, um Mamokko-Meister zu werden.\nDoch Mamokko sind stärker als Menschen, und der Protagonist ist ihnen nicht gewachsen.\nUm Mamokko zu seinen Gefährten zu machen, benötigt er selbst einen.\nDie Geschichte beginnt damit, dass er seinen ersten Mamokko erschafft.\n\n*Charakterbilder und 3D-Charaktermodelle werden mithilfe von KI generiert.\n*Bitte beachten Sie, dass Speicherdaten aus der Testversion nicht in die Vollversion übernommen werden können.\n*Um alle Mamokko zu sammeln, müssen Sie sie über die Kommunikationsfunktion tauschen.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3976e446e3695a627f6f69fd7a171ca39ecd91af1850736cbf855a79d97620f7.jpg",
+        "id": "0100D430296E8000",
+        "intro": "Warum machst du nicht mit uns Mamokko?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Mamokko",
+        "nsuId": 70010000132901,
+        "numberOfPlayers": 1,
+        "publisher": "AlignmentSharp",
+        "rating": 12,
+        "ratingContent": [
+            "Sexuelle Anspielung"
+        ],
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b14f509525ec99f5916de960bbab11a422905860063b7657705b58cd51d27229.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1079947245bd0625b8a55a9199dbaf387e6dfb0e482a333c6e08ea64ea41575a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8d536e935c73b640fe692861c9881bcdfac56ff10fcc1f0ba18724922b9d4046.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dadf13e5bf98329bb0f2d52d1c19033561e53675e03f65b4dbb85c9265b61ee5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9ee005e299c6f9e2a35943d196e348101fbb8d91f051728e95fdf98aa3c2d80e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/03d824dd1f1ec7fb3a8446ee0c23877fd0f6a2f55d2e4c2e63647ce8463c8ca2.jpg"
+        ],
+        "size": 900726784,
+        "version": null
+    },
     "70010000132907": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0efb10fcba12b3e02cfea22413db54da0dbea7b432579e48ed7846af516c49c0.jpg",
         "category": [
@@ -868268,6 +868797,52 @@
             "https://img-eshop.cdn.nintendo.net/i/ca40b8b34ad677b7d37227cdfed30a45f91642d31cce828eb77bb69185795fe0.jpg"
         ],
         "size": 968884224,
+        "version": null
+    },
+    "70010000133273": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b7247045ce7690387107e803846b70cbadf84797d60220767516cedd14894e6f.jpg",
+        "category": [
+            "RPG",
+            "Andere"
+        ],
+        "description": "THYSIASTERY ist ein rundenbasiertes, von traditionellen Roguelike-Spielen inspiriertes Dungeon-Crawler-RPG im Retrolook.\n\nFühre eine Gruppe von Gebrandmarkten durch ein riesiges, rätselhaftes Labyrinth, von dem sie sich auf unerklärliche Weise angezogen fühlen. Erkunde das Labyrinth, rette andere Charaktere, verbünde dich mit ihnen, tausche Wissen mit ihnen aus und versuche gemeinsam mit ihnen, den Ausgang zu finden. Entdecke unterirdische Wälder, Unterwasserstädte und uralte Geheimnisse, während du tiefer ins Labyrinth vordringst.\n\n\"Das Brandmal führte dich an diesen Ort.\nDas Labyrinth lechzt nach neuen Opfern.\nOder fällst du nur langsam dem Wahnsinn anheim?\"\n\n\n※ MERKMALE:\n\n• Nutze in rundenbasierten Kämpfen Chancen und Schwächen aus, um deine Gegner zu besiegen – deine Gegner werden dies aber auch versuchen.\n\n• Klassische Roguelike-Elemente wie Permadeath, prozedural generierte Umgebungen und zufällig generierte Charaktere sorgen für einen hohen Wiederspielwert.\n\n• Entdecke und erlerne eine Vielzahl von Skills und unterweise anschließend andere Charaktere.\n\n• Erkunde verschiedene Umgebungen, untersuche mysteriöse Gegenstände und Artefakte und lerne einige der freundlichen Labyrinthbewohner kennen.\n\n• Nutze verschiedene Modifikatoren, um das Spiel schwieriger oder leichter zu gestalten.\n\n• Genieße die wunderschöne künstlerische Gestaltung im Retrolook, stilecht mit verschiedenen begrenzten Farbpaletten.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/82e67a5a3b018141537202008b5e0c189db9b5ef24e00a2eddbedaf6884d5f53.jpg",
+        "id": "0100BAB029194000",
+        "intro": "Führe eine Gruppe von Gebrandmarkten, finde neue Gefährten und erkunde ein riesiges Labyrinth. Je tiefer du vordringst, desto mehr Geheimnisse offenbaren sich dir.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "de",
+            "ru",
+            "ko",
+            "zh-Hans"
+        ],
+        "name": "THYSIASTERY",
+        "nsuId": 70010000133273,
+        "numberOfPlayers": 1,
+        "publisher": "DIRGA Games",
+        "rating": 12,
+        "ratingContent": [
+            "Angst"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/916484fa60f8864133fe7248c5b4786629b8ac6a5741ead67306840ee3cb560e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/48b6e2fed919f01315475acea0e48bc061c7d8c05e4bc38c7db612ad8d8d6c19.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/39e371557d4ceb71365eb823faf15533d10dd4b4b4649b0ad230487e7bcd91dc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/76c5d61bd9418752acf18e153c8044284bc66bb7d7773eb4aff91c006dafb10d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7cbced4148a599fe90b520974f815c6d6e5d58e521c8e30179a0058e23a2270d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e7f7bb4ede147473edd8c2b2f7dade5bb3d5a0a1d48a05c54da4b653c9c3d924.jpg"
+        ],
+        "size": 633339904,
         "version": null
     },
     "70010000133286": {
@@ -869624,6 +870199,51 @@
             "https://img-eshop.cdn.nintendo.net/i/0dbc70b41b117ef0a4f5b0b113b95e57fad91b92bc27eabdbaa4cccdbbabb524.jpg"
         ],
         "size": 163577856,
+        "version": null
+    },
+    "70010000133570": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/244ce9d8a999b79066016fbc6045802aaa8960241eb6765f2a6be718eac3bd6a.jpg",
+        "category": [
+            "Simulation",
+            "RPG",
+            "Strategie",
+            "Andere"
+        ],
+        "description": "Rebirth? System? Life's peak? No, first, love.\n\nWhat? Reborn?\nWhat? There's also a system?\nWhat? The system is forcing me to date????\nShouldn't I be heading straight for the top of life? Question? Question? Question?\n\n\"Reborn, and Still Have to Date?\" – A \"non‑typical\" romantic interactive video work you may have never experienced before.\n\nFeatures at a glance:\n\nAll characters are stunning – 2D paper cutouts? No, real people are the ultimate form of a cyber girlfriend.\n\nAffection only goes up – Say goodbye to \"simp simulator\"; your genuine efforts will never be let down.\n\nJust light up the nodes – No need to drag the progress bar back and forth to grind stats; torturous gameplay is out.\n\nPuzzle + Collection + QTE Battles – Dating? Might as well save the world while we're at it, right?\n\nSince you're reborn, why not try a different way of living?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/4aeb49330186ad321a999812d98072dfd1e07838875252849f02bcae0ec84108.jpg",
+        "id": "010088802990C000",
+        "intro": "Others get reborn and reach life's peak,\nI get reborn and forced to play the field.\nIs there something wrong with this system?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Reborn, and You Still Want Me to Date?",
+        "nsuId": 70010000133570,
+        "numberOfPlayers": 1,
+        "publisher": "Kunyu Studio",
+        "rating": 12,
+        "ratingContent": [
+            "Sexuelle Anspielung"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/67836b0d3f13a1ccdadc13876e04ee201af426505a26a321b6e5b5e04ef75db5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/15918d33e0169fd3532823954e77439565dff05d57f95ef0ede9e0756510e0bb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fb78c3199254b68cd1f066411f91791ab497599e1f0f2e9545b0f4bde5fce243.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/43d5cab781b158b65bea3c6cef7f2ff7cfcf76b766acd9e716076aac1e066858.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f1007fc3cb36d8c117fd88be490f9bac09c077d7caf610f2de6c194257b5d391.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/468c84bd1838039b314b357e371a745ab11e81a579b26688de57592e2992fe45.jpg"
+        ],
+        "size": 15483273216,
         "version": null
     },
     "70010000133581": {
@@ -875563,6 +876183,47 @@
         "size": 204472320,
         "version": null
     },
+    "70010000135254": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f829ce444494752e71aac90241d84a33af918760536632ec12d48bcc86253686.jpg",
+        "category": [
+            "Brettspiel",
+            "Puzzle",
+            "Arcade"
+        ],
+        "description": "Dieses Spiel vereint klassische Solitaire-Mechaniken mit einer majestätischen und fesselnden Präsentation voller Farben, mythischer Schauplätze und imposanter Drachen.\n\nSpiele das klassische Klondike Solitaire im 1- oder 3-Karten-Modus. Präzision, Strategie und ein flüssiges Spieltempo sind hier entscheidend. Nach jedem abgeschlossenen Spiel erhältst du Punkte und Erfahrungspunkte, abhängig von deinem Können.\n\nSammle Erfahrung, steige im Level auf und schalte kosmetische Belohnungen frei. Entdecke atemberaubende Kartendesigns mit Drachenmotiven, spektakuläre Schauplätze, inspiriert von uralten Höhlen, nebelverhangenen Berggipfeln und schatzgefüllten Grotten, sowie elegante Kartenrückseiten. Jede Karte bietet verschiedene Designs und kann individuell angepasst werden.\n\nVor jedem Spiel kannst du dein Deck und deinen Tisch nach deinen Wünschen gestalten. Ob leuchtende, fröhliche Farben, detaillierte Drachenillustrationen oder ein minimalistischer Stil – jedes Spiel wird zu einem einzigartigen und entspannenden Erlebnis.\n\nOhne Zeitlimit und mit stetigem Spielfortschritt bietet dieses Spiel stundenlange Entspannung und eine stetig wachsende Sammlung fantastischer Karten.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7abeeddbde737fedc7b4d09ed3155920dabae4384f7f1ef8f67335b12dc79fff.jpg",
+        "id": "0100324029D34000",
+        "intro": "Ein klassisches Solitärspiel, neu interpretiert mit einer legendären Wendung.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Solitaire Realms - Dragons",
+        "nsuId": 70010000135254,
+        "numberOfPlayers": 1,
+        "publisher": "TB Games",
+        "rating": 7,
+        "ratingContent": [
+            "Angst",
+            "Implizite Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c473e1d94b79341b4503180ecb17fc80077dbb1f9b1784b585fed872cac7db61.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/592132dd1b29faa3f8a2b1fde15aa14e5caa043cff5868d8ecc44f3d416cf994.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/606c75b5db73d6a0881dd85257e0fc4ddc773fe495a041d75af4c374a7b8f83a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2012ed7e5b16d7163f37ed8134b431d202a28a3ecc0fc264841d1366f351dfc3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3485e7209036884014be1c8f0d69fda399b6d4b523e42d681b00b06fc9d1bdef.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1083d5091328b0316f5ba19c1ad407f78b7597cacb879262fc09f27a5093aa23.jpg"
+        ],
+        "size": 531628032,
+        "version": null
+    },
     "70010000135268": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/89823d8bf8d6a003b94f3b3f585afa7233c700d978ab0d2dbceb9cf16578fa79.jpg",
         "category": [
@@ -876005,7 +876666,7 @@
         "version": null
     },
     "70010000135441": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ee4a37aba7ab6fc866ae346fe5e63021454d9873aa915586b6705aa13ca4bfd0.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/43b59a9c2045fcae0776587c7253d7affb8a97f4acb12186d7fbf3388c6ef31e.jpg",
         "category": [
             "Lernspiel",
             "Training",
@@ -876035,12 +876696,12 @@
         "releaseDate": 20261120,
         "rightsId": null,
         "screenshots": [
-            "https://img-eshop.cdn.nintendo.net/i/3c499f548e8f6ef4ac5a5f7bec752e672c7515f68e4a1c3769685d3f18408413.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/6e13832fa235da0002bb10cbea4e2aebbfad6f433d1b159d38a6661fd10137e6.jpg",
             "https://img-eshop.cdn.nintendo.net/i/7f17eb7bcf900ecc9db847f15e29814722d7c99d0c26b4b572eaeda377316362.jpg",
             "https://img-eshop.cdn.nintendo.net/i/12edfd059f928cb227ec322c7c6083ddf867e230fdffe1b0b3200f407d40c610.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/ecb55dd76e5117bb5aca61ad84c810ae0af061291f13ad1a90b6ff4699a67dba.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/f0ff3315d4e29790c729bfe2d93736c098907383c508e1dfff653c99f00ca1b8.jpg"
+            "https://img-eshop.cdn.nintendo.net/i/6e13832fa235da0002bb10cbea4e2aebbfad6f433d1b159d38a6661fd10137e6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3c499f548e8f6ef4ac5a5f7bec752e672c7515f68e4a1c3769685d3f18408413.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f0ff3315d4e29790c729bfe2d93736c098907383c508e1dfff653c99f00ca1b8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ecb55dd76e5117bb5aca61ad84c810ae0af061291f13ad1a90b6ff4699a67dba.jpg"
         ],
         "size": 295698432,
         "version": null
@@ -876795,6 +877456,43 @@
         "size": 279969792,
         "version": null
     },
+    "70010000135734": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d8dd2045b93a1bc8f6f146b51415c685997302516e4a309caa8ee718056e0afd.jpg",
+        "category": [
+            "Arcade",
+            "Andere"
+        ],
+        "description": "Plinko Plonko Plunko is a collection of ball-based arcade games inspired by classic video games. Collide coloured balls at the targets to earn Lips that open entry to coolest game of all - Ballceteria.\n\nWin With Balls\nThe aim of Plinko Plonko Plunko is to build up your collection of coloured balls that you get to bliss out with in Ballceteria. Shoot, grab, dodge, and pray your way in the games to increase the number of balls in your collection.\n\nBall Overload\nIf any of your ball collection is over 9,999 ALL of them are reset to zero. Keep an eye on your ball count - greed is good, up to a point. Plan your games to keep the ball count balanced in order to enter Ballceteria with a healthy supply of balls to keep the fun going.\n\nLet There Be Lips\nSpell out the seven letter word/phrase with seven correctly aligned matches and you are rewarded with Lips. Select options that boost those gains but with an expected increase in difficulty. Efficiency and skill are well rewarded. Also there is nothing wrong with riding on easy mode, and shouting along.\n\nBallceteria\nEarning 1,000 Lips means you can unlock entry to Ballceteria for one calendar month. Every ball there is a work of art. Inside you get to spend your coloured balls for as long as you want - spherical nirvana. Lips can also be earned in Ballceteria.\n\nSanity Is Over\nPlinko Plonko Plunko is unapologetically bonkers, unbelievably British, and unashamedly tacky. Sometimes if you want something to exist you have to make it yourself.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8d01c77df4ae29253494bc4d3628a14a882df834c03f144f1eaf3279d318b9c9.jpg",
+        "id": "0100873029E9A000",
+        "intro": "Balls Galore",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Plinko Plonko Plunko",
+        "nsuId": 70010000135734,
+        "numberOfPlayers": 1,
+        "publisher": "Tackorama",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261201,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/208dba4ca38a8d938bf39d0b9c3abaeb16873b27eab9f30d4961e4af028df989.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e01b8d8f457899ea714a52b7b46958f0ddcde15eb9085a9987cfa67ad28b2435.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/50dd48d7439f58e003e557f587995810a8250cdf719035f7dbafd9df058bbc5c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ef3fbdf5f442a2b6d3e121a97daa010e3a8c085963e60396b18ac56ca1f136f9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1868fe831ac0cfa5aaa051d287cca99a7c1796690e1c75c8dfbf0425522a3cbd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/237cc19b399a30f124728316831745f4991f2d4d0d4aef3e5d10555c10730319.jpg"
+        ],
+        "size": 316669952,
+        "version": null
+    },
     "70010000135769": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d1c1bdfee7c3b068c77f748d6b788e93c851cefd3b96fcf6aa421dabf9f664d4.jpg",
         "category": [
@@ -877148,7 +877846,51 @@
             "https://img-eshop.cdn.nintendo.net/i/512bb7fbe3a83866f3dda8b5abc237ddc7e1a2299e43e5cecab269346a999932.jpg",
             "https://img-eshop.cdn.nintendo.net/i/5398bc991ff62708a52fa3b69718e9b1d843eadf98f2ce9a81e2d2fe808bdfd4.jpg"
         ],
-        "size": 216006656,
+        "size": 294649856,
+        "version": null
+    },
+    "70010000135941": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/01c83e14e8997adf2f5786730aafbe52128a5c86cad81501be0f43ae0b5946d0.jpg",
+        "category": [
+            "Action"
+        ],
+        "description": "Du bist die Dunkle Königin von Mortholme, das mächtigste Wesen deines Universums und das letzte Hindernis auf dem Weg des Helden.\n\nAls ein aufstrebender Held in dein Reich eindringt, ist es ein Leichtes, ihn zu besiegen. Doch selbst der Tod kann ihn nicht aufhalten. Er kehrt immer wieder zurück und wird mit jeder Begegnung stärker.\n\nErlebe ein kurzes narratives Spiel, das die klassische Heldenreise auf den Kopf stellt. Entfessle die vernichtenden Angriffe der Dunklen Königin, stelle dich einem Gegner, der sich unaufhaltsam weiterentwickelt, und forme durch deine Entscheidungen eine ungewöhnliche Beziehung.\n\nWie wirst du der Unvermeidlichkeit des Wandels begegnen?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/6d39eaee5b0078d771dce5360d0465be151ff59f25ee2aa83326e5434af043aa.jpg",
+        "id": "0100832029F26000",
+        "intro": "Spiele den Endboss in einer Geschichte über Beharrlichkeit, Perspektive und Veränderung.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans"
+        ],
+        "name": "The Dark Queen of Mortholme",
+        "nsuId": 70010000135941,
+        "numberOfPlayers": 1,
+        "publisher": "Rhine Games",
+        "rating": 12,
+        "ratingContent": [
+            "Moderate Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a4b68857f71b8abea3a2df782a04ede6f3c8dbb12717976f056ec43a0ca88189.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/55d1bf33d061a64f34cc51d4eca3a73e40418f5eadf914df64fdf258396afcdc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5978bc8c3892a0896059c859c3e8d1aa0e73f0d981d603281b1af9f01ace2c44.jpg"
+        ],
+        "size": 195035136,
         "version": null
     },
     "70010000135947": {
@@ -877395,6 +878137,55 @@
             "https://img-eshop.cdn.nintendo.net/i/bcda9f8edc555f4638767923d524e8aecd2e49b0c840cecc02777c426924feeb.jpg"
         ],
         "size": 69206016,
+        "version": null
+    },
+    "70010000136019": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f898421db115f317204762ece479ad6469fb78e906c4e503e260b955bee73b42.jpg",
+        "category": [
+            "Adventure",
+            "Platformer",
+            "Puzzle",
+            "Action"
+        ],
+        "description": "Hypogea ist ein kurzes 3D Jump 'n' Run mit atmosphärischer Umgebung, in dem du als stabschwingender Automaton den Weg aus einem stillgelegten unterirdischen Megabauwerk suchst.\n\nDurchquere die geheimnisvollen Kammern mit deinem Stab und erklimme Felsvorsprünge, pendle zwischen Ruinen, erreiche hochliegende Ecken, wage dich über breite Graben und meistere weitere akrobatische Kunststücke.\n\nRepariere die rätselhaften Mechanismen des vergessenen Bauwerks und reiche den automatisierten Bewohnern dein helfendes Händchen.\n\nErkunde die Höhlen und dunklen Korridore eines geheimnisvollen unterirdischen Komplexes, visuell inspiriert vom Games der frühen 2000er Jahre.\n\nDie Geschichte dieses ortes liegt in vielen Schichten vergraben. Verborgene Hinweise in der Umgebung und wortloses Storytelling weisen dir den Weg.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/d7d40f8988bce231949d11a412c876e204202370751eb754a3fa31cee0f581f0.jpg",
+        "id": "0100AF2029F58000",
+        "intro": "Entkomme aus einem geheimnisvollen unterirdischen Megabauwerk in diesem kurz gehaltenen, atmosphärischen 3D Jump 'n' Run.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "zh-Hans"
+        ],
+        "name": "Hypogea",
+        "nsuId": 70010000136019,
+        "numberOfPlayers": 1,
+        "publisher": "Source Macchiato",
+        "rating": 12,
+        "ratingContent": [
+            "Moderate Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/10ecfdf588b304a05fe013f97bbf305ee212f87a862731b19a8c0ff979064e10.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5fab034561e98fefc34f1a461faacc2b7d48a39c75f22822ef965a415cd187a1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0468d8acb23ab93799a629811ae499937e515f423fcc32c098f00aa40e181980.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/938dd83f1ad8e9d669d478f4078ac8dbc2f59432374214ccc508dd2084ad3cb9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9c579253cfbe90097a55dfc2cb8264b9120ae72e92c9198fbce753727aa50714.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/35530c6716e1e0d78adefdcc259133e87ebab334e33bbe9dc732a7c1d5ae1591.jpg"
+        ],
+        "size": 663748608,
         "version": null
     },
     "70010000136031": {
@@ -878111,6 +878902,48 @@
             "https://img-eshop.cdn.nintendo.net/i/a15f04db07fb4bb551564c9ceb6d0e41be23859c5a783b3812b75fa3a25de850.jpg"
         ],
         "size": 146800640,
+        "version": null
+    },
+    "70010000136272": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4071682bee8743a99c8c753b0170f1a7ec452219b02be44ff80df39ff0742371.jpg",
+        "category": [
+            "Strategie",
+            "Andere"
+        ],
+        "description": "MEOWDAY, MEOWDAY! REMOTE OPERATORS, WE NEED YOU!\nCitadrill is recruiting ambitious self-starters to become remote operators! Tired of your office job? Boss got you punching the wall? Then come, shepherd a giant drill in an exciting and dynamic workplace called the abyss. Drill for resources, build weapons, and decide how to allocate materials. Every decision will count as you manage your cat-izens, explore hazardous environments, and fight off monsters. Don't fret if one expedition ends in disaster - we can always just send you out on another.\nBUILD AND IMPROVE YOUR CITY WHILE MINING DEEPER AND DEEPER.\nYou'll be in charge of building what your workers need and acquiring what's necessary for the drill's survival. Plop buildings down in your moving settlement, assign workers to stations, and create a flourishing, efficient Citadrill with lots of happy productive workers and big guns. And while you're at it, collect new blueprints along the way to make the most of your build.\nEXPLORE AND WEAR LOTS OF HATS\nBrave the unknown for resources while keeping your drill intact and crew alive. Adjust your course and strategy in different biomes, each with its own set of challenges and rewards. Standout candidates are those with experience being stretched, squished, on fire, frozen or gassy. Bonus points for working well under pressure.\nSURVIVE… AND TRAUMA BOND WITH CAT COWORKERS!\nMany underground monsters are…unfriendly, to put it lightly. But! We believe the right remote operator can tackle the challenge of going toe-to-toe with colossal citapedes, refusing to back down when faced with endless hordes of deep denizens, or hazardous environments. And you won't be alone! C.A.T. is a dependable Drill O.S. (and supervisor) who will accompany you through any number of horrors daily tasks and trials.\n\nSALARY AND BENEFITS ARE NON-TRANSFERABLE UPON EMPLOYEE TERMINATION, INCINERATION, FUMIGATION, OR COMPRESSION. ONLY THE UTTERLY UNQUALIFIED SHOULD APPLY.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/5ec08b36d2f619adcab967250b25c270a8dc2c2475e674251afed8508087bc93.jpg",
+        "id": "010097D029FB0000",
+        "intro": "Captain a giant drill-city in this roguelite citybuilder. Dig deep into an infested planet, collect resources, expand your city under the dome, upgrade your drill and paw-some cat crew.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "pt",
+            "ru",
+            "zh-Hans"
+        ],
+        "name": "CitaDrill",
+        "nsuId": 70010000136272,
+        "numberOfPlayers": 1,
+        "publisher": "CobraTekku Games",
+        "rating": 12,
+        "ratingContent": [
+            "Angst"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/03dc16db2a717431540096558264d8dea0ed2b0308949a18f7203781fc1840cf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4ad29106e0d8b7cc048992bf055916598a1942ef6dc03ac4a43b8766c123ddf8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cd91dfe3eb7e0da0e41f16ec8df2dc7249d0def4fc97660c99252eb33aa947aa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4acc63a02ed01411c91cd79dc44704b96810ff4f1f081f259c744532d3266826.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/94f6b8a71ba478be22a1c8e0cc30ccba2877a61526593db1ffb2d3c6e270c29d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6666447e69a234a171b0ee7032d71060e0d3c40db800c216f58a800dbc1e54c3.jpg"
+        ],
+        "size": 791674880,
         "version": null
     },
     "70010000136295": {
@@ -879083,6 +879916,52 @@
         "size": 1589641216,
         "version": null
     },
+    "70010000136607": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/35d2279722d502251087bbb06623291361c6f46317231398711090f53f3a93a0.jpg",
+        "category": [
+            "Action",
+            "Adventure",
+            "Kampf"
+        ],
+        "description": "Sprinte, schieße und schlage in diesem blitzschnellen Hack-n-Slash Roguelike, das in einer gotischen, unsterblichen Welt spielt!\n\nBloodRush konzentriert sich auf Bewegungsfähigkeiten, Entscheidungen in Sekundenbruchteilen und stilvolle Angriffsketten und fördert einen kreativen Ansatz im Kampf, indem du Fähigkeiten kombinierst, um deine Feinde zu vernichten!\n\nEIN TANZ DES GEMETZELS\n\n• Kombiniere Waffenangriffe mit Bewegungsfähigkeiten, um neue Kombos zu erstellen;\n\n• Habe immer eine Chance, zurückzukommen – stürze dich in den Kampf, um Gesundheit durch das Exekutieren von Feinden wiederherzustellen;\n\n• Wechsle Waffen und töte schnell, um Style zu gewinnen und mehr Gesundheit zu regenerieren.\n\nDER KULT DER EWIGKEIT\n\n• Eine Vielzahl von Feinden und Bossen, die den Kult der Ewigkeit bilden, stehen der Befreiung des Todes im Weg;\n\n• Tanze in acht Kampfarenas, jede mit unterschiedlichen Mechaniken und Herausforderungen;\n\n• Schärfe in jedem Lauf einen anderen Build mit vielfältigen Waffenkombinationen, Fähigkeiten und Upgrades.\n\nDER TOD IST TOT\n\n• Erkunde das Reich des Todes in mehreren Läufen und schalte das riesige Arsenal des Fremden frei, darunter 6 Waffen, über 10 Kombos, über 20 Upgrades und mehr;\n\n• Gewinne Einblicke in die Gefangenschaft des Todes und lerne in jedem Lauf mehr über die Motivationen und Philosophien ihrer Fänger;\n\n• Kämpfe in einer wunderschönen Pixel-Art-Welt, begleitet von einem gotisch inspirierten Soundtrack und einer passenden Atmosphäre.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/2989c007484624db1b6b9ec0f9548f1cf316855649c1190fb3e3a58bb292cf40.jpg",
+        "id": "0100F0702A0A6000",
+        "intro": "BloodRush: Undying Wish ist ein rasantes, düsteres Hack'n'Slash-Roguelike, in dem der Tod verschwunden ist und es an dir liegt, sie in eine unsterbliche Welt zurückzubringen.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "BloodRush: Undying Wish",
+        "nsuId": 70010000136607,
+        "numberOfPlayers": 1,
+        "publisher": "NUNTIUS GAMES",
+        "rating": 16,
+        "ratingContent": [
+            "Intensive Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/354d49910feaba595b2862953ebc9712a2a73c0e2c0232907fad03c9c606a1e4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c2a89ff58d4dae3f57c47ce65319dacc355e28e96b056dee80b566a2c120bc19.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ed225d64db7831c06d764fb3f9d65e664036ad6866323a3ab73c9f4428c54519.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/98798d4ab8a89858bbbf8302de6cb2ac7be4cb3dbfca4d2a09ea9804d1116ba9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f028f50c07ca02eff8f2a2eda745f5c326b1c1be283af077b96aa16cc5177640.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d7e11b7756e043b558bee141cd2f2700daabc48a54a4dd6e28108484d6b2bb89.jpg"
+        ],
+        "size": 746586112,
+        "version": null
+    },
     "70010000136613": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8af7b0718e4b5a508534a145769220f54dc826240012b410f06137aab496afde.jpg",
         "category": [
@@ -879638,7 +880517,7 @@
             "https://img-eshop.cdn.nintendo.net/i/a0a931cd99e9fabbde8d826b2e3961a56541d87cf2c3eb08ec2c7a98f5f616fb.jpg",
             "https://img-eshop.cdn.nintendo.net/i/259d049d6f20dba8e2210966da6bf524d7d66ef1db3dd8e36be92fa24a59be4f.jpg"
         ],
-        "size": 10372513792,
+        "size": 11370758144,
         "version": null
     },
     "70010000136814": {
@@ -884022,8 +884901,10 @@
         "nsuId": 70010000138329,
         "numberOfPlayers": 1,
         "publisher": "14Dimension",
-        "rating": 3,
-        "ratingContent": null,
+        "rating": 7,
+        "ratingContent": [
+            "Gemäßigte Gewalt"
+        ],
         "region": null,
         "releaseDate": 20261126,
         "rightsId": null,
@@ -884407,6 +885288,50 @@
             "https://img-eshop.cdn.nintendo.net/i/5bf645a7b52e8fd7d86a91702bef06b42806cc5ee8224ac8293d73f754443a93.jpg"
         ],
         "size": 599785472,
+        "version": null
+    },
+    "70010000138435": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e3de5e03661301b18f706bb590a5b8149cdf5a4f2779b5f8f714c77782e88c55.jpg",
+        "category": [
+            "Simulation"
+        ],
+        "description": "Du hast deine Katze mit zur Arbeit genommen. Keine gute Idee: Der halbe Markt liegt auf dem Boden, jedes Regal ist leer, und morgen früh soll der Laden öffnen. Also Ärmel hoch.\n\nAUFHEBEN UND EINRÄUMEN\nDu läufst durch den Supermarkt, sammelst Produkte vom Boden auf und bringst sie ins passende Regal: Obst und Gemüse, Getränke, Gefrorenes, Tierbedarf, Bücher und vieles mehr. Für jedes richtig eingeräumte Produkt gibt es Geld, für jedes komplett gefüllte Regalfach Erfahrungspunkte.\n\nFÄHIGKEITEN\nAm Tablet kaufst du dir Fähigkeiten, die die Arbeit leichter machen: mehr Tragkraft, ein Regalfinder, der dir passende Regale zeigt, Nachschub, der passende Produkte zu dir bringt, oder der Dunk Shot, mit dem geworfene Produkte von selbst im richtigen Regal landen.\n\nSTICKER\nMit jedem Levelaufstieg wählst du einen von zwei Stickern für dein Album. Sie bringen Geld, kürzere Abklingzeiten oder eine längere Wirkung deiner Fähigkeiten. Zehn Stück gibt es zu sammeln.\n\nDIE KATZE\nSie streift durch den Laden, lässt sich streicheln und sorgt zwischendurch für Katzenfakten, von denen fast keiner stimmt. Rudi Regal, der Marktleiter, schreibt dir derweil E-Mails und erklärt die was er von Katzen hält.\n\nOHNE ZEITDRUCK\nEs gibt keine Uhr und kein Scheitern. Ein Produkt im falschen Regal kostet nichts, es zählt nur nicht. Dein Fortschritt wird gespeichert, du machst weiter, wann du willst. Und wenn das letzte Produkt an seinem Platz steht, öffnest du den Laden und bekommst deinen Kassenbon mit allem, was du geleistet hast.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/5ed5ac2d5f6428f637a234eb4792d0bf016778639650f73aa1fdd79a83e8244e.jpg",
+        "id": "01006B802A64A000",
+        "intro": "Deine Katze hat den Supermarkt auseinandergenommen.\nHeb auf, räum ein, kauf Fähigkeiten, sammle Sticker.\nGanz ohne Zeitdruck, bis der Laden wieder öffnet.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "ru",
+            "pl",
+            "zh-Hans"
+        ],
+        "name": "Supermarket - Tidy Up!",
+        "nsuId": 70010000138435,
+        "numberOfPlayers": 1,
+        "publisher": "Three River Games (3RG)",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/af69c0ac5be54355201411732638daeea021de6e0ea560e5fdfcebe59e5b361a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f369eaab9496a58da46ca0c6d027ee09a0c5f98a41f9d185b091340dd80fbe57.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/087804f2002562e7801131d52835de7aa8b0992709fd9d8f3b3b106e7b3c8dc1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/518b4a3a846c51501d0a14d8d9e55010782bb2249606b246ce8ed34d86238f98.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/16a3c52c01378ac9040c591f09907c602b9dd9d01383b9f61de85e7714a105bd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0ed59a760c9402ef8e6d87c4f970ebd90122405154262913d49ada45db077ca8.jpg"
+        ],
+        "size": 711983104,
         "version": null
     },
     "70010000138474": {
@@ -886243,6 +887168,57 @@
         "size": 361758720,
         "version": null
     },
+    "70010000138996": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9aaadd10e1c012c18e9f355583d150a105e77219bbbf182bff198b19c09153ab.jpg",
+        "category": [
+            "Action",
+            "Shooter",
+            "Adventure"
+        ],
+        "description": "Du bist ein Spotter die unglückliche Seele, stationiert an der schlechtesten Tankstelle Nevadas. Deine Mission: halte die Stellung gegen mutierte Horden, die aus den Ruinen von Las Veganos strömen, während du auf eine Nachricht vom Präsidenten selbst wartest. Doch als ein gewaltiger Sandsturm die Basis zerstört und deinen einzigen Empfänger ruiniert, verlierst du deine einzige Chance auf Kontakt. Jetzt hängt alles davon ab, ihn rechtzeitig zu reparieren. Grabe bei Tag, kämpfe bei Nacht und erobere das Signal zurück, bevor die letzte Hoffnung der Welt verloren ist.\n\nSteige hinab in eine Mine, um Ressourcen zu sammeln, entdecke roguelike Artefakte, die die Regeln neu schreiben, und verwandle deinen rostigen Schrottplatz in eine uneinnehmbare Festung in dieser einzigartigen Mischung aus Bergbausimulator und Tower Defense.\n\nGRABEN\n\nTageslicht ist dein bester Freund. Erschöpfung dein schlimmster Feind. Die Unterwelt ist dein Heil. Steige in den Boden hinab, um lebensrettende Ressourcen zu fördern. Verbessere deine verrostete Schaufel zu einem planetenspalternden Bohrer, pushe deinen Jetpack, verbessere deinen Charakter und deine Gadgets, um in der post-apokalyptischen Welt zu bestehen. Jede Expedition ist ein Wettlauf gegen die Zeit und eine Prüfung deiner eigenen Gier. Spoiler: Gier gewinnt fast immer.\n\nVERTEIDIGEN\n\nDie Nacht ist der Moment der Abrechnung. Horden leuchtender Mutanten denken, deine Tankstelle sei der heißeste Party-Spot der Stadt, und du stehst nicht auf der Gästeliste. Zeig ihnen, dass deine Türpolitik SEHR streng ist. Stell automatische Maschinengewehre, Lasergeschütze und Raketenwerfer auf. Errichte Barrikaden, lege Fallen und Minen. Und wenn die Nacht ihren Höhepunkt erreicht spring hinter den Hauptturm und wende persönlich das Blatt im Kampf. Das ist deine Tankstelle. Lass sie nicht fallen.\n\nENTWICKLE\n\nVerwandle rostigen Schrott in Werkzeuge der Rache. Ein Technologiebaum erlaubt es dir, deinen ganz eigenen Spielstil zu formen. Wirst du ein Jäger sein, der Mutanten mit einem präzisen Railgun-Schuss ausschaltet? Ein Unterdrücker, der die Horde mit einem kontinuierlichen Strahl eines Tesla-Kanonen zurückhält? Oder ein Artillerist, der das Schlachtfeld mit Cluster-Granaten in ein flammendes Inferno verwandelt? Jeder Lauf ist eine neue Strategie. Die Wahl liegt bei dir.\n\nERKUNDE & BRECHE DIE REGELN\n\nManchmal entscheidet das Universum, du hättest schon genug gelitten und wirft dir ein einzigartiges Artefakt zu. Jeder Fund verändert dein Gameplay und bietet eine mächtige Fähigkeit im klassischen Roguelike-Stil. Füge verlangsamen-de Geschosse zu deinen Türmen hinzu, erlange die Fähigkeit, eine steuerbare Kamikazedrohne herbeizurufen, oder installiere einen Energieschild über deiner Basis. Kein Lauf wird je gleich sein.\n\nFEATURES\n\nZwei Spiele in einem: meditative Grabungen am Tag, adrenalinfördernder Tower Defense in der Nacht.\n\nTiefe Progression: Entwickle dich durch drei unabhängige Tech-Bäume (Charakter, Turm, Basis) und wähle eine von drei Waffenspezialisierungen.\n\nDu bist das Herz der Verteidigung: Nicht nur bauen übernimm selbst die Kontrolle der mächtigsten Turret und verändere den Ausgang des Kampfes.\n\nSzenariogetriebene Zielsetzung: Deine Mission ist nicht nur, zu überleben, sondern den Hauptempfänger zu reparieren und endlich die Botschaft des Präsidenten zu hören, die über das Schicksal aller Überlebenden entscheiden könnte.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1b0a4b9807620f20dd868dc46fa817d4b62b47597ddaf48d426bf0ab9c869093.jpg",
+        "id": "01009DA02A5EC000",
+        "intro": "Grabe am Tag, kämpfe in der Nacht in dieser Mischung aus Bergbau und Tower Defense",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "The Spotter: Dig or Die",
+        "nsuId": 70010000138996,
+        "numberOfPlayers": 1,
+        "publisher": "Doghowl Games",
+        "rating": 7,
+        "ratingContent": [
+            "Gemäßigte Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a14e2ae0b1099835fd93c4f0e18d05c63f9bcc80abc135c87f561a6363225b34.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dee23afc602fa05911441125bc98e9108e7d6c13ce2e51aa0d1ab5c6ed765ea4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fbd0e64e629ef495f1785b7bb38e5afae9c6ac0e010d9968ee1768358d0d7560.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/80dd10b2cba967325491feceedfbec4fdf6fcf6978a76e372916e92beecfbc13.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ad3068712bae87ec11ab9c1b573d458f5fda3b0b68c31fac5153033a56f588d8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6e56c0baaaa01b1426782ceb2250e8b2e3f307914bef8f202847e8eaeff53e3e.jpg"
+        ],
+        "size": 1746927616,
+        "version": null
+    },
     "70010000139002": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/02866ba4e912fa0d18942943c3400b579cbb87e4309bd8ed16f90f2a5379f9fe.jpg",
         "category": [
@@ -886851,6 +887827,48 @@
         "size": 125829120,
         "version": null
     },
+    "70010000139268": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/59d332812e0f53f6e9ce37c245d98016833ee3b3b3a4d333ed9b4cebbcb4eecc.jpg",
+        "category": [
+            "Puzzle",
+            "Simulation",
+            "Strategie",
+            "Party"
+        ],
+        "description": "Setze farbenfrohe Puzzles mit animierten Anime-Bildern wunderschöner Mädchen zusammen. Jedes Bild ist in kleine, rautenförmige Teile unterteilt – finde die richtige Stelle für jedes Teil und setze das Bild Schritt für Schritt zusammen.\n\nDurch das Lösen von Puzzles werden neue Bilder freigeschaltet, und der stetig steigende Schwierigkeitsgrad sorgt für anhaltenden Spielspaß. Dank der einfachen, intuitiven Steuerung kannst du ganz leicht ein Teil auswählen und an die richtige Stelle setzen.\n\nSobald ein Puzzle fertig ist, erwacht das Bild zum Leben und du kannst die animierte Szene in all ihren Details bewundern. Entspannende Musik trägt zur Atmosphäre bei und ermöglicht es dir, in deinem eigenen Tempo zu spielen.\n\nFeatures:\n\n• Einzigartige Puzzles aus rautenförmigen Teilen.\n• Wunderschöne animierte Anime-Bilder von Mädchen.\n• Neue Bilder werden im Laufe des Spiels freigeschaltet.\n• Einfache und intuitive Steuerung.\n• Steigender Schwierigkeitsgrad.\n• Möglichkeit, fertige animierte Szenen anzusehen.\n• Sanfte, entspannende Musik.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/bf4bdd02af6060e60e57a231d76113266439ea3ceaf825bb91f0a6c01796d73f.jpg",
+        "id": "0100C2802A898000",
+        "intro": "Entspannende Puzzles mit wunderschönen animierten Anime-Mädchen.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ru"
+        ],
+        "name": "Yummy Girl: Cocoa Dream",
+        "nsuId": 70010000139268,
+        "numberOfPlayers": 1,
+        "publisher": "17Studio",
+        "rating": 12,
+        "ratingContent": [
+            "Sexuelle Anspielung"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/67bd1a1770b7b55ae888156799473309eab03610ae9b3df05536e4804dbbda94.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7cdc1a24a0b998b63ed58f1637c57e9260660d2c7f27e3c67d7e54a4516856ef.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ffb6aeb6cb92968211347780f608fda8d2e8f0fb68fee676e32ce2ab146d1dcc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3b5b1f93331d49a3f3d56fd25c65d033528314349c2ea44afc9d9b063501f9a8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0b3d459b5808269665e93619ae0935d914dccd58d93a3335c7ed2b64a9565257.jpg"
+        ],
+        "size": 213909504,
+        "version": null
+    },
     "70010000139280": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/672eac3429a306fd8fda0d11b94c85e9c237cd9c7c2cec5df350ca662eb01744.jpg",
         "category": [
@@ -887150,6 +888168,46 @@
             "https://img-eshop.cdn.nintendo.net/i/10c28ae80873699e9ed381871f3c3d473b1a80c22920d2224451a4cb3a463cd1.jpg"
         ],
         "size": 139460608,
+        "version": null
+    },
+    "70010000139365": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3820f241c15c90d3ae7a3a8e74430be67fd8633d4491c66ec1b6fe64ce5aed4a.jpg",
+        "category": [
+            "Puzzle",
+            "Simulation",
+            "Strategie",
+            "Party"
+        ],
+        "description": "Tauche ein in eine geheimnisvolle Welt der Dark Fantasy, in der wunderschöne Frauen, magische Kreaturen und verzauberte Landschaften durch faszinierende Puzzles zum Leben erwachen.\n\nSetze Teil für Teil zusammen und entdecke atemberaubende Illustrationen im Anime-Stil mit faszinierenden Fantasy-Heldinnen – von geheimnisvollen Zauberinnen und eleganten Vampirinnen bis hin zu mächtigen Kriegerinnen und bezaubernden Dämonenmädchen.\n\nErkunde stimmungsvolle Schauplätze voller Magie, Mondlicht, uralter Schlösser und mystischer Schönheit. Jedes abgeschlossene Puzzle enthüllt ein beeindruckendes Meisterwerk und schaltet neue Illustrationen frei, die darauf warten, entdeckt zu werden.\n\nMit intuitiver Steuerung, wunderschöner Grafik und entspannendem Gameplay bietet Dark Fantasy Girls die perfekte Auszeit in einer Welt voller Fantasie und Geheimnisse.\n\nSpielmerkmale:\n- Wunderschöne Puzzles mit faszinierenden Dark-Fantasy-Heldinnen.\n- Atemberaubende Illustrationen im Anime-Stil mit liebevollen Details.\n- Entdecke bezaubernde Zauberinnen, Vampirinnen, Dämonenmädchen und Fantasy-Kriegerinnen.\n- Schalte neue Illustrationen frei, indem du Puzzles vervollständigst.\n- Erkunde geheimnisvolle Schlösser, magische Welten und stimmungsvolle Schauplätze.\n- Einfache und intuitive Puzzlemechanik.\n- Entspannendes Gameplay mit einem befriedigenden Fortschrittssystem.\n- Bewundere jede fertige Illustration bis ins kleinste Detail.\nBetritt die Dunkelheit, entdecke ihre Schönheit und vervollständige deine Sammlung bezaubernder Fantasy-Meisterwerke!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1459df6a9ae3d2adcadc9e3908f0cbaeeeb3a742a4371170f81655d0ccc278ca.jpg",
+        "id": "0100FBB02A904000",
+        "intro": "Betritt eine Welt voller düsterer Fantasy, bezaubernder Schönheiten und fesselnder Puzzles!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ru"
+        ],
+        "name": "Dark Fantasy Girls",
+        "nsuId": 70010000139365,
+        "numberOfPlayers": 1,
+        "publisher": "17Studio",
+        "rating": 12,
+        "ratingContent": [
+            "Sexuelle Anspielung"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/bc85799bb76d00d89db25e60e71573ad2c877be48a650b217e34003b72c3271e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/40a669c7f0315823f99be062309d670090ab672585ada1ff7ff417f1512ceb2e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b1bcdaff4daa86ca856a429fff2d88b0b36f5ebd3934c6f687faca5cd39502d0.jpg"
+        ],
+        "size": 254803968,
         "version": null
     },
     "70010000139389": {
@@ -887807,6 +888865,54 @@
             "https://img-eshop.cdn.nintendo.net/i/1adb879effddfec987d6fd0de2ca08c6eb948dfe20341f561344b36d95ca71ba.jpg"
         ],
         "size": 132120576,
+        "version": null
+    },
+    "70010000139658": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/92fe0d90b5ee6a17baeded4a92de546280cb2c921ee8579812044bfe5061aeb8.jpg",
+        "category": [
+            "Action",
+            "Puzzle",
+            "First-Person-Shooter",
+            "Mehrspieler"
+        ],
+        "description": "Backrooms Splatter ist ein kooperatives Horrorspiel für 1 bis 4 Spieler, allein oder online mit Freunden.\n\nDu gehörst zu einem Vermessungsteam, das in die Backrooms geschickt wird: endlose, gelbe, summende Flure, die auf keinem Plan verzeichnet sind. Dein einziges Werkzeug? Ein Farbsprüher. Hier sind manche Böden, Türen und Griffe unsichtbar, aber real genug, um Farbe zu halten. Sprüh dorthin, wo der Teppich seltsam wirkt, und der Weg wird sichtbar.\n\nDoch die Gänge sind nicht leer. Jede Etage hat ihre eigenen Bewohner, und sie lernen dazu. Einer lächelt dich aus der Dunkelheit an und darf auf keinen Fall angestarrt werden. Ein anderer hört jeden Laufschritt und jeden Farbstrahl. Ein dritter patrouilliert mit einem Blick wie eine Taschenlampe. Malen macht Lärm: Du entscheidest, wann du malst und wann du dich versteckst. Flüchte in Spinde oder unter Tische, späh durch die Schlitze und halt den Atem an.\n\nSechs Etagen, jede mit eigenen Monstern und Rätseln:\n• Büro Null: das endlose Großraumbüro, in dem alles beginnt.\n• Die Poolrooms: geflieste Räume, stilles Wasser und das, was darin schwimmt.\n• Der Lange Flur: Maschinen, Pressen und eine Überfahrt auf dem Floß.\n• Der Aufzug: ein Turm, den ihr Stockwerk für Stockwerk erklimmt, während die Tinte steigt.\n• Eine Einzige Lampe: ein stockdunkles Kaufhaus, in dem sich das Team eine einzige Taschenlampe teilt.\n• Die Flucht: ein finales Rennen in der Seitenansicht, um der Wand aus Händen zu entkommen.\n\nZwischen den Einsätzen kehrt das Team zur Basis zurück. Verkauft eure Fundstücke und gebt eure Credits an der Versorgungstheke aus: für einen größeren Farbtank, eine längere Düse, leisere Stiefel, eine stärkere Lampe und vieles mehr. Packt Rauchbomben, Geräuschköder, Medikits und Adrenalin für den nächsten Abstieg ein.\n\nEin Teamkamerad fällt? Er landet in einem Wiederbelebungskäfig, und der Rest des Teams muss ihn befreien.\n\nFeatures:\n• Koop-Horror für 1 bis 4 Spieler, online oder solo\n• Male, um verborgene Wege, Türen und Rätselteile sichtbar zu machen\n• Monster, die hören, sehen und sich deine Verstecke merken\n• Sechs Etagen mit einzigartigen Bedrohungen und Rätseln\n• Team-Basis mit Upgrades, Verbrauchsgegenständen und gemeinsamer Kasse\n• Belebe Teamkameraden wieder, indem du sie aus Wiederbelebungskäfigen befreist\n• Eine farbenfrohe und unheimliche Retro-Atmosphäre mit VHS-Körnung",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/340a11f2a9edde2a10b0745cf850ddfe2c6a626999fbc4b545a2a7fbfc72afba.jpg",
+        "id": "01006B302A99A000",
+        "intro": "Koop-Horror für 1 bis 4 Spieler\nMal das Unsichtbare, flieh vorm Rest\nUnd starr bloß nicht das Lächeln an",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Backrooms Splatter",
+        "nsuId": 70010000139658,
+        "numberOfPlayers": 1,
+        "publisher": "RandomSpin Games",
+        "rating": 12,
+        "ratingContent": [
+            "Angst",
+            "Moderate Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/d35e1cbc284171398df961851fc2c0aa7c7ea32d2284cb2ea7671e94cf62740a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8a6092f6522cdff269bf715523677015f5b2ccda9fdc9d96be579c937ab6b1f7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4dd79fbced8073841b2d6ca38ef3bd5dac2864a10ca1563cd2c831c68d4c0ec5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cfe53d4ace28afb5a3be827253830d36e6c428b8037c681e56cdd8c8fcdf2932.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d4c9036e6e55861ede35b6b767c12c04c02cef7b91509348b5f4f4ba21b631c5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f0237b8817084f285182007084d1a09d5ba3b37217df1d5ff16338535b905855.jpg"
+        ],
+        "size": 531628032,
         "version": null
     },
     "70010000139721": {
@@ -888572,6 +889678,45 @@
         "size": 1675624448,
         "version": null
     },
+    "70010000140069": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e8ed00c45ab4f9551d001c787a3c51a913987b9706f491fa406bbbc906884d4a.jpg",
+        "category": [
+            "Arcade",
+            "Adventure",
+            "Platformer",
+            "Andere"
+        ],
+        "description": "Set off on a sunny adventure across the colorful world of Clovalia: Sunlit Isle!\n\nExplore a huge tropical island packed with winding paths, grassy hills, rocky cliffs, sandy beaches, and hidden corners waiting to be discovered. Wander wherever catches your eye, take in the scenery, and search high and low for coins scattered throughout the island.\nThere’s no need to rush. Follow the roads, climb to new places, explore off the beaten path, and see how many coins you can uncover along the way.\n\nFeatures:\n- Explore a large, colorful tropical island\n- Search the world for hidden and hard-to-reach coins\n- Discover beaches, cliffs, forests, paths, and scenic locations\n- Bright and cheerful stylized visuals\n- A relaxed adventure focused on exploration and discovery\n\nThe sun is shining, the island is waiting, and there are plenty of coins left to find. Welcome to Clovalia!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3ecb6844ce22ae686b4dc5ae533d3b751588405e1477dcd345632e0658334ac9.jpg",
+        "id": "0100FF202AA52000",
+        "intro": "A cheerful island adventure filled with sunshine!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Clovalia: Sunlit Isle",
+        "nsuId": 70010000140069,
+        "numberOfPlayers": 1,
+        "publisher": "Downmeadowstreet",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261205,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/15b3ca8747c250f7332b395f46fe51200327e1893d65008e8517a388f90d5656.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/35b793df3da854dd0a12a3efa30b589069ac7f5758bb1f7c02173ecd5796c349.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a7b5a5ea38ecb79e627f25d6a8a4d38b459f3c88e048769d4216595b7ad7b901.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/87508cc65bf9de313df2644a44d00f2c620b52de0f7fd2c21940c66c08294b3c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/49c88588e466abbf6b7fac9c8e186ecd6dcff48df4c093fbc96bd773ed1dd3ce.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/def747b455e5ab0085356e1e547d31d466001dc6c8c6581baed8f8862982e61f.jpg"
+        ],
+        "size": 263192576,
+        "version": null
+    },
     "70010000140096": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0b28b856abc234d87112f25a13c30a866ebf61bb5e65d5e9961daacdac5a803e.jpg",
         "category": [
@@ -888825,6 +889970,45 @@
             "https://img-eshop.cdn.nintendo.net/i/0775ad2f2a695459b67c2dedc940b7c637620514b4b5a21563fb55a247c5b16d.jpg"
         ],
         "size": 250609664,
+        "version": null
+    },
+    "70010000140228": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f88d40ea0e3ce75bafaf21c4c122abd37d34edaa13f1249c981168b554290619.jpg",
+        "category": [
+            "Arcade",
+            "Adventure",
+            "Platformer",
+            "Andere"
+        ],
+        "description": "Set off on another colourful journey in Clovalia: Lush Fields!\n\nExplore a peaceful farming village surrounded by green fields, winding rivers, little islands, cosy houses, and a mysterious mine waiting to be discovered. Wander through the countryside at your own pace, follow paths through the village, cross the water, explore tucked-away places, and search everywhere for coins.\n\nFeatures:\n- Explore a colourful farm village and countryside\n- Search for coins hidden throughout the world\n- Discover houses, fields, rivers, small islands, and a mine\n- Wander freely and explore at your own pace\n- Bright, cosy, stylised visuals\n- A relaxing experience focused on exploration and collecting\n\nThe fields are green, the river is flowing, and there are plenty of coins waiting to be found. Welcome back to Clovalia!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7b4c9eced79c1abb1d535ddd559b17d290e0bc75010d5d9ae2a84833db42a364.jpg",
+        "id": "0100E5E02AAD4000",
+        "intro": "A cheerful countryside adventure full of cosy locations!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Clovalia: Lush Fields",
+        "nsuId": 70010000140228,
+        "numberOfPlayers": 1,
+        "publisher": "Downmeadowstreet",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261219,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/ce7b9dc07d73e61862d8cf4088532c6abc3e8d5e6f5b1d9ee023e2a501061eca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bfc14ab20b01b7ecc87e0f7149fda140e258868f62d501897948c33f66e3b02e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9067d5a52d54bf3d797a26955982c9f0cf294f4bad394ba6a297f1f8d140b458.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e1a2be9effd4834ccd1de91c51f42e3a39ba488a55ee5f86504744520ede6bfb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3e9bbf599f9fe398ae4f3804f1d799affd4984bec421982f095edc3b8d50570b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/11ec4edaf26cb972df72aaaef65b875dc94f49032c327a3ea1f81ca974660043.jpg"
+        ],
+        "size": 960495616,
         "version": null
     },
     "70010000140231": {
@@ -889844,7 +891028,7 @@
             "https://img-eshop.cdn.nintendo.net/i/88e7464a03a5b98d013f0fea60e7922712cbd59a0bbce4254c0796a46d1207c1.jpg",
             "https://img-eshop.cdn.nintendo.net/i/4788e2a2ddbb8a8dbd71ddc5f45d2f865dd90093b1049d729546a57a40ea557c.jpg"
         ],
-        "size": 749731840,
+        "size": 1198522368,
         "version": null
     },
     "70010000140788": {
@@ -890402,6 +891586,41 @@
         "size": 429916160,
         "version": null
     },
+    "70010000141072": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cdb32b9661037ef50e11ee1df0ac1d1b7cba1f7921b98fb4048dd83da157c34f.jpg",
+        "category": [
+            "Adventure"
+        ],
+        "description": "Stay unnoticed in a world where standing out can make you a target. Observe those around you, imitate their behavior, and carefully navigate each area while hiding what makes you different.\nEvery encounter becomes a small psychological puzzle. Learn how others behave, decide when to blend in, and avoid drawing attention from those who react aggressively to anyone who does not belong. Moving forward is not just about finding the right path—it is about understanding when to conform and when to take a risk.\nThe simple visual style hides a darker theme beneath the surface, creating an unsettling journey about identity, pressure, and the fear of being discovered.\nCan you make it through without revealing who you really are?\nFeatures:\n- Short 2D top-down puzzle adventure.\n- Blend in with others to avoid danger.\n- Observe behavior and imitate those around you.\n- Navigate hostile environments where being different has consequences.\n- Puzzle gameplay built around conformity and disguise.\n- Minimalist presentation with a psychological atmosphere.\n- A compact experience focused on identity, tension, and social pressure.\n- Learn when to hide, when to move, and when to take the risk.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ea7645c51ae4199f44b1bc36c3fed4022079d23049a39bfc8f626de7dacdb874.jpg",
+        "id": "0100DAE02ACBC000",
+        "intro": "Stay unnoticed in a hostile world where being different can be dangerous. Blend in, imitate those around you, and carefully navigate each area without revealing who you really are.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Stay Ordinary",
+        "nsuId": 70010000141072,
+        "numberOfPlayers": 1,
+        "publisher": "Eathrabaria",
+        "rating": 7,
+        "ratingContent": [
+            "Gemäßigte Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/cb6a0ee5249d81a559e93800534ea077094335147b68cd95f8e21ec1919f938d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7fa8d682b9a63db531706720ccf7d5540ad1594b6c2de8cc813ae332a4448395.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7cb491966c563ec6a63ec8f095152ceb7fc10e7ff286c208e0b5a38727e77625.jpg"
+        ],
+        "size": 78643200,
+        "version": null
+    },
     "70010000141100": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6dd506e4bd41d9b806efe22ba0edd5d728e540729041a3f3771dd0822e082d7a.jpg",
         "category": [
@@ -890491,6 +891710,57 @@
             "https://img-eshop.cdn.nintendo.net/i/ef74ea01bd71c6109482d10034e8221783d4ace95d1ef9fcdeaaa3c01e6089ca.jpg"
         ],
         "size": 825229312,
+        "version": null
+    },
+    "70010000141165": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/82e2793e32a1d6a0da6a46bd99f005e82ecc970e718b0e778b353009766f9d9b.jpg",
+        "category": [
+            "Action",
+            "Platformer",
+            "Adventure",
+            "RPG"
+        ],
+        "description": "LarsGadiel ist das Prequel zu Xenon Valkyrie. Ursprünglich als echtes 8-Bit-Spiel entwickelt, wurde es nie veröffentlicht … bis jetzt!\n\nDiese Version bleibt dem Original pixelgenau treu und bringt Komfortverbesserungen mit, darunter ein überarbeitetes HUD und eine Karte für heutige Bildschirme.\n\nMerkmale\n- Ein authentisches Old-School-Metroidvania\n- Eine riesige, labyrinthartige Karte voller Geheimnisse\n- 8 bis 12 Stunden Spielzeit, inklusive der exklusiven zweiten Welt\n- Ein neues Erkundungssystem mit modernisiertem HUD und verbesserter Karte\n- Teleporter, um schnell durch die Welt zu reisen\n- RPG-Elemente mit Waffen, die im Level aufsteigen\n- Mechaniken moderner Metroidvanias, nahtlos integriert\n- Ein authentischer Chiptune-Soundtrack, der die Möglichkeiten des originalen 8-Bit-Soundchips nutzt\n- Mehrere Grafikmodi, darunter ein Retro-CRT-Filter\n- New Game+, eine echte Herausforderung für erfahrene Spieler",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/cea77f602347e0774a95ce9c8e551b1b7b0d9a132d4c71dfddd855b47e32e282.jpg",
+        "id": "0100D5F02ACE6000",
+        "intro": "Das verschollene 8-Bit-Prequel zu Xenon Valkyrie.\nEine riesige, labyrinthartige Welt zum Erkunden!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "LarsGadiel",
+        "nsuId": 70010000141165,
+        "numberOfPlayers": 1,
+        "publisher": "COWCAT",
+        "rating": 7,
+        "ratingContent": [
+            "Angst",
+            "Gemäßigte Gewalt"
+        ],
+        "region": null,
+        "releaseDate": 20261204,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b1baf5b58197e05ae309f2002d05bbdee068b8081a83991108a72dc50f5c623f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d6faf49a640014467e5f50c51336ddafdee257ab321c254855e8d85dcd4fc6b6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/de2cca81d030ea8e4a401fedd094bed5bcbce3e8915d3be464209d67c79724a5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/07bebbafbe2e1d732c5841ea7b5113c24a4ac8cebeeb5d79ff064944f3bf1d8a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e021f54e32b4ba76ef4b0ebc96188dc0e28cb40737c309a2e1559a05084ee653.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2fe64b947d02b0a96ef1157aeed2bc6db3f638ab75f3b07693ee13a958dba010.jpg"
+        ],
+        "size": 248512512,
         "version": null
     },
     "70010000141171": {
@@ -892124,7 +893394,7 @@
         "screenshots": [
             "https://img-eshop.cdn.nintendo.net/i/73a885f872f3eddefa5ece7dca20cf3593ce7a322c6e0d7ecb15ee615dc0af32.jpg"
         ],
-        "size": 255852544,
+        "size": 360710144,
         "version": null
     },
     "70010000142366": {
@@ -892514,6 +893784,47 @@
         "size": 575668224,
         "version": null
     },
+    "70010000142918": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f42175a1285ee76f003095f4be3be17d71c5c018ecfc16c9866228dd887cbe19.jpg",
+        "category": [
+            "Simulation",
+            "Lifestyle",
+            "Strategie",
+            "Andere"
+        ],
+        "description": "Entfliehe dem hektischen Alltag und genieße die einfachen Freuden des Landlebens! Baue Mais, Tomaten, Kürbisse und Gras an, gieße deine Pflanzen jeden Tag und nutze regnerische Tage, um dir die Arbeit zu erleichtern.\n\nVerkaufe deine frische Ernte auf dem lokalen Markt und investiere deine Einnahmen in neues Saatgut, Hühner und Kühe, um deinen Bauernhof zu vergrößern und mit jeder Ernte mehr Gewinn zu erzielen. Aber vergiss nicht, deine Tiere regelmäßig zu füttern, sonst könnten sie davonlaufen.\n\nFang klein an, wachse in deinem eigenen Tempo und verwandle dein kleines Stück Land in einen florierenden Bauernhof.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/25b50e6cf07f7a45f3688be31664902c65442da46a9ccdb3ef4800ce8dca9fc0.jpg",
+        "id": "01002C902B12C000",
+        "intro": "Mach dich bereit zum Säen, Ernten und Tierezüchten und verwandle deinen kleinen Bauernhof in ein blühendes Paradies in diesem kurzen, charmanten Abenteuer auf dem Land",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt"
+        ],
+        "name": ".Farm",
+        "nsuId": 70010000142918,
+        "numberOfPlayers": 1,
+        "publisher": "GAME NACIONAL",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270108,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/ab2856e4549817a77d2a4be4d1ff071e6c63dd23ea9c028cc0293bff237f43a8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fdda3af21ed7e33fea5ad933dbb704532a494911bea3242a918b3037d2392e24.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4c5a0c8fe1cbc8cbd292212113b1ddfa7c90be460d0e9e892573bdf21e125c2f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2c270630309cde302696f9cb457e0925535427f0ce695b221e15ba1b20edbdb7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/faba89615e85c814b9ab2d8092983f3ff930079badd3a84291de7319a94be6ef.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e70fba4c9250f6a04d947f70c918b71123db364834bc24e50eb15e891da31c4e.jpg"
+        ],
+        "size": 68157440,
+        "version": null
+    },
     "70010000142980": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e1e6699d44656add7f78f35e58d2c6417157c91955a207730692be16a95d263f.jpg",
         "category": [
@@ -892770,7 +894081,7 @@
             "https://img-eshop.cdn.nintendo.net/i/e9384ac69dabf5b6189086d25785768b0046332dcfe7213bcb7a35e364e0b388.jpg",
             "https://img-eshop.cdn.nintendo.net/i/8a359b5fc34dda672ab58e5443b7c34e3f2922d1f267b6b1febe72a0f13372d3.jpg"
         ],
-        "size": 15897460736,
+        "size": 15997075456,
         "version": null
     },
     "70010000144146": {
@@ -931127,6 +932438,34 @@
         "size": 766509056,
         "version": null
     },
+    "70030000025840": {
+        "bannerUrl": null,
+        "category": null,
+        "description": null,
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": true,
+        "key": null,
+        "languages": null,
+        "name": "Million Depth Demo",
+        "nsuId": 70030000025840,
+        "numberOfPlayers": null,
+        "parentId": "0100896028E9E000",
+        "publisher": null,
+        "rating": 7,
+        "ratingContent": [
+            "Gemäßigte Gewalt"
+        ],
+        "region": null,
+        "releaseDate": null,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 2090860544,
+        "version": null
+    },
     "70030000025883": {
         "bannerUrl": null,
         "category": null,
@@ -931409,6 +932748,34 @@
         "size": 0,
         "version": null
     },
+    "70030000026072": {
+        "bannerUrl": null,
+        "category": null,
+        "description": null,
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": true,
+        "key": null,
+        "languages": null,
+        "name": "Mamokko Demo",
+        "nsuId": 70030000026072,
+        "numberOfPlayers": null,
+        "parentId": "0100D430296E8000",
+        "publisher": null,
+        "rating": 12,
+        "ratingContent": [
+            "Sexuelle Anspielung"
+        ],
+        "region": null,
+        "releaseDate": null,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 633339904,
+        "version": null
+    },
     "70030000026081": {
         "bannerUrl": null,
         "category": null,
@@ -931462,6 +932829,35 @@
         "rightsId": null,
         "screenshots": null,
         "size": 249561088,
+        "version": null
+    },
+    "70030000026140": {
+        "bannerUrl": null,
+        "category": null,
+        "description": null,
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": true,
+        "key": null,
+        "languages": null,
+        "name": "Backrooms Splatter Demo",
+        "nsuId": 70030000026140,
+        "numberOfPlayers": null,
+        "parentId": "01006B302A99A000",
+        "publisher": null,
+        "rating": 12,
+        "ratingContent": [
+            "Angst",
+            "Moderate Gewalt"
+        ],
+        "region": null,
+        "releaseDate": null,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 432013312,
         "version": null
     },
     "70030000026167": {
@@ -1335894,6 +1337290,72 @@
         "size": 3145728,
         "version": null
     },
+    "70050000082934": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f3baf3083a1caa4dce7fe253ac8f9447ec4d62eb70a08c66618fc69b9591ef1a.jpg",
+        "category": null,
+        "description": "3 Outfitpakete, die im Spiel genutzt werden können!\n [Outfitdetails]\n – Strand-Style-Set\n – Pyjama-Style-Set\n – Festival-Style-Set",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01007B6029333006",
+        "ids": [
+            "01007B6029333006"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Servant and Player Special Outfits Bundle",
+        "nsuId": 70050000082934,
+        "numberOfPlayers": null,
+        "publisher": "Marvelous Europe",
+        "rating": 12,
+        "ratingContent": [
+            "Bad Language",
+            "Sex",
+            "Violence",
+            "Käufe im Spiel"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000082935": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ebc3b0fd6d34856c32588f2cce446472b2ea721de14982fa5de8506eafc4e867.jpg",
+        "category": null,
+        "description": "Benutze das Grammophon in „Mein Zimmer“, um Arrangements aus dem originalen Fate/EXTRA abzuspielen.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01007B6029333005",
+        "ids": [
+            "01007B6029333005"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Fate/EXTRA Arranged BGM Pack",
+        "nsuId": 70050000082935,
+        "numberOfPlayers": null,
+        "publisher": "Marvelous Europe",
+        "rating": 12,
+        "ratingContent": [
+            "Bad Language",
+            "Sex",
+            "Violence",
+            "Käufe im Spiel"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
     "70050000082941": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/59301cf9e08b42baff3daf4a091e3e90345d08b1206a690c95f5e36e4aee91b2.jpg",
         "category": null,
@@ -1496843,6 +1498305,38 @@
         "size": 7234125824,
         "version": null
     },
+    "70070000038465": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2dc70f69e711812fb566904f1fe7d606a4f69282ef23fd0bf8f8e1c4b518a9b7.jpg",
+        "category": null,
+        "description": "Cozy Rooms Collection 5-in-1 vereint die niedlichsten Einrichtungsspiele von Red Deer Games. Packe aus, ordne, gestalte und dekoriere in deinem eigenen Tempo – ganz ohne Zeitdruck oder Stress. Schnapp dir ein warmes Getränk und mach es dir gemütlich!\n\nDas ist enthalten:\n- Unbox the Room – Werde zum Profi für Raumgestaltung und verwandle Stapel von Umzugskartons in wunderschön organisierte Zuhause, von kleinen Einzimmerwohnungen bis hin zu luxuriösen Villen. Jeder ausgepackte Gegenstand erzählt eine kleine Geschichte über seinen Besitzer.\n- My Cozy Room – Gestalte dein Traumschlafzimmer, Wohnzimmer, deine Küche oder dein Kinderzimmer mit 11 verschiedenen Raumformen und über 500 Möbelstücken und Dekorationen.\n- Pocket Nook – Verwandle winzige Räume in perfekte kleine Rückzugsorte im charmanten Pixel-Art-Stil. Platziere, drehe und verschiebe alles, bis es genau richtig ist, und bewundere anschließend die Verwandlung.\n- Cozy Tiny Home – Tauche ein in ein pastellfarbenes Paradies, dekoriere gemütliche Zimmer mit niedlichen Möbeln und fröhlichen Pflanzen und lade bezaubernde Katzen, Häschen und andere flauschige Freunde ein, dein Zuhause mit dir zu teilen.\n- Make it Cozy! – Erschaffe die süßesten kleinen Häuser und Außenbereiche und beobachte, wie deine liebenswerten Tierfreunde einziehen, alles erkunden und genießen, was du nur für sie gestaltet hast.\n\nFünf Arten zu dekorieren, unendlich viele Möglichkeiten zum Entspannen!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Fünf gemütliche Spiele, unzählige Räume, ein einfaches Ziel: Verwandle jeden Raum in ein gemütliches Zuhause.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Cozy Rooms Collection 5‑in‑1",
+        "nsuId": 70070000038465,
+        "numberOfPlayers": null,
+        "publisher": "REDDEER.GAMES",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261204,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/af1035308fc9ae7dd723446512a81700851cca0d048987da28d698981360ad0b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/92e8bbcf477178b3192cdd8dcc5a5bdea8241e9fb803efb7da4a4aa714faba75.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d2d2e8561f4178bb2d011b5d4ec22fa42219f7496826243c3f6e89dc3b3f9aa6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8fc04a9b5898a56269d87b7a02ab2338438a59e44ca61f5f6d1c5654977924c8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d35e235879ebc548e7cb7194ece9a19c18707a809ccb9969eb6510dbd2f0ee5d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/565771d3649df4e6884a03695b4e2fb356ff5be3d042b8e8d10331ff842f5f24.jpg"
+        ],
+        "size": 4219469824,
+        "version": null
+    },
     "70070000038470": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5641e08cb1e2be59ff21596d7b77464289a6eba588baad07ba832fdec6475ee2.jpg",
         "category": null,
@@ -1511373,6 +1512867,38 @@
         "size": 868220928,
         "version": null
     },
+    "70070000041174": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dcddc0f6c239e35c9cd272ec6185f52a5dc9f69444bd65d14bf0ae4510e99b54.jpg",
+        "category": null,
+        "description": "In diesem Paket sind folgende Spiele enthalten:\n\n-Golf Up Tropical\n-Golf Up Oasis",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "2 in 1 Paket.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Golf Up Bundle Vol 3",
+        "nsuId": 70070000041174,
+        "numberOfPlayers": null,
+        "publisher": "SuperPowerUpGames",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261204,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b84d7690160234ce18f25117e1904750e0177e8f2bee997a99be90f5e4c69e7f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/769e3f4fc8006de0885fa1c3ccec83379fe7e1d400bb8b0dd81880d45e0f132c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1ef32eb5682770e83431ec0a90df4315f66f0049c7319a7cbb4c5b29ccade670.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d91ddf9d080cf779ec985284cd6b63d35368f063e7c31ffaf0c2fe8cc96a3df2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6a39b15756a193449de38b389bf92a09ebdb0e423031c0e4796e152a685d10c9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a9f83f4dd78a42fe277b9950618cd6df279b5d0986918fae0828e8eb80929a3b.jpg"
+        ],
+        "size": 930086912,
+        "version": null
+    },
     "70070000041182": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4d6998e27441197f9257491301a342f0503d5d1053d20da9108bf72da3d6aee1.jpg",
         "category": null,
@@ -1513129,6 +1514655,38 @@
         "size": 0,
         "version": null
     },
+    "70070000041592": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/52e50054fc3d452ca998aa5a34f0e851e6b5b4d9e838679b24a7e00cf90045d0.jpg",
+        "category": null,
+        "description": "My Cozy Room ist ein entspannendes Sandkastenspiel, in dem du deine eigenen Räume gestalten und dekorieren kannst. Wählen Sie aus 11 verschiedenen Raumformen und -größen, um einzigartige Räume zu schaffen - Ihr Traumschlafzimmer, ein gemütliches Wohnzimmer, eine stilvolle Küche oder sogar ein verspieltes Kinderzimmer.\n\n\nMit über 500 Möbelstücken und Dekorationen sowie mehr als 30 Tapeten- und Bodenbelagsmustern haben Sie alles, was Sie brauchen, um den perfekten Look zu kreieren. Egal, ob du ein Kind bist oder einfach nur Makeover- und Sandkastenspiele liebst, My Cozy Room ist der ideale Ort, um deiner Kreativität freien Lauf zu lassen und Spaß zu haben!\n\nDieses Bundle enthält verschiedene DLCs für My Cozy Room, darunter Tapetenkollektionen, Bodendesigns, thematische Dekorationspakete und zusätzliche Inhalte zur individuellen Raumgestaltung.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Gestalten Sie Ihr Traumzimmer und machen Sie es zu Ihrem eigenen",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "My Cozy Room Legendary Edition",
+        "nsuId": 70070000041592,
+        "numberOfPlayers": null,
+        "publisher": "REDDEER.GAMES",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/5bd0030c996f19ba854906a6000f91fe3a1073f89c18a4314353884fcb4e648a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4b45636e0097b0b582351739c5ae32f8a3ce27a7bb0c58b851395723cb57872f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dd4a5e832cec1c4da0b3f7ad0c82d7be0fd61ccbc5a89cb71fb2db26328ee0b5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/43010942ea8de4db8a2d67afd308cc946374620d5c626175d1d1b6f810ed7a22.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/40d56fdb65543375ddc1590601097ce471a02ed9952a03a62cd190b41a069d5c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5a4861d73665644edb8c2694fa687e6ab460f86f4e7817d164d1457a4a04e95a.jpg"
+        ],
+        "size": 1376780288,
+        "version": null
+    },
     "70070000041598": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a473d47044adbbaecf49ead990cd2bdd45abcba0181d965523e05e410902ca57.jpg",
         "category": null,
@@ -1513228,6 +1514786,43 @@
             "https://img-eshop.cdn.nintendo.net/i/1a75fda30ae3090bbfa51f4cdf32cfac6395106a6284fc0cb682adcfdfe89ffe.jpg"
         ],
         "size": 0,
+        "version": null
+    },
+    "70070000041609": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6e0cb0bb2a567c375fe5b97d568446bba1372920207ae797f35d8209de756faa.jpg",
+        "category": null,
+        "description": "【Inhalte der Digital Deluxe Edition】\n ・ Basisspiel\n ・ Fate/EXTRA-BGM-Arrangement-Paket\n ・ Spezial-Outfitpaket für Diener und Spieler (Strand-Style-Set, Pyjama-Style-Set, Festival-Style-Set)\n 【 Bonus für die Digital Deluxe Edition】\n ・ Digitaler Soundtrack und Artbook\n\n Diese umfangreiche Edition enthält die digitale Version des Spiels sowie DLC-Outfits und ein DLC-Arrangement des Original-Soundtracks von Fate/EXTRA, die im Spiel verwendet werden können. Darüber hinaus erhältst du ein digitales Artbook sowie den Soundtrack mit denselben Inhalten wie in der physischen Limited Edition.\n\n\nErlebe eine packende Geschichte mit atemberaubender Grafik und einem strategischen Kampfsystem – die Chronik eines verheerenden Krieges, in dem Magier der Moderne ihr Leben aufs Spiel setzen, um ihren Herzenswunsch zu erfüllen.\n Das Original-RPG der Fate-Reihe kehrt zurück!\n\n ■ Der Heilige Gralskrieg des Mondes ... Eine Geschichte der Selbstfindung\n Kämpfe ums Überleben im Heiligen Gralskrieg, in dem Meister und ihre Diener um den Heiligen Gral kämpfen, ein allmächtiges Artefakt, das angeblich jeden Wunsch erfüllt. In SE.RA.PH, einer riesigen digitalen Welt, die auf dem Mond versteckt ist, kämpfen 128 Paare aus Meister und Dienern in einem tödlichen Wettstreit, angetrieben von ihren Bindungen und tiefsten Sehnsüchten. Wessen Wunsch wird der Heilige Gral am Ende erfüllen?\n\n ■ Führe einen Informationskrieg: Erkunde Dungeons und decke die wahren Namen deiner Gegner auf\n Schlüpfe in die Rolle eines Meisters und erkunde Dungeons in der digitalen Welt, um deinen Diener stärker zu machen. Unterwegs wirst du auf rivalisierende Meister und ihre Diener stoßen, was zu unerwarteten Begegnungen führt. Sammle Informationen über deine Gegner, um ihre wahren Namen aufzudecken und dir einen entscheidenden Vorteil für den finalen Kampf am letzten Tag zu verschaffen.\n\n ■ Actiongeladene, strategische Kommandokämpfe\n Stelle dein Deck zusammen und stürze dich in hochstrategische Kommandokämpfe. Rasante Action und spektakuläre Fähigkeitsanimationen sorgen dafür, dass jeder Sieg über einen mächtigen Gegner sich besonders befriedigend anfühlt. Deine Diener verfügen alle über ein einzigartiges Aussehen und einzigartige Fähigkeiten, sodass deine Strategie beim Zusammenstellen des Decks der Schlüssel zum Sieg im Heiligen Gralskrieges ist.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Das erste echte RPG der Fate-Reihe wird neu geboren!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Fate/EXTRA Record Digital Deluxe Edition",
+        "nsuId": 70070000041609,
+        "numberOfPlayers": null,
+        "publisher": "Marvelous Europe",
+        "rating": 12,
+        "ratingContent": [
+            "Bad Language",
+            "Sex",
+            "Violence",
+            "Käufe im Spiel"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/98f5b3b3463a118852ff096aa92546b46d52ab2eadd07a8f38906eda38d9fb32.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e67a29c11962fb686458d23bb9fa4e9bc04524e05d7bd74c4d49b5410781db82.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ff59890921378b31feed61e7be62b745567e55d59db070bd6fe992822b323860.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/495857473cc5bcd1b67cfddf285e3a86ccc74d8dc02ea2caa822d8ee1c4fc6b1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a849272a3052eb77d486e0913b30b47c71139a3a53ab2018cc3f2e425dbfd487.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/aaac225899f5e654d2bcbb4342159dd571a639dce6659ffa7c11ed6b05a836a1.jpg"
+        ],
+        "size": 11376001024,
         "version": null
     },
     "70070000041613": {
@@ -1513330,6 +1514925,38 @@
         "size": 1663041536,
         "version": null
     },
+    "70070000041626": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2ba74f1d430c8cc70af1a7abfc73214398cf00da0e924ce5272ed79aa802b4d8.jpg",
+        "category": null,
+        "description": "In diesem Paket enthalten:\nHokko Life ist ein gemütliches Simulationsspiel voller Kreativität. Dieses ruhige Städtchen braucht deine Hilfe, damit es zu einem charmanten ländlichen Ort wird, den jeder liebt. Mit Hammer und Farbe in der Hand liegt es an dir, die Häuser deiner neuen Freunde zu bauen, gestalten und dekorieren!\n\nGestaltest du eine Möbelkollektion im Industrial Style oder lieber helle blumige Tapete? Die Werkstatt steht dir zur Verfügung und du hast alle Freiheiten, einen Ort zu kreieren, den deine Bewohner lieben werden.\n\nHokko Spaces ist ein entspanntes, kreatives Sandbox-Erlebnis, in dem du wunderschön detailreiche Miniaturwelten im Diorama-Stil gestalten kannst, inspiriert von Hokko Life.\n\nEgal, ob du einen Ort der Ruhe oder eine gemütliche Ecke für den Alltag gestaltest – Hokko Spaces lädt dich dazu ein, zu entschleunigen und Raum für Raum etwas ganz Persönliches zu erschaffen.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "The Hokko World Bundle",
+        "nsuId": 70070000041626,
+        "numberOfPlayers": null,
+        "publisher": "Team17",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261207,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/74a61b51fd71950948cae1f6c86ea61974bfe5790986717743b7fbef2027286a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6e82c3a59ffc960a5013c117d140da1c500ddb9f6d93af6db7a5322d466243d8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/27603e685f0b11458e4431c7c1d31623bd5859bbbc13d9788a6ec3145aa52281.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a7ee880964d4539457c57fe844c28378bf90bc80936ddace784b5094d22b803f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/253d30a8eb5231efa211aff6f3b54c8a09d584b909d1e9579726b96e58205777.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/27ac626a5c672238a497b1a74a448f5343dbe748e5b8689cc75e61ba028a5d54.jpg"
+        ],
+        "size": 2824863744,
+        "version": null
+    },
     "70070000041629": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4d3b339baaa91d7b0a63e3f9c8afbf722202036d5cd77fceec96cace81e6903b.jpg",
         "category": null,
@@ -1513424,6 +1515051,40 @@
             "https://img-eshop.cdn.nintendo.net/i/d4e5b892830d2e844d1cb88bbf93899c9e45e4b394c931db14f78fdf7bb0ba76.jpg"
         ],
         "size": 2386558976,
+        "version": null
+    },
+    "70070000041662": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2b7570b30cc0bd30ebd2365fc4c27be2a0b7481b0fb64de01fc526d810f50c4a.jpg",
+        "category": null,
+        "description": "Wählen Sie Ihren Favoriten\n\nWähle einen der Helden und fordere andere Spieler in dieser familienfreundlichen Version von Schach heraus. Dank der Cartoon-Grafik kann diese Variation von Menschen jeden Alters unterstützt werden.\n\nVerfeinern Sie Ihre Fähigkeiten\n\nWenn Sie sich selbst verbessern möchten, probieren Sie eine von fünf Schwierigkeitsgraden aus und spielen Sie mit einem NPC. Finden Sie Ihre Lieblingseröffnung und verbessern Sie sich mit jedem Spiel. Wenn Sie auf der Suche nach einer echten Herausforderung sind, probieren Sie den Expertenmodus aus.\n\nDieses Bundle enthält das DLC Ash Grey Chessboard.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Das Spiel der Könige brachte Ihnen in einem ordentlichen Fantasy-Paket. Bereiten Sie sich auf jede Menge Spaß mit dieser lebhaften Cartoon-Version des klassischen Schachspiels vor.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Family Chess Ash Grey Pack",
+        "nsuId": 70070000041662,
+        "numberOfPlayers": null,
+        "publisher": "REDDEER.GAMES",
+        "rating": 3,
+        "ratingContent": [
+            "Käufe im Spiel"
+        ],
+        "region": null,
+        "releaseDate": 20261201,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8646b349d262b97097bcc888292fdd230ee5dbc0df52ea61ff3eb69fea296744.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3067df74df0a9c3e8b4bc47cf74f315a19af8ddf7f38b9d17824c9080186f4bf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c6b3bba2117f3bd143f9493b398f1ec9784e0ee5b0ace340daf7009e7c2f3222.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/27f7c42121f61042ea2fa89053d913f3fad3c3b18b06bd79ecb41921cfc7c450.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/209ea9b04cb05b953ac16193bbc14edcf5a08191a1d57669b8b5cdd97c4e7087.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2fda16cd3dc2b867e188240f72eaaa8cdd920e11918dd0b7fcb99b232dd8cd6f.jpg"
+        ],
+        "size": 1641021440,
         "version": null
     },
     "70070000041665": {
@@ -1513688,6 +1515349,38 @@
         "size": 2662334464,
         "version": null
     },
+    "70070000041764": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/45b22dee5fd6392b32837aba94a1be8c3dffba0b0f3a487c81d2cd03d8fc1f30.jpg",
+        "category": null,
+        "description": "Alle an Bord! Begib dich in Collector’s Cove für ein gemütliches Farmspiel-Abenteuer auf hohe See. Segle mit deinem tierischen Gefährten über einen unerforschten Ozean, hege und pflege deinen schwimmenden Garten, entdecke Inseln, Pflanzen und Fische und werde zur Sammlerlegende!\n\nFreut euch auf besinnliche Feiertage mit dem Collector’s Cove-Weihnachts-Paket!\nDiese Outfit-Kollektion bietet euch genau den kuscheligen Komfort, den ihr euch für die kalten Winternächte wünscht.\nDieses Paket enthält fünf festliche Accessoires für euren tierischen Begleiter und fünf weinachtliche Gegenstände für euren Charakter.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Collector's Cove Weihnachts-Bundle",
+        "nsuId": 70070000041764,
+        "numberOfPlayers": null,
+        "publisher": "VoodooDuck",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261203,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/877e125e9862eba423b0c8db0b56e55a7627a6ce2de6c10b22e3d02599110b5b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7e358b339e48174c175f9c46452f86d1b0246ad93e8890763a32641ee4216cc0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b13d4f4bee5e12427610a1338e839a991a0a38cd96880cce0d778298f82c385d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d97f38c042efe767e6f2ab9602fa48d2f19578b6b3c613261ba54c3b2d74766a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ab968755b90201eaaad2044738ef6c830f7d8ddb4d006ff6070e4a1a575f8990.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/02c34912498809a939b0b45a87d17b2f4ebe1dfecb64963ae4901e01eb65bb6b.jpg"
+        ],
+        "size": 1305477120,
+        "version": null
+    },
     "70070000041767": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6d08d947fee1b6abbfb7af8d55699ff17b24987999d4b8f36544055df6bc743d.jpg",
         "category": null,
@@ -1513783,7 +1515476,7 @@
             "https://img-eshop.cdn.nintendo.net/i/24e31216520c7ded142efca3c6f3874ef57d239fdf23f4b8b728f115618894f8.jpg",
             "https://img-eshop.cdn.nintendo.net/i/3140b5a02215187c967b8a1d1735a3bb2b09a849766162512146c79fa63b9884.jpg"
         ],
-        "size": 12770607104,
+        "size": 12875464704,
         "version": null
     },
     "70070000041799": {
@@ -1514780,7 +1516473,7 @@
         "version": null
     },
     "70070000042079": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0035d1b5b5fcbb137d1129e7990982bad292d42e9ec9430193e0bd873e38bbff.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1f2c5e0bb47a32fc0d3a9c99b4792d80425532282d0839fbdc27e98b39a8f5b1.jpg",
         "category": null,
         "description": "DU KENNST DIE WELT? BEWEISE ES!\nWillkommen bei Geo Book! Dieses Geografiespiel macht die Erkundung der Welt zu einem spannenden Abenteuer. Reise über Kontinente, entdecke faszinierende Orte, trainiere dein Gedächtnis und teste dein Wissen in abwechslungsreichen Minispielen.\n\n9 SPIELMODI, UNZÄHLIGE HERAUSFORDERUNGEN\nJeder Modus bringt eine neue Wendung in deine Weltreise: Weltreise, Errate das Land, Souvenirs sortieren, Bring mich irgendwohin, Weltpuzzle, Ordne die Flagge zu, Reisepass, bitte, Höher oder niedriger und Markiere die Karte. Von Wahrzeichen und Flaggen bis zu Hauptstädten, Einwohnerzahlen und überraschenden Fakten gibt es immer etwas Neues!\n\nGELEHRTEN-EDITION - 125 Eintrittskarten ENTHALTEN\n125 zusätzliche Eintrittskarten ermöglichen weitere Ranglisten-Herausforderungen, bessere Ergebnisse und neue Aufstiege in den Online-Bestenlisten.\n\nVOM ANFÄNGER ZUM HERRN WELTENBUMMLER\nJede Entdeckungsreise beginnt klein! Sammle Punkte, verbessere deine Fähigkeiten und steige durch 30 freischaltbare Ränge auf. Starte als Baby, werde Reisender, Entdecker, Gelehrter, Experte oder Meister und erreiche schließlich den Titel Herr Weltenbummler!\n\nFORDERE DICH HERAUS UND STEIGE AUF\nMeistere Herausforderungen gegen die Zeit, verbessere deine Rekorde und klettere in den Online-Bestenlisten. Tägliche und wöchentliche Aufgaben sorgen für Abwechslung. Im Übungsmodus kannst du dein Geografiewissen in deinem Tempo erweitern - ob Neuling oder Profi.\n\nFEATURES:\n- 9 Modi mit Ländern, Flaggen, Hauptstädten, Städten und Sehenswürdigkeiten\n- Online-Bestenlisten für die höchsten Punktzahlen\n- Übungsmodus zum Lernen und Entdecken im eigenen Tempo\n- 125 zusätzliche Eintrittskarten für Rang-Herausforderungen und Bestenlisten\n- 30 freischaltbare Ränge von Baby bis Herr Weltenbummler\n- Tägliche und wöchentliche Herausforderungen\n- Bunte Grafik und intuitive Steuerung\n- Für Anfänger und Geografie-Fans gleichermaßen geeignet\n\nDeine Weltreise beginnt hier. Öffne Geo Book und werde zur Geografie-Legende!",
         "developer": null,
@@ -1514803,12 +1516496,12 @@
         "releaseDate": 20261120,
         "rightsId": null,
         "screenshots": [
-            "https://img-eshop.cdn.nintendo.net/i/3c499f548e8f6ef4ac5a5f7bec752e672c7515f68e4a1c3769685d3f18408413.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/6e13832fa235da0002bb10cbea4e2aebbfad6f433d1b159d38a6661fd10137e6.jpg",
             "https://img-eshop.cdn.nintendo.net/i/7f17eb7bcf900ecc9db847f15e29814722d7c99d0c26b4b572eaeda377316362.jpg",
             "https://img-eshop.cdn.nintendo.net/i/12edfd059f928cb227ec322c7c6083ddf867e230fdffe1b0b3200f407d40c610.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/d65d94ac032e6aebe630558fdff80f8bb80ab78775b4b5a58071416423c39daf.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/f0ff3315d4e29790c729bfe2d93736c098907383c508e1dfff653c99f00ca1b8.jpg"
+            "https://img-eshop.cdn.nintendo.net/i/6e13832fa235da0002bb10cbea4e2aebbfad6f433d1b159d38a6661fd10137e6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3c499f548e8f6ef4ac5a5f7bec752e672c7515f68e4a1c3769685d3f18408413.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f0ff3315d4e29790c729bfe2d93736c098907383c508e1dfff653c99f00ca1b8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ecb55dd76e5117bb5aca61ad84c810ae0af061291f13ad1a90b6ff4699a67dba.jpg"
         ],
         "size": 295698432,
         "version": null
