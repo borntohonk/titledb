@@ -350855,6 +350855,44 @@
         "size": 8491368448,
         "version": null
     },
+    "70010000104546": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b2e10a851b8b0d604431147a35117977b94223520051286ec692edd849ee7c54.jpg",
+        "category": [
+            "冒險"
+        ],
+        "description": "＜故事背景＞\n曾經是熱門度假勝地的賈巴沃克島，如今雖然已經落寞形同無人島，奇妙的是整座島嶼的環境卻仍然維持得非常好。\n希望峰學園的學生因為修學旅行而造訪這座島嶼，沒想到在短暫的歡樂時光過後，卻因為黑白熊的陰謀而被迫展開自相殘殺。\n隨著自相殘殺的舞台再次揭幕，唯有解開這座島嶼隱藏的謎團，才是逃出這裡的唯一希望。\n然而，千望不要忘記。抵達真相之後，等待在前方的究竟是不是希望，還未可知……\n\n＜帶來全新劇情發展，萬眾矚目的最新作品隆重登場！＞\n本作以《超級槍彈辯駁2》為基礎，追加全新劇情發展。\n相同的故事舞台與登場人物，卻因某起事件成為契機，發展出被害人、凶手與詭計手法皆完全不同的故事情節。\n全新劇情的份量將與原作劇情相等，提供雙倍遊戲樂趣。\n\n＜同步收錄原作劇情強化版！＞\n《超級槍彈辯駁2》的原作劇情也將以現行機種的水準，\n針對視覺呈現與演出形式等進行大幅度翻新，並同步收錄於本作之中。\n震撼人心的故事將在重新架構後，為玩家帶來更美觀與舒適的遊戲體驗。\n\n＜遊戲介紹＞\n以收集到的證據為基礎，找出殺人事件的犯人（兇手）。\n與同學們在班級審判中辯論，駁倒對方發言中的矛盾，展開一場「高速推理動作遊戲」。\n班級審判中將由豪華聲優陣容配音演出！\n\n本作中的每起事件大致皆由３個部分所構成。\n\n【（非）日常篇（日常部分）】\n在本部分中可以自由探索故事舞台賈巴沃克島，與身懷超高中級才能的同學們進行對話與交流。\n當發生殺人事件並發現屍體之後，遊戲便會進入「非日常篇（搜查部分）」的環節。\n\n【非日常篇（搜查部分）】\n本部分會進行事件的現場調查，或是對其他同學進行訊問，來收集解決事件所需要的證據。\n此時所找到的證據，會成為用來駁倒矛盾發言的「言彈（ＫＯＴＯＤＡＭＡ）」，收集到一定程度後，遊戲便會進入「班級審判（審判部分）」的環節。\n\n【班級審判（審判部分）】\n以收集到的證據為基礎，找出殺人事件的犯人（兇手），就是所謂的「班級審判」。\n在這裡同學們會從各自的觀點出發討論事件。\n發射言彈精準擊中畫面上出現的發言矛盾點，就能「駁倒」對方推進討論。\n在不間斷的高速討論中，一步步接近事件真相吧！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e78c4da16dbee1f43b30c02c88ca22c647c626f5abea142beef7d491a7d3ab43.jpg",
+        "id": "0400F3702505E000",
+        "intro": "絕望即將重啟",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "超級槍彈辯駁２×２",
+        "nsuId": 70010000104546,
+        "numberOfPlayers": 1,
+        "publisher": "Spike Chunsoft",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270114,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/cf7af9ca98a4e259391331f226bf5979092ee07b38ef9a208ef24458020b72df.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d04307ac648599491ffcdae7fdde1d4b3611e2b4947bff95871cc79e192e3f21.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d4c460c90831c649d98a80192f68fb3992d9d22956587093c555bfdeefe4383c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b97b820d6960607965b4c7a83b8d6ec125e553c8969772b701240465e69f0152.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c7ebb9a9a0c61edc346ac6b7d6769571ce3f9fa150bb83db6ac9a47a2b22d0cf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d0761135862206052f7534526fcf82b8e1c8d3620ad1901bc0fd5de1aac8b65f.jpg"
+        ],
+        "size": 16252928000,
+        "version": null
+    },
     "70010000104556": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1d849c8833ce53087c8dc647d69db0ef1e138a4a9bb13db7e23c832e614051c1.jpg",
         "category": [
@@ -404305,7 +404343,7 @@
         "name": "Cities: Skylines - Expanded Edition",
         "nsuId": 70010000119232,
         "numberOfPlayers": 1,
-        "publisher": "ParadoxInteractive",
+        "publisher": "Paradox Interactive",
         "rating": 0,
         "ratingContent": null,
         "region": null,
@@ -431645,6 +431683,52 @@
         "size": 2386558976,
         "version": null
     },
+    "70010000126738": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d3e4c16c2c5595a2478536a87f01b72a32454472e3bdfadb71bea02cd005fcbf.jpg",
+        "category": [
+            "冒險",
+            "動作"
+        ],
+        "description": "《先祖：人類奧德賽》現已登陸 Nintendo Switch™ 2，這是一款以人類文明起源時期為背景的第三人稱開放世界生存遊戲。 新增內容包括紀錄片風格的旁白、功能豐富的拍照模式，以及多項遊戲體驗改善。\n---\n《先祖：人類奧德賽》是一款由Panache Digital Games打造的第三人稱開放世界生存遊戲。玩家將在這場令人振奮的冒險中盡情探索環境、擴張領土並成功演化，帶領族人前進下一個世代。\n\n踏上有史以來最驚人的史詩冒險：人類演化歷程。回到一千萬年前至兩百萬年前間，從人類起源開啟你在新近紀非洲的旅程。探索美麗又殘酷的世界，在叢林裡用樹藤擺盪，或是在金色莽原上追蹤獵物。無論是製作工具，還是強化躲避掠食者的技巧，你必須決定該學習鍛鍊哪些屬性，才能將知識傳承給後代。就跟現實生活一樣，記得要進食、飲水與睡眠，才能存活並擁有力量對抗迎面而來的危險。\n\n擴張你的家族，利用數量優勢才能度過人類演化的關鍵階段。你的每一次抉擇都會影響家族的歷史，並決定你能否在演化中存活。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/aefa46084d2a4eb8cdfbdc08e2356801c24cc76faad19ba2c8129126904c90ea.jpg",
+        "id": "04008C7028508000",
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Ancestors: The Humankind Odyssey",
+        "nsuId": 70010000126738,
+        "numberOfPlayers": 1,
+        "publisher": "Fictions",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261209,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/316972c9ed6b7626f80f58510c3a31044f6f991a64e0fbbaccc77be578cf5979.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/20cfeadd9739182cfc66d3d5f61c4b73760ed247c25a221c22702ea27f7ec689.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f085d90128382de6f8543c14f6a4dc7062b9facaf48cd317aa3fe49df21edea9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7d45df21e039cedb7d04bf554f17a41b234dfbae63bdefe6fb0ac08d7815da70.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000126744": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4670a5877b08884a7ff4f253ece7935445035f9149764b9fa4557d4244a473f3.jpg",
         "category": [
@@ -436682,6 +436766,43 @@
         "size": 0,
         "version": null
     },
+    "70010000128224": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7dea4167f7f7d7e55389cecbe18fab7a42f15eddc2f5642205f7aa77f92a40b1.jpg",
+        "category": [
+            "動作"
+        ],
+        "description": "*本遊戲雖採用日文 ROM，但由於遊戲最初即以英文作為遊戲內文字設計，因此所有遊戲內文字皆為英文。\n\n《FRONT LINE》是 TAITO 於 1985 年為 8 位元家用遊戲主機推出的遊戲。\n手持手槍與手榴彈，熟練駕駛裝甲車與戰車，克服重重障礙，向敵營進發！！\n\n敵營位於山谷、原野與橋樑的彼端。抵達後，用手榴彈炸毀敵營最深處，即可通關。\n\n「Console Archives」系列秉持忠實重現各類家用遊戲主機經典名作的理念，讓玩家得以在最新硬體平台輕鬆暢玩。\n本系列搭載多項便利功能，包含可自訂的按鍵配置與畫面設定，以及隨時存檔與載入的支援機制。\n無論您是當年親歷者或初次體驗者，敬請盡情享受這些塑造家用主機遊戲歷史的經典之作！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/96e260efab8a172dd958d8ca1ee710586302648c955fc65886a51f0204cd8e78.jpg",
+        "id": "0400D2B028AB8000",
+        "intro": "前線的激烈程度與廝殺的戰況，定會令你為之著迷。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Console Archives FRONT LINE",
+        "nsuId": 70010000128224,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4f838edc6dd9dc6de3343d60e6f5b37caf7eea3c151dbd53651a88bcdbaafa81.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c51b805fd90701eb5013cb141581914b06d7c55ca729c7e208fb0ecde263a608.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4f453c17808943ea83a64250fa31d0ff12e55cf45f057a80ea3ca030c4bbb754.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e1c5dbe398b7decb97c449a39b7db6228aaf1cafb46902560959a0cbbaa0f9fe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/06e53a0812d8c7262f7ef6aa07d71978cbe36045eea7eb6ff6b5c32bb3324d27.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2e62aa90f0fdb77ceb8d1dc1b3fd71b59e5314a62154a4c889c00884ba380c3e.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000128230": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3a18a5a9818af1166e4f93e3413e3a34a0e3457a7a37b3f5118813eb53ca0695.jpg",
         "category": [
@@ -441692,6 +441813,49 @@
         "size": 0,
         "version": null
     },
+    "70010000130001": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7a42ba98f7c9ad0580f426910cc899b0c58f95896813e4bcfd1c182ec5bfd397.jpg",
+        "category": [
+            "射擊",
+            "動作",
+            "街機",
+            "其他"
+        ],
+        "description": "前作慘劇數年後——。\n成為見習勾魂使者的少女與吸血鬼獵人(Vampire Hunter)，\n交錯的兩種命運將開啟全新戰場的大門。\n侵蝕日常的「都市奇幻」，其深淵此刻——即將顯現。\n\n於全新舞台展開的「食魂徒」第二幕。\n\n\n▶ 「Soul Collect」系統\n堪稱系列標誌的必殺技「Soul Collect」，\n一口氣釋放力量將敵人消滅殆盡。\n驚險刺激的緊張感與釋放壓倒性火力的快感，\n將讓你深深沉浸在《食魂徒》的世界中。\n\n▶ 華麗飛舞的彈幕！BOSS戰\n在關卡的最後，設計豐富多樣的\n魅力BOSS們將悉數登場。\n究竟你能否在這場激戰中\n存活到最後……？\n\n▶ 擴展遊玩體驗的豐富遊戲模式\n・Local Co-op Play：\n支援雙人同時遊玩。在Nintendo Switch™ 2 上，\n只要將一邊的Joy-Con™ 2 「分享」給對方，就能兩人一起同樂！\n・Mouse Control Compatibility(滑鼠操作對應):\n對應滑鼠操作，可透過更細膩的操控進行遊玩！\n・Dual Mode：\n單人遊玩時也能隨時切換2名角色。\n・Boss Rush Mode：\n挑戰讓人喘不過氣來的強敵連戰！\n・Music Room：\n悠閒地欣賞點綴遊戲的精美BGM。\n\n此外，從讓系列新手也能安心體驗故事的「Novice」難度，\n到專為挑戰極限的老手準備的「Extreme」難度，一應俱全。\n本作已打造為一款任何玩家都能樂在其中的遊戲。\n\n豪華聲優陣容全語音呈現！\n・勾魂使者                CV：長谷川育美(Ikumi Hasegawa)\n・Vampire Hunter      CV：青山吉能(Yoshino Aoyama)\n・Sister Maria           CV：鈴代紗弓(Sayumi Suzushiro)",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/fb462c5c43b654ffc341d24eb8ef4350201bcea25a75a313c33da13656b42d8f.jpg",
+        "id": "0400386028EE8000",
+        "intro": "少女伸出手，\n另一個少女的靈魂與之相握。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "食魂徒：Blue Pieta(Shikhondo: Blue Pieta)",
+        "nsuId": 70010000130001,
+        "numberOfPlayers": 2,
+        "publisher": "CFK",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/62437e5f8a524c7d2221b701086b0c34881db8731432fefc2a1ef44a0657e5e5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c6eb65f84592e931193390f39aa47d7a9d4b7799014a1cb239c829260f0e2257.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3d896ffe76fb9cab3090b0c46f206c5eded973013fd3c532dc5c0b672e63c4e3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8a759f1df82021ef32b8a3376f86ace3616a722a715ee7ad4f7ea8c49cea5687.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0adc9bcdd6a102e3fea41f2fcfe88fec88559aeec6f7ae50e3a44198c4c3b2fc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4db52548f12c65c3cd2f59b1e3f53152136b16db4db9cdc3e65d3f58c858f7e2.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000130006": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1147246c659782a9fc7fd8f25c30e3a60135cd19605c54dc4427e0163e5a07e2.jpg",
         "category": [
@@ -444590,6 +444754,56 @@
             "https://img-eshop.cdn.nintendo.net/i/9ef63796687a3318fada10a3c0f80ad77539aec6a300ea24541e556fd0157c2f.jpg"
         ],
         "size": 538968064,
+        "version": null
+    },
+    "70010000131073": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d7c9dca9cdd6014d49e7039b8841442d835bc76af4e7dbe0ccf180e297565c08.jpg",
+        "category": [
+            "模擬",
+            "冒險",
+            "動作",
+            "其他"
+        ],
+        "description": "一起往沙子深處挖，賣掉找到的東西，升級裝備，再一起越挖越深。傳說中的寶藏就在海灘下的某處等著你們。\n\n製作《掘地求財：土給得》時，我們想保留前作的極簡玩法，並專注在大家敲碗的兩件事：挖得更久，還能一起挖。\n\n玩法依然是挖洞、尋找資源、升級裝備，看看地底究竟藏著什麼。不過這次，你不用再一個人挖了。當然，如果你跟我們一樣沒朋友，還是可以自己開挖啦 。\n\n比吃一餐還划算，而且能玩得更久，和朋友一起更是樂趣加倍。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/924b22968ae6c29ce96b8ececf98e5048602ceb991c41241468454759f2224ba.jpg",
+        "id": "0400C0E029208000",
+        "intro": "原本是在海灘挖洞的極簡遊戲，現在可以和朋友一起挖了。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "掘地求財：土給得",
+        "nsuId": 70010000131073,
+        "numberOfPlayers": 1,
+        "publisher": "Rokaplay",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261204,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/af61933142ccc1ece89450d493b672317bf1a4a36933b708b409f3b2d30c7414.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6a74922ca08df2a5b9d218e57e9d47840522427d6d26c8301372d2756b595e93.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b4848a21f21ffbcd68c8d9e4fba74aea533d06d66c3c50b71c1a523a7d0310ca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/781ed0862411ff5e5afb6b505ab76495e81eab34d33a0d9594ff00f544101348.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1bd0621d07cb22d480dd9aa36c51f24604e909b0d0a38eb984fd9eccd39b3e97.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d6eefbf3a58884e6ab93068623af5071c4fc5a64cd5c7ddfb518e368487db60.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000131077": {
@@ -463649,6 +463863,53 @@
         "size": 212860928,
         "version": null
     },
+    "70010000138171": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0add9b24bf0fa705568384ea5879dd103c29555cbd69a752e239e23809bc1f33.jpg",
+        "category": [
+            "動作",
+            "冒險",
+            "其他"
+        ],
+        "description": "黑化的童話故事\n《Ravenswatch》是款上帝視角的 roguelike 動作遊戲，你會扮演童話故事及傳奇故事的英雄，必須在精神緊繃的戰鬥中屠戮夢魘般的生物。《Curse of the Dead Gods©》大獲成功後，Passtech Games 以改善的常規、令人愛不釋手的遊戲體驗及永無止境的重玩性回歸。本遊戲可單人遊玩，或至多 4 名玩家合作進行。\n\n由熱門的童話故事啟發的 9 名英雄\n扮演 9 位不同的英雄，各有不同的轉折及不同的遊戲玩法，包括：患有變狼症的小紅帽、墮落的猴王孫悟空、擁有邪惡力量的雪皇后，以及許多擁有黑暗面，且比印象中更加暴力的角色。\n\n將噩夢逐出洛維勒\n噩夢已入侵夢境的世界，並在清醒時刻腐化著一切。Ravenswatch 面臨著邪惡勢力，正從世界各地集結童話故事及傳奇故事的英雄，以打一場殘酷的戰鬥並恢復脆弱的平衡。\n但英雄本身已遭腐化。邪惡的根究竟扎了多深了呢？\n* 探索 3 個充滿各種活動，及受到森林與沼澤、一千零一夜與亞瑟王傳奇故事啟發的開放世界地圖。\n* 協助三隻小豬、水手辛巴達及摩根勒菲等洛維勒的居民，並賺取能在未來的戰鬥發揮作用的珍貴獎勵。\n* 每遊玩一場遊戲，就能揭露每個角色及洛維勒的故事。\n*《Ravenswatch》為精心設計的遊戲，將黑暗奇幻氛圍及漫畫風格相互結合。\n\n可單獨或多人合作、精神緊繃的遊戲玩法\n若想擊敗噩夢並抵達最終章節，你會需要一個壯碩的身體、堅強的專注力及／或絕佳的團隊合作。你有 3 天 3 夜的時間提升自己的力量。準備就緒……或再也沒有選擇餘地時，就能面對關卡魔王。\n* 在純粹傳統的 roguelike 類型中，《Ravenswatch》是款極具挑戰，但公平、相當平衡又細緻的遊戲，而這都要感謝社群的意見回饋。\n* 史詩魔王戰鬥，以及超過 50 種強勁、經過獨特設計的敵人。\n* 每完成一個等級，就能選擇新的天賦，並改善英雄的技能。將天賦、物品及夢想相互結合，以打造出最強大的角色。\n* 與好友盡享更多遊戲樂趣，或使用對戰配對功能：在至多 4 名玩家的合作模式中，探索各英雄間的偕同作用及關係。\n\n高度重新遊玩價值\n在遊玩期間，最佳化你的時間，並好好利用賺取的升級。每遊玩一場新遊戲，就能探索充滿活動及敵人的新地圖。每次遊玩遊戲，都能解鎖新英雄及新內容。\n* 超過 200 種天賦、50 種魔法物品及永無止境的組建。\n* 具有多種活動的隨機生成地圖。\n* 4 種難度等級及自訂的遊戲模式，能盡享更艱鉅的挑戰，或依據自己的步調享受《Ravenswatch》這款遊戲。\n* 將會定期更新以加入新內容。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/46809c5bc4fd7f37d4830ab184e503d78737801b6021e2a1d7ef1a253bba4881.jpg",
+        "id": "0100E6701DF4E000",
+        "intro": "童話及傳奇故事的復仇",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Ravenswatch - Nintendo Switch 2 Edition",
+        "nsuId": 70010000138171,
+        "numberOfPlayers": 1,
+        "publisher": "Nacon",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8a570a6ff3cf61f268fdef1f98a11192fa499e4bb717891965b544c79cd088db.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/36077bbef1bb83421ff9fa95380ae2e3784b046a4a8757399275583ab4af6cee.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d081fb32485cb4a4bfa6f412159121a1032371103d12cf9d017ac3e385437de7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b48de260a625cdaa5deba21855137e0009b58e310ddadd1d2b08b1de84109d4d.jpg"
+        ],
+        "size": 4711251968,
+        "version": null
+    },
     "70010000138175": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/faaeee1ae2b0a340e0cf16d66f6df423d23009d20a463dba23eed576af07e5fa.jpg",
         "category": [
@@ -463915,6 +464176,52 @@
             "https://img-eshop.cdn.nintendo.net/i/a30d33eceb4f58090cc26dfa806c77010c33313e93ee878df4e45ae7c87e2393.jpg"
         ],
         "size": 621805568,
+        "version": null
+    },
+    "70010000138283": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d26bbebb917c2032b5248804459d0a751738f96a4916da1626991e71bc99d668.jpg",
+        "category": [
+            "策略",
+            "益智",
+            "模擬",
+            "其他"
+        ],
+        "description": "《南之町》是款迷你療癒經營遊戲，你可以創造並管理日式和風街道，讓大家過得開心，並觀察居民的馳放生活！享受2-4小時的輕鬆遊戲，並跟超萌的狸貓和貓咪互動！\n\n打造夢想街道\n先在街道蓋房子吸引居民入住，然後建造各種商店和休閒場所，徹底美化周遭環境，讓大家過得幸福愉快！你可以經營拉麵店、珍奶店、書店等店面，帶來獨一無二的商品與影響。\n\n自主經營商店\n配搭美美花束，提供Ｋ歌體驗，運用各種賣點吸引顧客上門！你必須仔細經營商店，推出價格合宜的理想商品，才能帶領商店邁向成功，促進社區的蓬勃發展。\n\n觀察居民日常\n新的一天開始後，居民會陸續出現在街道上，除了彼此互動，也會為你提供建設性的建議，幫助你完善環境！你可以記下他們的偏好，然後隔天繼續改善這個社區。\n\n達成任務目標\n當你完成任務，將可解鎖全新挑戰、建築、居民類型與其他意外驚喜。\n\n《南之町》的主打特色：\n2-4小時的療癒遊戲\n隨心打造自己的可愛街道\n經營商店，調整品項、配方與定價\n善用策略，完成每個關卡的任務目標\n清理垃圾，維持街道潔淨\n狸貓和貓咪出沒！\n\n《南之町》不會有：\n燒腦策略挑戰\n多人模式\n一大堆任務\n發行後追加新關卡\n\n進行《南之町》的任務時，你必須有策略地規劃每一天，利用隨機事件等要素，設法完成各項目標。\n\n沙盒模式旨在提供饒富創意的輕鬆體驗，讓你沉浸在愜意宜人的模擬世界，徹底擺脫任務帶來的壓力。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e1616fc0a2d1a5d1020b27ca67615d2e0b1d763df11140dd58254ab69a927a7c.jpg",
+        "id": "0100A4B01F740000",
+        "intro": "快來體驗這款輕鬆紓壓的經營模擬小品，打造屬於你的獨特街道！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "pt",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Minami Lane 南之町 Nintendo Switch 2 Edition",
+        "nsuId": 70010000138283,
+        "numberOfPlayers": 1,
+        "publisher": "Seaven Studio",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261206,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/88ac608da8d424bb5cae156d090eb6e52ea0851c6d7ddc0f0b70c61776d8b1e2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/82e1ff3c34afe5b680a9310d52d61f655e25b296849e6184526ad916f9e4bb5d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1a2fa7ba3c35d627f9cf90e7d8f00a1d8b5f9a3d80b9c9b01e4bcb0bf6709630.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/efa0ac4cea8a547ab44c4a6b92cc2c7a80a4f732afd28deac336fe4ac5217e41.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/88a34447e6d37a96366fe3f653703dafebe37706794fa4c69b2f46dfd65e2b41.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/338a05a56aae912900a7bb1b4a0b2a5543f2b62cfc9d9db64a02266eeab2fc02.jpg"
+        ],
+        "size": 728760320,
         "version": null
     },
     "70010000138295": {
@@ -466601,6 +466908,95 @@
         "size": 255852544,
         "version": null
     },
+    "70010000139309": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5952b5464fc980cb86161574eb2cd949576a5f5cbbfd20c3f121bc6eb2a14aeb.jpg",
+        "category": [
+            "街機",
+            "動作"
+        ],
+        "description": "《SPACE CHASER》是 TAITO 於 1979 年推出的動作遊戲。\n玩家需操控太空船，在避開飛來的飛彈的同時，清除地圖上的所有圓點。\n無論是利用中央的地形來閃避飛彈，還是消耗燃料加速脫離，擺脫飛彈的過程都帶來一種獨特的刺激感。\n\n「Arcade Archives」系列以忠實重現經典街機遊戲為理念開發，並搭載便利功能如難度與畫面設定、倒帶、連發及多重存檔槽。玩家還能透過線上排行榜與全球玩家競逐最高分。\n《Arcade Archives 2》在《ORIGINAL MODE》、《HI SCORE MODE》、《CARAVAN MODE》等Arcade Archives系列既有模式基礎上，新增「TIME ATTACK MODE」模式。在「TIME ATTACK MODE」中，玩家將不計分數，全力競速通關。本作更支援VRR（可變刷新率）技術，使遊戲體驗更貼近原始街機感受。\n敬請透過「Arcade Archives」系列，重溫這些定義時代的經典街機遊戲！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7ee752fc5e40f427856dc89c1a3d622712f584bb3ee52ba8cd7ea60d9184ea3c.jpg",
+        "id": "040087902A8AA000",
+        "intro": "躲開飛彈！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives 2 SPACE CHASER",
+        "nsuId": 70010000139309,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2e38eb41c03a3c998edaa4d6205f92e419bca64ce5db1fa9b282fe7aebe6484d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/439d4d97175b03cc5e653b36bff0398e2df5981ea95482252e874def12015a44.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6897ba796247c616c123b86c7c6ebf9a58a92079ddbb1f6482783c17a0978abc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d6f50fc6da7ca399246c4865acad5859d8940faea38a789b19b567ef49e53892.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/545f23f42484f1aa34de2ad536f4af9ad8ea081af779f7a736a20ed2aba2b079.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/89af0eb6f83dd8b2f95fddf0fc71c8e398e0561df9b5f79362fb82b5d603bdb2.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70010000139315": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5408f45a122d3960885c38643f725e7bbe8db54800d172d0ebb77ebda623b044.jpg",
+        "category": [
+            "模擬",
+            "冒險",
+            "角色扮演"
+        ],
+        "description": "在《Palia》這款免費遊玩的奇幻歷險模擬遊戲中，發掘好客的世界，可盡情建造、探險並打造夢想中的生活與家園。有了近乎無窮無盡的方式來讓帕利亞變成你的家園，絕對可在栩栩如生、溫馨的世界中，在每個角落找到放鬆及喜悅的園地。\n\n過著奇幻的夢想生活\n遁入充滿冒險及神話故事的美妙世界。完成揭露上古人類祕密的任務、加深與帕利亞村民間的連結、在牧場飼養可愛的動物同伴，並協助形塑你周圍的美妙故事。\n\n製作、建造及一同製造回憶\n使用近乎無窮無盡的可能性，設計你理想的空間！製作物品、放置建築磚塊及帶有園藝裝飾物的景觀，以打造出裡外都散發出你的獨特風格的家園。揮灑創意並加入家園旅行，就能受到社群精彩設計的啟發。租用私人伺服器並邀請好友，一同在家園地塊之外盡情揮灑創意設計。\n\n組隊踏上回響遠征\n體驗溫馨的地城探險，這裡有一點魔法，更有滿滿的溫情。無論是單人冒險或與好友組隊，你都能探索精心打造的地城、裝備星界符文法術，並透過輕鬆易上手的輕度動作玩法淨化回響靈。\n\n前往古老皇族的尊貴土地：皇家高地\n踏入皇家高地這片充滿失落古老宮殿，環繞著各種遺跡的區域。快來見見新村民、遇到獨特的植物及動物，並發掘橫越這幾片美麗、陽光普照大地上眾人早已遺忘的祕密。\n\n坐上馬鞍，踏上嶄新的冒險旅程\n見見專屬的馬匹，一起橫越帕利亞壯闊的景觀，每趟乘坐著坐騎的冒險旅程會變得越來越快、越來越遠，且充滿意想不到的可能性。\n\n發掘古老魔法森林「接骨木之森」的祕密\n探索濃密、每個角落皆充滿驚喜的魔法森林。發掘全新的文物、生物、昆蟲，以及與好友一起揭露接骨木之森的謎團。\n\n與你一起成長的世界\n《Palia》隨著賽季更新及歡慶活動，整年來不斷地變化及演進。每個賽季都會帶來能與好友一同盡享全新的冒險旅程、公布欄任務、社群活動、進度之道及各種精彩的驚喜。從秋季及冬季到春季及夏季，總是有嶄新的內容能讓你再度回到遊戲。\n\n建立恆久不斷的關係\n與可愛的村民締結獨具意義的關係，或與冒險者同伴結隊，來一場永誌難忘的旅程。與好友收集及交換令人難以抗拒的可愛絨毛玩具、馬鈴薯盆及貼圖，一起締結友誼，共同度過精彩時刻。\n\n探索、採集及繁盛\n在吉力馬村、巴哈里灣、接骨木之森及皇家高地四處遊歷，收集稀有的昆蟲、採集不同的食材並盡享帕利亞的美麗景緻。照料家園地塊、滋養花園，並過著夢想中的生活。\n\n你的冒險、你的方式\n無論是單人遊玩或與好友組隊同行，《Palia》絕對熱烈歡迎你前來。發掘充滿全新好友、著迷魔法、共享冒險時刻及無盡魅力的舒適社群。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0385cfa9a800b69f32bbc4281e42d344d15596385b6faf9077104665b1cb98a9.jpg",
+        "id": "040001102A89E000",
+        "intro": "歡迎來到《Palia》，這是一款悠閒的社群模擬多人遊戲，讓你和好友可以攜手同樂！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "帕利亞 (Palia)",
+        "nsuId": 70010000139315,
+        "numberOfPlayers": 1,
+        "publisher": "Singularity 6",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261209,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b4ffaa90cc6bd1ffcb5a682d1baf6afd0bb43a926d8d6870732d6a09df817103.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1c9c44e808bf0ee4a2e9ddb9d96f2995fced36782e30ca0329627dd72d4951b3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8d8f9d3d55f67e1351d89b6bafbf17c83bae2a5709e1eec85ad12dd203360352.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/28e13887cd6d76f97204237dd984c2b802db2443a3aa6b59fca803a066690ee0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d9f7a95a0542c099cccb80fc0e4fe3076fe379e472477587ca40d1270bb67be.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c9f2774388830a3023bafb977a2cfeed0b6e9e881626df6018151160ec2fc2e4.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000139320": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5c8013dc6adeab485044385b913384667be27b60133dc7584570538282d318fc.jpg",
         "category": [
@@ -468158,7 +468554,7 @@
         "description": "在柔和的粉彩雲朵中滑翔，幫助迷失的靈魂，並設計坐落在高山之巔、專屬於你的家園。在溫暖的營火旁與陌生人建立友誼，或與好友一邊悠閒地在天空中釣魚，一邊分享回憶。\n\n在《靈渡之境》中，其他玩家會以影子的形式出現。擊掌或一起參加活動，他們便會綻放色彩，展現出輪廓背後的那個人。\n\n不想見面或與新朋友聊天嗎？別有壓力，你可以選擇不與他人見面，多久都沒關係。\n\n結交朋友，或與他人靜靜共享遊戲世界的一方角落。遊戲核心圍繞著一個個小小的善意，也看重那些即使短暫、卻也能讓我們感覺不那麼孤單的連結。\n\n數百款設計任你搭配，讓每位時尚達人玩家都能展現獨特風格。透過髮型、染髮和混搭服裝來自訂你的造型，然後以數十種充滿表現力的表情動作賦予這些造型個性。\n\n設計最理想的空間來招待你的朋友，可以是溫馨小屋，也能是宏偉城堡。再擺滿家具、植物、地毯、燈具和小飾品，保證每個架子都有裝飾，不會孤零零。\n\n而《靈渡之境》已歷經超過五年的開發時間。這個計畫的核心是相信遊戲應該讓人們相聚、鼓勵善待彼此，並且減輕身處於這個混亂世界時的孤獨感。",
         "developer": null,
         "frontBoxArt": null,
-        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/487f09db64cdef29a031e87597847b16630e0bc1033a1cedee899b1d377acb8d.jpg",
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/461f569af78675a3f32e06f23aa6e6a73237fe77c32d6efd7cd744a6ee4b07f5.jpg",
         "id": "040062B028E76000",
         "intro": "歡迎來到屬於你的奇異新家。",
         "isDemo": false,
@@ -469271,6 +469667,47 @@
             "https://img-eshop.cdn.nintendo.net/i/72ae36e56c9320589cf6d75bb08519a3526f7c1154b769d2b5a4004f88022653.jpg"
         ],
         "size": 2265972736,
+        "version": null
+    },
+    "70010000140347": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c2b56ead1ad4a271d6dc0db495e85e1497d1dc4b4f32f9b6fe59e2d4cab69948.jpg",
+        "category": [
+            "動作",
+            "射擊"
+        ],
+        "description": "《地球防衛軍 5》描寫了西元20XX年「全地球防衛機構軍」EDF與突如其來的外星生命體之間的戰鬥，而本作則為承接其故事發展的續篇。玩家將化身為EDF的士兵，殲滅接連來襲的無數巨大敵人，在這款動作射擊遊戲中守護地球的和平。\n\n◆故事\n西元20XX年，人類終於在與未知侵略者的漫長戰鬥中獲得了勝利。\n敵人「星導者」撤退後，地球恢復了寧靜，然而人口劇減至僅剩一成，\n使世界瀕臨崩潰。\n倖存者們只能努力重建，同時與剩餘的威脅作戰。\n時隔三年，這個看似絕望的新世界，再次面臨需要有人挺身對抗地球命運的時刻。\n\n◆在新世界拯救地球的未來吧。\n長久以來危害地球的侵略者的真面目終於揭曉。本作為系列首次以荒廢的世界為舞台的作品。隨著深沉的絕望陸續到來，成為EDF士兵的你，將使人類獲得極致的喜樂。展現你的勇氣與智慧，挺身對抗吧。\n\n◆系列史上最豐富的遊戲內容。支援線上協力遊玩。\n收錄系列史上最多的任務數量，以及各種武器和兵器。當然，所有的任務都支援最多4人的線上協力遊玩。\n善用四種兵種，和各地的EDF隊員並肩作戰吧。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/628541f2c38e920362c79805caa7473af7b790a6ce8a2a627634874c29184d65.jpg",
+        "id": "040061002AB14000",
+        "intro": "在絕望的未來中存活下來吧。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "地球防衛軍6 for Nintendo Switch 2",
+        "nsuId": 70010000140347,
+        "numberOfPlayers": 2,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2585a3cb21255a70ce8f7c9848b093ecb63735c5b5c97c7c707043e40ff7592a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/caeba87eb7060f8aa6a9570de7b0b648e37a030bdac8a1a31074fb61ae3d5bef.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9ae9b8ec84afeab350d9ba22275f747f712fa8f91a3cbd5a15a284d3e4c78fbf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a948405c518b1d7b7e073573d0d980cc1b2f5f859736b8410889660e48a935f7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d5706a35382e4632c1d656c7d5fa89568b68673ecfe588d6dc326c3d0105ec8d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/18539849590e76a3890bf6cd6fb8946604caf8d3011b3e1be46c5d0679d9c307.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000140359": {
@@ -473809,6 +474246,51 @@
             "https://img-eshop.cdn.nintendo.net/i/2f1756c03a113383d9798b446bebb12d02ff1295164d1a41ff21d27ffc28a129.jpg"
         ],
         "size": 724566016,
+        "version": null
+    },
+    "70010000145377": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2b2298f3a33b1f8827cd9b11317dd0383e408c75dcf05a61d2e374c021151fbb.jpg",
+        "category": [
+            "音樂",
+            "派對",
+            "模擬",
+            "其他"
+        ],
+        "description": "《Stage Tour》是音樂節奏遊戲的全新進化之作。組建樂團、站上舞台並展開巡迴演出。本作擁有同類遊戲史上最豐富的首發原聲帶陣容之一，現在正是你站上聚光燈下的最佳時機。\n\n組建你的樂團\n透過《Stage Tour》與 Gibson 的官方合作，解鎖並收集超過 180 把來自 Gibson®、Epiphone® 與 Kramer® 的正版吉他。網羅超過 50 位各有特色的樂團夥伴來豐富你的陣容，每位夥伴都擁有各自的性格與可解鎖的外觀造型，展現專屬於你的獨特舞台魅力。\n\n站上舞台\n支援主音吉他、節奏吉他/貝斯、爵士鼓、主唱與控制器，可用於 4 軌與 5 軌街機模式。拿起你偏好的樂器，自由選擇 Easy、Medium、Hard 或 Expert 難度。爵士鼓更可挑戰 Expert Plus 難度。\n\n超過 90 首官方授權歌曲\n跟著橫跨六個年代的首發曲目一同搖滾狂歡，收錄 Metallica、The Rolling Stones、Red Hot Chili Peppers、Olivia Rodrigo、blink-182、Paramore、Slipknot、Muse 等眾多頂尖樂團與歌手的經典名曲！\n\n超過 180 把可收集吉他\n在《Stage Tour》中探索、解鎖並收集超過 180 把來自 Gibson®、Epiphone® 與 Kramer® 的正版吉他。\n\n展開巡迴演出\n挑戰全新的 Roguelite Tour Mode，每一次遊玩都會為你的樂團帶來全新選擇、挑戰與機遇，打造無限可重玩的極致體驗。\n\n多人同樂\n獨自登上舞台，或在支援跨平台的本機與線上多人合作模式中組隊。自由搭配任何樂器組合，用你們的方式一同盡情飆歌！\n\n組建你的樂團\n從超過 50 位獨特的樂團夥伴中自由選擇，打造展現你個人風格的專屬陣容。隨心搭配組合，定義屬於你的樂團。\n\n更多遊玩方式\n隨時暢玩 Quickplay、在 Practice 與 Judgements 中磨練技巧，或是透過 Karaoke 輕鬆高歌。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/99d47ff7707aed7f3e5954f6ac4667e69421e28bba422e87ff38f9f6b568b4cb.jpg",
+        "id": "0400C9402741A000",
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "pl"
+        ],
+        "name": "STAGE TOUR",
+        "nsuId": 70010000145377,
+        "numberOfPlayers": 4,
+        "publisher": "RedOctane Games",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/cc91ab1a20b16edc927f41261ecd87dc4582dd063cdb7eca848f6f3e17977b8f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0cb357f7e4e0ae49de2ee2d908ff07faf272d81892c97776450a9c0022ec45e4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/78a500f45cc794a1cb4aa60f1ea14e4bb39d3c7b66ccb4d66256349e3a731914.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ca628cd98e3c21a6e52525a9f67ab576fea2e4cf08b6b413d409d2dcd70b3e4a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3a5dfe6eb42a4d81c6b489d3564000ece34d2349de54e2ed95f6b16e5d61bef4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1b4d80f1aa5745666c75a6579c4122c1f49a17c9dd7b8fce4196c978ea3a1c59.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70030000006005": {
@@ -761461,7 +761943,7 @@
     "70050000078281": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a7dd27f9780a7605e717020f96d3a970325db0d861f51abdac8b0c4898900ce7.jpg",
         "category": null,
-        "description": "獲得一頭粉紅色的哞莓牛，以及一套復古風格服裝！\n\n預計於2027年1月推出",
+        "description": "獲得一頭粉紅色的哞莓牛，以及一套復古風格服裝！",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -766837,8 +767319,10 @@
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "040058D02973B386",
+        "ids": [
+            "040058D02973B386"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
@@ -777717,9 +778201,9 @@
         "version": null
     },
     "70050000082642": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2ecd6e3deca0d6e16f1693462d94aa2ee3c9f639ed6691153867a5ee73409e4b.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0b0855482f6e4c05d9edfdfb668cc8183d2e55cb44e3d98e3ac7356aca1aea3b.jpg",
         "category": null,
-        "description": "果戈的弟弟索格回到了礦岳村礦場，但他的心情可不太好！他認為果戈變得軟弱，還向人類妥協了。你能說服他，讓他明白人類其實沒有他想的那麼糟糕嗎？\n\n• 全新可攻略角色：果戈的弟弟索格！\n• 解鎖礦岳村礦場中難度極高的額外樓層！\n• 獲得礦場折扣通行證！\n• 新增委託與劇情內容！\n\n2026年12月推出",
+        "description": "果戈的弟弟索格回到了礦岳村礦場，但他的心情可不太好！他認為果戈變得軟弱，還向人類妥協了。你能說服他，讓他明白人類其實沒有他想的那麼糟糕嗎？\n\n• 全新可攻略角色：果戈的弟弟索格！\n• 解鎖礦岳村礦場中難度極高的額外樓層！\n• 獲得礦場折扣通行證！\n• 新增委託與劇情內容！",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -777740,19 +778224,28 @@
         "region": null,
         "releaseDate": 20261210,
         "rightsId": null,
-        "screenshots": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/de638166378ec170a44b099a18ce0c4884a9276ca018716deeb14a386991b023.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9cf6923ae0d8966d94a1f4af05c8b81e4a0c55f475904c4e48bcd51eb11d37d1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/863338c2a0fa4b8c47c73a4aacfe206867089fca8e9875b2f5a5133b872ee509.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cb71d2193df1dc6261d2b42f68c5047299a9055f0db5dd17631e3cd73f031bd2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7acc2786bdb37321327257dc643a3cffe3581fa6bd8a2f2e3b79f9d585e625b7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/55250faeeac080a960bcb2a33b053634eca563e0b2b3f7717a410c3bcecdd1b9.jpg"
+        ],
         "size": 3145728,
         "version": null
     },
     "70050000082643": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f24c97200280f8abac6f6ec506d40ac1535fe1450a34556568fa56b5b2b41444.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4b9c81529ea45570a85db4ac250ca50d8045c074a90c1b8c3f46b9230e0c9dcd.jpg",
         "category": null,
-        "description": "涅拉發現了一位名叫艾美的神祕少女，她被海浪沖上了一座偏遠的島嶼！為了追隨自己崇拜的演員的腳步，艾美踏上了探索未知的旅程！你能幫助她適應泰拉迪亞的生活嗎？\n\n• 全新可結婚角色登場：女演員艾美！\n• 探索全新的偏遠島嶼——寶藏島！\n• 獲得普莉亞的釣魚池和工坊的折扣通行證！\n• 新增委託任務與劇情內容！\n\n2026年12月推出",
+        "description": "涅拉發現了一位名叫艾美的神祕少女，她被海浪沖上了一座偏遠的島嶼！為了追隨自己崇拜的演員的腳步，艾美踏上了探索未知的旅程！你能幫助她適應泰拉迪亞的生活嗎？\n\n• 全新可結婚角色登場：女演員艾美！\n• 探索全新的偏遠島嶼——寶藏島！\n• 獲得普莉亞的釣魚池和工坊的折扣通行證！\n• 新增委託任務與劇情內容！",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "0100839022643005",
+        "ids": [
+            "0100839022643005"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
@@ -777766,8 +778259,15 @@
         "region": null,
         "releaseDate": 20261210,
         "rightsId": null,
-        "screenshots": null,
-        "size": 0,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/ebb4321d76157971c9618c5278ff72f659c6ef6b6adb9864627ef68e372ce04c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/57b6169901f9968278a35cbbd03a4bd63b4c601f821c1d5e18560bfab3456eeb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/755a6e34c072dd3b6e8cf0546613c4770703e7ce4f67fdea35b2b0112458fc6d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/973d6cb3ca54f4a8fc83154ddbaf1d74b2f4b206412f1cda9664a07a5dcd8d27.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/66543e06e88a76a76823a1032fe7b82753a41ba865eaa1a86acb6d0a405a780e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/619348b93613fe287fe692596643cec52e055a97a371e85d666747ab9b51cdae.jpg"
+        ],
+        "size": 3145728,
         "version": null
     },
     "70050000082644": {
@@ -777959,6 +778459,361 @@
         "rightsId": null,
         "screenshots": null,
         "size": 3145728,
+        "version": null
+    },
+    "70050000082802": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bf7a73e67b9234b87e96390d53adcef75f1d2fb0a7a3b89b885663ab8b2be14f.jpg",
+        "category": null,
+        "description": "施加特殊塗裝的特製款式軍用機車。\n裝備特殊武器「原力軍刀」。會在車體前方產生光劍，斬斷敵人。\n身處地底也可進行請求。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15001",
+        "ids": [
+            "040061002AB15001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "突擊兵用搭乘兵器「奔馳裝甲機車 編號6」",
+        "nsuId": 70050000082802,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7df75e219fcc157b719be8aa470fbc5f4bf9ae5db620a32abbb817e5f4329681.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eeb8063104e2b38cf127983b1361bb97e578daf0257ea8bd56828ae5f830b9e2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1852936645782b09a162922b2f0e8970b4dd34ba6fdc94f83629b26afd57504e.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082803": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ab0b6c160380dc780822b8a41453ca3d8c9b88d0060a014bdfcba0406b3f9fad.jpg",
+        "category": null,
+        "description": "施加特殊塗裝的武裝直升機。\n搭載燒夷彈，會朝正下方投彈。\n請求投彈所需的功績較少。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15002",
+        "ids": [
+            "040061002AB15002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "空襲兵用搭乘兵器「風神直升機 編號6」",
+        "nsuId": 70050000082803,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/88febf0cbfe8f0c0d1455ba8060ebfd4f2e5805c2433988dce03c991b5567f3b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f47a9058736b782520f515d8bd39464f63fe5b948b09a7c876658ce954d24a0e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e868eb818ec1b39da782e6c90fe02f1fbad3c9e1bc68bb606a18f0bf2621cd2e.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082804": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9ba8c6028ac00aff73127f62521f9b7dc59405ae5e818341f7594ac6db015e51.jpg",
+        "category": null,
+        "description": "施加特殊塗裝的移動飛彈。搭載多功能飛彈的戰車。\n飛彈具有導引性能，會飛向鎖定的敵人。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15004",
+        "ids": [
+            "040061002AB15004"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "空襲兵用搭乘兵器「尼庫林格 編號6」",
+        "nsuId": 70050000082804,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4b90400440a6658b260b9af16e2b8c4a7118237d1faaf36d81516ec7f4ef84b5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/43b9f7ef95855f15d4e03efec7239ffb721abb2193106e6d8b883382272d0293.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e4d06e53cbdce1885a025134198adcb74bfd98403ef586c4476ccd3b7e7ecdd8.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082805": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d4dec6809f7e54d6a094c5355cf847599614618b36b6b1f527f3c9ff5e554b09.jpg",
+        "category": null,
+        "description": "專為近戰而設計的劍刃。可以產生光之利刃切斷敵人。攻擊範圍非常短，必須靠近敵人身邊才能命中，但破壞力驚人。\n與原力巨刃不同，無需蓄積力量就可以使用。因此，即使只裝備在一隻手上，也能有效地運用。威力外骨裝甲的背部裝有「跳躍噴射器」。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB1500C",
+        "ids": [
+            "040061002AB1500C"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "劍兵用武器「電刃刀 零式」",
+        "nsuId": 70050000082805,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a6d11513d38d060c5b06431e5af1c49d048e99ffa5f3333ebfa40750d3aacb86.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0d4c9107b9ddf0229864de901250a32068d667b8cb3c87e437923391f51be23e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a53c94dcbd445a43857a57487c8ccecff44f68958c098e9a94f1221ca69273df.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082806": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ad04a5bf96495120b2c58e2e86e6ae35f9fbc8271b4b857e021ccb6a0c3387f4.jpg",
+        "category": null,
+        "description": "可以反轉物理運動的裝置。\n持續按住攻擊鍵期間，會持續形成使物理運動反轉180度的磁場。\n運作期間熱量會不斷上升，當達到耐用度的極限時，便會進行冷卻（裝填）。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB1500D",
+        "ids": [
+            "040061002AB1500D"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "劍兵用武器「原型反射盾」",
+        "nsuId": 70050000082806,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e88690d3704ecdf292c342a62a355317265397c45b4c82fd1ff2009a161fb029.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1293260551fd96ef4d17868eeb3e76d258c48ee0b2c94a960b00534431393ddb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f087b5eb21f3623203c4c78cbed1450c54f040f7c2344bada1a542dad74c72e6.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082807": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/12ae779f21846dc2a2818cef57445e6e0bcc33ecb3c33995e5f352046024739b.jpg",
+        "category": null,
+        "description": "反覆進行時間旅行試圖拯救人類的那位士兵，在成為玩家分身之前經歷了何種命運？\n\n這是獻給天選精英隊員，前往《地球防衛軍5》的前日譚。收錄了超過15種高難度的追加任務。「失落時光」中潛伏著前所未見的驚人敵人。\n\n這場戰鬥沒有任何希望。任何人都無法違抗這個命運。\n然而，有志想要稱霸高難度任務的人，將有機會獲得超過70種的新武器。\n\n支援離線分割畫面遊玩／線上協力遊玩。\n\n※收錄的武器／兵器比照在遊戲本篇中獲得武器的系統，須在本DLC任務中收集「武器道具」才能取得和使其成長。購買本DLC後無法立刻使用。\n\n※追加任務包1「失落時光」預計於2027年2月下旬上架。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15385",
+        "ids": [
+            "040061002AB15385"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "追加任務包1「失落時光」",
+        "nsuId": 70050000082807,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270225,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/99733d53cbdc548b24f9d99517cd0e8c212dc538b8a7fa9f12c8030e4de7a9a6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9a812eabd260c2d1f79e64fabbabba8700fdbdbcfaaa9ed0a3c709a1b7f6d1bb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0ebceaf7315f09ef2410e1dbf31d601ccc0fa970b9a7d072036518626ddf4d57.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8b3423c87257cc59f6ef91552f4b4aa7496f6b352ab7d05bc12a952020860f64.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/994174cdc40bdccabed40a9793994087ccf47bd18c9c17994af18b0e3ccca05c.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082808": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8c05a29f987230bce10aba9c5c954d4a1b7b0f0e472d2dff86fea57997114cae.jpg",
+        "category": null,
+        "description": "這次的戰場是系列首次的「虛擬空間」。戰鬥的舞台設定在EDF戰略情報部的「對星導者虛擬局部戰模擬器」當中。\n\n為了培養強大的士兵，這個可以與侵略者進行虛擬戰鬥的模擬器中準備了出乎意料的強敵。戰略支援AI「瑪莉絲」創造的敵人，都是最兇猛、最惡劣的侵略者。\n\n在此要警告EDF隊員的是，這個模擬器十分危險。不僅是只有「英雄」可以進入的聖域，且內部充滿了瘋狂的內容。然而，有志想要稱霸超過30種高難度任務的人，將有機會獲得超過100種的新武器。\n\n支援離線分割畫面遊玩／線上協力遊玩。\n\n※收錄的武器／兵器比照在遊戲本篇中獲得武器的系統，須在本DLC任務中收集「武器道具」才能取得和使其成長。購買本DLC後無法立刻使用。\n\n※追加任務包2「惡意幻象」預計於2027年3月下旬上架。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15386",
+        "ids": [
+            "040061002AB15386"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "追加任務包2「惡意幻象」",
+        "nsuId": 70050000082808,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270325,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/837efb8d04ee71ab291913e3dcb8e37d8d65c82f746c2708f97fc02ee8f25f02.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/98089859cce965730f2c4e506f2720d35aaadb28f8bbc9bc7a8bf37ef7933c7e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4ed44442980f2297a5d72280dd68920e68e6e933cae599a3d3f7473b1c9d1348.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eefac5475f05ab4602d424854e480e233d4e4e31a7bb08d9e27677c6e2d96152.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9b2d17d99174e01ab9451ac50ccfdec35c83660be391db3fa35958674a30c61.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082809": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fa641b26127b7348bee3aff9809baec9b40d97459b206d5bf705ed3e9cea537b.jpg",
+        "category": null,
+        "description": "裝了奈米機械的特殊膠囊。擲出並命中後膠囊便會爆開，對大範圍散布奈米機械。\n奈米機械會呈雲霧狀縈繞在空中，對周圍的物體產生效果。\n越靠近雲霧中心處濃度越高，效果也越強。\n\n奈米機械附著在物體上後就會硬化，在附著物周圍形成隱形的裝甲。\n可用來暫時修復損壞的鎧甲，回復「載具的耐用度」與「士兵的體力」。\n\n奈米機械製造困難，生產量有限。因此無法重新裝填。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15008",
+        "ids": [
+            "040061002AB15008"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "突擊兵用武器「區域型回復鎗M0」",
+        "nsuId": 70050000082809,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/73d8f724c315d28517d100eb11c6608c915bd912bfa4958ce3ff6a6415569b4c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2351dcdaaa9a2ced1839010571fb40601cf3a298224c400593b4d5a3a64d2cbd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8fe3052245ab227f5b6be7f2abeb5aa3714782e9c8ffb9d29903b2c974c692b3.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082810": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b0d20c75a9318b1ff9c15997b67d46c448722558ee6b841439468c0eae5c9501.jpg",
+        "category": null,
+        "description": "狙擊鏡損壞了的大口徑狙擊鎗。\n擁有驚人的破壞力與貫穿力。可貫穿物體，對彈道上所有物體造成傷害。擁有長射程與高準度。但設計為貫穿力高的特殊構造，因此每射擊一次便需要重新裝填。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15006",
+        "ids": [
+            "040061002AB15006"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "突擊兵用武器「MR98銳牙 Broken」",
+        "nsuId": 70050000082810,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/26e83c0bb4a89ccd44b4cf69a9230f5ab0c56361204ae99c47ef200b50e1a040.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/95343e4b08f2f8c8c3dfec9761eee330b727a26d5533dd053a7b70a656e0eaae.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/91a809aaa2496ae2f429d2245a12c9f7410bfb0af1f63146502ff366591ab0ec.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082811": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/491fe5aa6d4723fc68878afe4ce25816d7354568146d90dc96abca0e154d4da5.jpg",
+        "category": null,
+        "description": "針對砲擊戰調整的特殊外骨骼。裝載了用於吸收後座力的穩定器。\n對射擊所需的性能進行了強化。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB1500E",
+        "ids": [
+            "040061002AB1500E"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "劍兵用強化零件「砲戰裝甲」",
+        "nsuId": 70050000082811,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/97c85ffb21793f4fba78bfa00e6f661b45e792fd2ea0552f7c0ecc345b2f9400.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2d2ed2122c38a0db9ff416346f94d785a787822fc82b47c01bb4beedda01750c.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082812": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/318506123800e3462103e330bf7542681b807096bc0c69e36b1500429d4950a7.jpg",
+        "category": null,
+        "description": "化學炸彈。\n投擲裝有多種化學物質的膠囊。命中後，化學物質會混合產生腐蝕性氣體。\n該氣體會繼續滯留一段時間，對附近物體造成傷害。\n\n由於不僅對人體，對機械也會造成破壞，因此原本被視為危險的化學武器，遭到條約禁用。\n但由於戰局惡化，所以在戰爭時期破例允許使用。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15007",
+        "ids": [
+            "040061002AB15007"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "突擊兵用武器「A60化學彈」",
+        "nsuId": 70050000082812,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4a9d520ea932b88b2226b6e1f3359f8fff18a32e3e0903ee308bc2cf3b51abd3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4dab0693d032379d3f8e502c2f8a8db37d64a956c542d39bf02115b72e802602.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/04d182e6eb5c5774a3df77e3deac65805d13a26dd6b7e20ca87f8393c1f9cb8d.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70050000083393": {
@@ -778816,6 +779671,41 @@
         "size": 524288000,
         "version": null
     },
+    "70050000084926": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fbe9382c6a2a5f346ab92dec0264249ab141d730fce50b87744e31efdd3987ca.jpg",
+        "category": null,
+        "description": "凡購買「數位豪華版」的玩家皆可獲得本特典。\n\n【數位豪華版應用程式】\n可欣賞《超級槍彈辯駁２×２》中使用的全新插畫、音樂，以及特別製作的豐富內容。\n\n- 攝影棚\n可自由搭配喜歡的背景、角色、表情與貼圖，拍攝出心目中理想照片的模式。\n- 美術資料庫\n可欣賞角色設定圖、概念美術圖等美術素材的模式。\n- 音樂資料庫\n可欣賞包含特別編曲版在內的10首背景音樂的模式。\n- 角色資料庫\n可欣賞登場角色的立繪、表情與語音的模式。部分角色還收錄了未在遊戲本篇中使用的表情。\n- 試玩版\n可遊玩過去僅於活動現場開放體驗，採用原創劇情的試玩版的模式。\n\n※ 本品僅為特典，無法單獨購買。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0400F3702505F002",
+        "ids": [
+            "0400F3702505F002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "數位豪華版應用程式",
+        "nsuId": 70050000084926,
+        "numberOfPlayers": null,
+        "publisher": "Spike Chunsoft",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270114,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b14b6895c594f7eff49b3c84700aad088936635279c715682cafca2617e12713.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4f68ff65fb39ad81c7fb8cb2ad72600e3bf391155e55729decba3e0ce30267b9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4723adf1bafe20d1e61aa5d9097f282f7bfd145a7d39e87415b4b9bc7a37f8df.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3e02edfb4462de21e56baf87d868696d6d882ea0080b486aadef83d2d42dcdca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/22312e006fa07d017f53c6e71f6e12e0e4fbe1499512dc7ea881b8970497984c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/24e4311457524d1a3e8b3fd89c5e6f9fd746947c847e63a6f2e80e2d6bd9a1f1.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70050000085115": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ee6f9da28d840b52087ad93501303bec1c997073c0906022e79058e6e6679718.jpg",
         "category": null,
@@ -779511,6 +780401,118 @@
         "ratingContent": null,
         "region": null,
         "releaseDate": 20261130,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000085855": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/49024600e0a9b465fee35405dbf93c50db35620ad6ad2ebb612e1632a4b13d9c.jpg",
+        "category": null,
+        "description": "增加全角色獲得的經驗值200%。\n相似物品的效果疊加。\n設定可以於菜單中的選項進行更改。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100065029937001",
+        "ids": [
+            "0100065029937001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Experience x3 - Alphadia F",
+        "nsuId": 70050000085855,
+        "numberOfPlayers": null,
+        "publisher": "KEMCO",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261211,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000085856": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4a5b838070ff389ce080fb17935fd3a0232b8aa2987083ecb2b2a84c149b8164.jpg",
+        "category": null,
+        "description": "所有角色的SP上升200%。\n相似物品的效果疊加。\n設定可以於菜單中的選項進行更改。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100065029937002",
+        "ids": [
+            "0100065029937002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "SP x3 - Alphadia F",
+        "nsuId": 70050000085856,
+        "numberOfPlayers": null,
+        "publisher": "KEMCO",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261211,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000085857": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cce8117c1017b52f04e4ff3d784da1a381fa9bb6a9fbe6629a2206971169ee3a.jpg",
+        "category": null,
+        "description": "所有角色的經驗值與SP上升100%。\n相似物品的效果疊加。\n設定可以於菜單中的選項進行更改。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100065029937003",
+        "ids": [
+            "0100065029937003"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Experience & SP x2 - Alphadia F",
+        "nsuId": 70050000085857,
+        "numberOfPlayers": null,
+        "publisher": "KEMCO",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261211,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000085858": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/92fbb73d516661c4d3707388144e9837c2333f3d564cae348703d9661b2d2d82.jpg",
+        "category": null,
+        "description": "對敵人造成兩倍傷害。\n設定可以於菜單中的選項進行更改。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100065029937004",
+        "ids": [
+            "0100065029937004"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Damage x2 - Alphadia F",
+        "nsuId": 70050000085858,
+        "numberOfPlayers": null,
+        "publisher": "KEMCO",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261211,
         "rightsId": null,
         "screenshots": null,
         "size": 3145728,
@@ -900740,6 +901742,38 @@
         "size": 4428136448,
         "version": null
     },
+    "70070000041362": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2eb8afbd28cda5e7d7432af7cc8f22f13b3f694dd7beb18873cd4a5f61c400d8.jpg",
+        "category": null,
+        "description": "「地球防衛軍6 for Nintendo Switch 2 豪華版」為包含遊戲本篇及新增DLC季票的超值套組，玩家能以划算的價格購買。\n\n◆豪華版內容◆\n・遊戲本篇\n・地球防衛軍6 for Nintendo Switch 2 季票\n\n◆季票包含內容◆\n・突擊兵用搭乘兵器「奔馳裝甲機車 編號6」\n・空襲兵用搭乘兵器「風神直升機 編號6」\n・空襲兵用搭乘兵器「尼庫林格 編號6」\n・劍兵用武器「電刃刀 零式」\n・劍兵用武器「原型反射盾」\n・突擊兵用武器「MR98銳牙 Broken」\n・突擊兵用武器「A60化學彈」\n・突擊兵用武器「區域型回復鎗M0」\n・劍兵用強化零件「砲戰裝甲」\n・追加任務包1「失落時光」（預計於2027年2月下旬上架）\n・追加任務包2「惡意幻象」（預計於2027年3月下旬上架）",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "在絕望的未來中存活下來吧。",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "地球防衛軍6 for Nintendo Switch 2 豪華版",
+        "nsuId": 70070000041362,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 18,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2585a3cb21255a70ce8f7c9848b093ecb63735c5b5c97c7c707043e40ff7592a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9ae9b8ec84afeab350d9ba22275f747f712fa8f91a3cbd5a15a284d3e4c78fbf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0d4c9107b9ddf0229864de901250a32068d667b8cb3c87e437923391f51be23e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e4d06e53cbdce1885a025134198adcb74bfd98403ef586c4476ccd3b7e7ecdd8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/994174cdc40bdccabed40a9793994087ccf47bd18c9c17994af18b0e3ccca05c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9b2d17d99174e01ab9451ac50ccfdec35c83660be391db3fa35958674a30c61.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70070000041364": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bd33159d877aef562886b59219806290e4e787246dd7e6eb4b077d19bd6b2c34.jpg",
         "category": null,
@@ -901336,7 +902370,7 @@
             "https://img-eshop.cdn.nintendo.net/i/dffc4dab07dd12e4ee389bd80a457f8be64d03986f96802d57ee8ab4d68fac3d.jpg",
             "https://img-eshop.cdn.nintendo.net/i/0dcc2547b11b6af02114e01895f630df5781a1f2a49f4179c690edb6085cc4a3.jpg"
         ],
-        "size": 4648337408,
+        "size": 4651483136,
         "version": null
     },
     "70070000041561": {
@@ -901750,6 +902784,38 @@
             "https://img-eshop.cdn.nintendo.net/i/f7c7ff4743d53712c6004284bd77c4eff9d658cd831cbae1ce6649873c235241.jpg"
         ],
         "size": 354418688,
+        "version": null
+    },
+    "70070000041641": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/47f513b3d73b46ac4134a9b8d4c18e53629d3346a52e500cd2e2cc21bdd259c4.jpg",
+        "category": null,
+        "description": "高級包含：\n- 主遊戲\n- 服裝組合包：Run Fast、Riding Sun、Yellow Leaves 和 Quack & Grind 外觀\n- 職業組合包：滑板擴充內容、極限單車和山脊終極賽組合包（含 8 項賽事）\n- 瘋狂組合包：Pockett 車車、Pockett 飛機、Pockett 氣墊船和決戰玩具組合包（含 3 款玩具）\n\n大規模多人遊戲以及持續變化的內容\n和超過 30 名玩家一起全力競逐，用自己的方式戰到終點線！共和國透過賽季活動不斷成長，帶來新運動以及全新挑戰。投入即興比賽、特技賽事，或是與夥伴一起輕鬆暢遊。在這片遼闊的多人遊樂場，你永遠都有全新理由再次出發、大顯身手，盡情飆速！\n\n探索多變且無縫的開放世界\n在旅途中隨時切換單車、雙板滑雪板、單板滑雪板或飛鼠裝來探索廣闊世界，像是都市街景或者經典美國國家公園：優勝美地、錫安、布萊斯峽谷、黃石以及大峽谷。\n\n自訂你的人物\n解鎖各式各樣的外觀道具，從經典品牌到傳奇街頭服飾一應俱全，打造你的專屬造型，在雪坡與山徑上展現獨特風格。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "高級版內容包含主遊戲和滑板擴充內容、極限單車、Pockett 車車 和 Pockett 飛機，以及服裝組合包！",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "《極限共和國》高級版",
+        "nsuId": 70070000041641,
+        "numberOfPlayers": null,
+        "publisher": "Ubisoft",
+        "rating": 0,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261209,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/5dff808be77d85bee0132d8b798a93a185e40c26fec6a59676f8444737d39dd2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a24c19f40095f6344873ef1734e0f4466566f5faeac8c4909a9f1200c180338e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cdb3fc3bb17ef902b1a821e648d877f4769fa05ff4f1e19434c7564be2e276b4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/03a31e94572b6423d4a1f811ca99b4cffb51b00be205dd6da55e3fad30d88698.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0ff95698d7459c11de53968baf28ea0936b099614510ed540ed8fa483cfb416c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d91b26dad22c42a84a4a067dbe5e12ef636371f834cecde318fc440dd0e8df80.jpg"
+        ],
+        "size": 2147483648,
         "version": null
     },
     "70070000041659": {
@@ -902998,6 +904064,38 @@
             "https://img-eshop.cdn.nintendo.net/i/3b54bcebea562e0fe4a52619f8e1b1ad4f9c4ea9e9794546ca566764f83f8347.jpg"
         ],
         "size": 27810332672,
+        "version": null
+    },
+    "70070000042072": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e9edf8b24993f26ee7c734185f6805527e0226f6f9034ed585698025869f3ecd.jpg",
+        "category": null,
+        "description": "數位豪華版除了收錄《超級槍彈辯駁２×２》遊戲本篇，還能欣賞專為本作全新繪製的豐富素材，並提供攝影棚功能供玩家體驗。\n\n「數位豪華版」內容：\n‧遊戲本篇\n‧數位豪華版應用程式\n※「數位豪華版應用程式」包含劇透內容，強烈建議通關遊戲後再體驗。\n\n【數位豪華版應用程式】\n可欣賞《超級槍彈辯駁２×２》中使用的全新插畫、音樂，以及特別製作的豐富內容。\n\n- 攝影棚\n可自由搭配喜歡的背景、角色、表情與貼圖，拍攝出心目中理想照片的模式。\n- 美術資料庫\n可欣賞角色設定圖、概念美術圖等美術素材的模式。\n- 音樂資料庫\n可欣賞包含特別編曲版在內的10首背景音樂的模式。\n- 角色資料庫\n可欣賞登場角色的立繪、表情與語音的模式。部分角色還收錄了未在遊戲本篇中使用的表情。\n- 試玩版\n可遊玩過去僅於活動現場開放體驗，採用原創劇情的試玩版的模式。\n\n※圖片為開發中的遊戲畫面。\n※本商品分為「一般版」與「數位豪華版」兩種版本。購買前請確認商品內容，避免重複購買。\n-------------------------------------------------\n●支援語言：\n・遊戲本篇\n　語音：日文\n　字幕：日文、繁體中文、簡體中文\n・數位豪華版應用程式\n　語音：日文、英文\n　字幕：日文、英文、繁體中文、簡體中文\n-------------------------------------------------",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "絕望即將重啟",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "超級槍彈辯駁２×２ 數位豪華版",
+        "nsuId": 70070000042072,
+        "numberOfPlayers": null,
+        "publisher": "Spike Chunsoft",
+        "rating": 18,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20270114,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/cf7af9ca98a4e259391331f226bf5979092ee07b38ef9a208ef24458020b72df.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d04307ac648599491ffcdae7fdde1d4b3611e2b4947bff95871cc79e192e3f21.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d4c460c90831c649d98a80192f68fb3992d9d22956587093c555bfdeefe4383c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b97b820d6960607965b4c7a83b8d6ec125e553c8969772b701240465e69f0152.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c7ebb9a9a0c61edc346ac6b7d6769571ce3f9fa150bb83db6ac9a47a2b22d0cf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d0761135862206052f7534526fcf82b8e1c8d3620ad1901bc0fd5de1aac8b65f.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70070000042075": {

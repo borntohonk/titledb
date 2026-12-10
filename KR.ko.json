@@ -400594,7 +400594,7 @@
         "name": "Cities: Skylines - Expanded Edition",
         "nsuId": 70010000119233,
         "numberOfPlayers": 1,
-        "publisher": "ParadoxInteractive",
+        "publisher": "Paradox Interactive",
         "rating": 0,
         "ratingContent": [
             "인게임 구매"
@@ -429624,6 +429624,55 @@
         "size": 2386558976,
         "version": null
     },
+    "70010000126739": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d3e4c16c2c5595a2478536a87f01b72a32454472e3bdfadb71bea02cd005fcbf.jpg",
+        "category": [
+            "어드벤처",
+            "액션",
+            "시뮬레이션"
+        ],
+        "description": "Nintendo Switch™ 2 에 출시된 '앤세스터: 인류의 여정'은 인류의 여명을 배경으로 한 3인칭 오픈 월드 생존 게임입니다. 다큐멘터리 스타일의 내레이션, 다양한 기능의 포토 모드, 편의성 개선 사항 등이 새롭게 추가되었습니다.\n\n앤세스터: 인류의 여정은 Panache Digital Games의 짜릿한 어드벤처 게임으로 탐험, 확장, 진화를 통해 무리가 다음 세대로 나아가는 3인칭 오픈 월드 생존 게임입니다.\n\n인간의 가장 놀라운 여정인 인류의 진화를 시작하십시오. 여러분의 여정은 현생 인류 이전 시대인 천만 년 전부터 이백만 년 전 아프리카의 신제3기에서 시작합니다. 정글의 나뭇가지 사이를 뛰어다니거나 황금빛 사바나 초원을 가로지르는 등 아름답지만, 무자비한 세상을 탐험하십시오. 도구 제작부터 포식자를 피하는 전술 강화까지 특성을 결정하여 배우고 연마해 지식을 다음 세대로 전달하십시오. 실제 생활처럼 먹고, 마시고, 자야 위험에 처했을 때 생존할 힘을 얻을 수 있습니다.\n\n인간 진화의 중요한 진화 단계를 거치며 무리를 성장시키고 수를 늘려 강화시키십시오. 당신의 선택이 무리의 스토리를 이어나가며 진화를 통해 생존할 수 있을지 결정합니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/aefa46084d2a4eb8cdfbdc08e2356801c24cc76faad19ba2c8129126904c90ea.jpg",
+        "id": "04008C7028508000",
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Ancestors: The Humankind Odyssey",
+        "nsuId": 70010000126739,
+        "numberOfPlayers": 1,
+        "publisher": "Fictions",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261209,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/316972c9ed6b7626f80f58510c3a31044f6f991a64e0fbbaccc77be578cf5979.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/20cfeadd9739182cfc66d3d5f61c4b73760ed247c25a221c22702ea27f7ec689.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f085d90128382de6f8543c14f6a4dc7062b9facaf48cd317aa3fe49df21edea9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7d45df21e039cedb7d04bf554f17a41b234dfbae63bdefe6fb0ac08d7815da70.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000126745": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4670a5877b08884a7ff4f253ece7935445035f9149764b9fa4557d4244a473f3.jpg",
         "category": [
@@ -434950,6 +434999,45 @@
         "size": 0,
         "version": null
     },
+    "70010000128225": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7dea4167f7f7d7e55389cecbe18fab7a42f15eddc2f5642205f7aa77f92a40b1.jpg",
+        "category": [
+            "액션"
+        ],
+        "description": "*이 타이틀은 일본어 ROM을 사용하지만, 게임이 원래 영어 게임 내 텍스트로 제작되었기 때문에 모든 게임 내 텍스트는 영어로 표시됩니다.\n\n“FRONT LINE”은 1985년 TAITO에서 8비트 가정용 콘솔용으로 출시된 게임입니다.\n권총과 수류탄을 챙기고, 장갑차와 탱크 운전을 숙달하여 수많은 장애물을 극복하고 적 진영을 향해 전진하세요!!\n\n적 진영은 계곡, 들판, 다리를 지나 그 너머에 있습니다. 적 진영에 도달한 후, 수류탄으로 적 진영의 가장 안쪽을 폭파하면 게임을 클리어할 수 있습니다.\n\n“Console Archives” 시리즈는 다양한 가정용 게임 콘솔에서 출시된 명작들을 충실히 재현하여 최신 하드웨어에서 손쉽게 즐길 수 있도록 개발되었습니다.\n이 시리즈는 커스터마이징 가능한 버튼 레이아웃과 화면 설정, 언제든지 저장 및 로드할 수 있는 기능 등 편리한 요소들로 가득합니다.\n과거에 플레이해 보셨든, 처음 접하시든, 콘솔 게임 역사를 만들어낸 걸작들을 즐겨 주십시오!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/96e260efab8a172dd958d8ca1ee710586302648c955fc65886a51f0204cd8e78.jpg",
+        "id": "0400D2B028AB8000",
+        "intro": "전선의 치열함과 격렬한 전투가 여러분을 사로잡을 것입니다.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Console Archives FRONT LINE",
+        "nsuId": 70010000128225,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4f838edc6dd9dc6de3343d60e6f5b37caf7eea3c151dbd53651a88bcdbaafa81.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c51b805fd90701eb5013cb141581914b06d7c55ca729c7e208fb0ecde263a608.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4f453c17808943ea83a64250fa31d0ff12e55cf45f057a80ea3ca030c4bbb754.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e1c5dbe398b7decb97c449a39b7db6228aaf1cafb46902560959a0cbbaa0f9fe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/06e53a0812d8c7262f7ef6aa07d71978cbe36045eea7eb6ff6b5c32bb3324d27.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2e62aa90f0fdb77ceb8d1dc1b3fd71b59e5314a62154a4c889c00884ba380c3e.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000128231": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3a18a5a9818af1166e4f93e3413e3a34a0e3457a7a37b3f5118813eb53ca0695.jpg",
         "category": [
@@ -435892,6 +435980,54 @@
             "https://img-eshop.cdn.nintendo.net/i/5e88ac9666ad4322d8ad659be7ceb01c31bdc27c6bcbcb83d9ca7db10ba7e175.jpg"
         ],
         "size": 72351744,
+        "version": null
+    },
+    "70010000128619": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0cc2a124aebdd8784ddf5b07df1134641daa3f9cdc2f9f27fff68f7aaa81c8dc.jpg",
+        "category": [
+            "시뮬레이션",
+            "RPG",
+            "어드벤처"
+        ],
+        "description": "포쿄에서의 대도시의 삶을 뒤로하고 Coral Island에서 새로운 삶을 시작할 시간입니다!\n\n\n내가 원하는 자신이 되고, 꿈꾸던 목가적인 농장을 만들어 작물을 가꾸고, 동물을 돌보고, 주변의 자연과 유대를 키우세요. 주변 마을과 주위의 산호초를 재부흥시키게 도와주고, Coral Island를 집이라 부르는 70명 이상의 주민들과 함께 활기 넘치는 커뮤니티를 만들어보세요.\n\n\n농장을 가꾸세요. 장식하세요. 제작하세요. 탐험하세요. 휴식을 취하세요. 당신의 미래와 Coral Island의 미래는 당신에게 달렸습니다.\n\n\n꿈꾸던 농장을 건설하세요\nCoral Island의 엉망인 땅을 풀이 무성하고 생기가 넘치는 꿈의 공간으로 변화시키세요. 뭘 짓고 뭘 키울지, 어떤 동물을 가꿀지 마음대로 선택하세요.\n\n\n나만의 스토리를 써가세요\nCoral Island에서는 시즌마다 스토리가 변하지만, 삶은 그에 따라 흘러갑니다. 탐험하며 시간을 보내거나 삶을 함께 만들어갈 특별한 누군가를 마을에서 찾아보세요. 바다를 보존하고, 몬스터가 가득한 동굴을 탐험하거나, 농장을 지키는 데 주력하세요. 모든 게 당신에게 달렸습니다.\n\n\n멀티플레이어 농사:\n최대 3명의 친구(총 4명의 농부)와 팀을 이루어 꿈의 농장을 건설하세요! 작물을 재배하고 자원을 공유하며, 지역의 비밀을 함께 밝혀보세요. 농사, 낚시, 탐험 중 무엇이든 친구와 함께라면 인생이 더 즐거워집니다!\n\n\n진정한 자신이 되어보세요\n다양한 의상, 액세서리, 모습을 선택하세요. 나를 표현하고, 나만의 스타일을 찾고, 내가 원하는 누구든 될 수 있는 옵션이 다양합니다.\n\n\n다양한 섬 주민들과 친구가 되세요\nCoral Island에 살고 있으며 서로 다른 인생의 시점을 보내는 70명 이상의 캐릭터를 알아가세요. 서로 대화하고, 이들의 관심사에 대해 더 알아보고, 알맞은 선물로 좋은 인상을 남기세요.\n\n\n특별한 누군가를 찾아보세요\n어울릴 준비가 된 25명의 싱글과 만나보세요! 관계를 맺고, 이들의 마음을 사로잡고, 특별한 누군가를 찾으세요. 준비가 되면 농장에서의 새로운 챕터를 함께 시작하세요.\n\n\n한때 낙원이었던 섬을 복원하세요\n모두를 위해 Coral Island를 더 좋은 곳으로 만드세요! 커뮤니티 프로젝트에 참가해 마을에 활기를 띄우고, 지역 박물관을 확장하고, 유적지를 복원할 방법을 알아내세요. 마을의 순위를 높이고 커뮤니티를 번창시키세요!\n\n\n오늘의 낚시\n섬에 살면 다양한 좋은 점이 있습니다. 곤충을 사냥하고 고기를 낚는 등 재미난 활동이 아주 가까이에 있죠.\n\n\n바다로 뛰어들어 동굴을 채굴하세요\n산호초 복원을 위해 바다로 뛰어들거나, 동굴에서 귀한 원석을 채굴하세요. 뭘 하기로 결정하든, 도구를 연마하고 가축과 작물의 질을 높일 전리품을 찾을 수 있습니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8d9fec020a4fd8c13530f688ccb208b47b7ca3ec5d12fc94ebc4c18b06cfbd5b.jpg",
+        "id": "0400823028B8A000",
+        "intro": "코랄 아일랜드는 활기차고 여유로운 농장 시뮬레이션을 멀티플레이어로 재해석한 게임입니다!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "ko",
+            "zh-Hans",
+            "th"
+        ],
+        "name": "Coral Island",
+        "nsuId": 70010000128619,
+        "numberOfPlayers": 1,
+        "publisher": "Balor Games",
+        "rating": 15,
+        "ratingContent": [
+            "약물"
+        ],
+        "region": null,
+        "releaseDate": 20261208,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/11aca29a78f5c720927e6c9c37a1c7c278fc893b4808ddff8ed8e0bdb7d3a2b7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4588ffdc980509ad770598cd311ac90495ab4efb8bb2bc9cfc82bc7ee8cc4371.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c1bdc44e0a7a47b5800a3427b9f1065e398feef276028ca20d9253ccbd5bec91.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e2c398042b6ec543fba9b329bc77c5025c52ebdecf2cbd17103ff234b3a30333.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0bf937864ff305eafe1c20ea119935399594d327ebcaeea627a379edc1a2681d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1de0fc358a42f7f4cefe17ad86fc8082d5db301aa3e14a79ef7d3aa83c2f510c.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000128633": {
@@ -440620,6 +440756,51 @@
         "size": 0,
         "version": null
     },
+    "70010000130002": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3106530719e4de922cbdac2191ca5dc974e0c63b172b6b091c935d8df65b8bcb.jpg",
+        "category": [
+            "슈팅",
+            "액션",
+            "아케이드",
+            "기타"
+        ],
+        "description": "전작의 참극으로부터 수년 후──.\n수습 저승사자가 된 소녀와 뱀파이어 헌터,\n교차하는 두 운명이 새로운 전장의 문을 연다.\n일상을 잠식하는 '어반 판타지',\n그 심연이 지금 ── 현현한다.\n\n새로운 무대에서 펼쳐지는 '식혼도'의 제2막.\n\n\n▶ 소울 콜렉트(Soul Collect) 시스템\n시리즈의 상징이라고도 할 수 있는,\n단숨에 해방하여 적을 물리치는 필살기\n'소울 콜렉트(Soul Collect)'\n스릴 넘치는 긴장감과, 압도적인 화력의 쾌감이,\n당신을 『식혼도』의 세계로 빠져들게 한다.\n\n▶ 화려하게 흩날리는 탄막! 보스와의 배틀\n스테이지의 마지막에는 다채로운 모습의\n매력적인 보스들이 등장한다.\n과연, 이 격전을\n끝까지 살아남을 수 있을 것인가…….\n\n▶ 플레이의 폭을 넓히는 다채로운 게임 모드\n・로컬 협동 플레이:\n  2인 동시 플레이 지원. Nintendo Switch™ 2 에서는\n  Joy-Con™ 2 을 서로 나눠 들고 둘이서 함께 즐길 수 있다!\n・마우스 조작 대응:\n  마우스 조작에 대응해 더욱 섬세한 컨트롤로 플레이 가능!\n・듀얼 모드:\n  혼자서도 2명의 캐릭터를 교대하며 플레이.\n・보스 러시 모드:\n  숨 돌릴 틈 없이 이어지는 강적들과의 연전에 도전!\n・뮤직 룸:\n  게임을 수놓는 BGM을 느긋하게 감상.\n\n여기에 더해, 시리즈 초보자라도 안심하고\n스토리를 즐길 수 있는 'Novice' 난이도부터,\n한계에 도전하는 숙련자를 위한 'Extreme' 난이도까지 추가.\n누구나 재미있게 즐길 수 있는 게임이 되었습니다.\n\n초호화 성우진의 풀보이스 지원!\n・저승사자          CV: 하세가와 이쿠미\n・뱀파이어 헌터   CV: 아오야마 요시노\n・시스터 마리아   CV: 스즈시로 사유미",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/fb462c5c43b654ffc341d24eb8ef4350201bcea25a75a313c33da13656b42d8f.jpg",
+        "id": "0400386028EE8000",
+        "intro": "소녀가 손을 내밀자\n다른 소녀의 영혼이 그 손을 잡았다.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "식혼도: 블루 피에타 (Shikhondo: Blue Pieta)",
+        "nsuId": 70010000130002,
+        "numberOfPlayers": 2,
+        "publisher": "CFK",
+        "rating": 15,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/62437e5f8a524c7d2221b701086b0c34881db8731432fefc2a1ef44a0657e5e5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c6eb65f84592e931193390f39aa47d7a9d4b7799014a1cb239c829260f0e2257.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3d896ffe76fb9cab3090b0c46f206c5eded973013fd3c532dc5c0b672e63c4e3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8a759f1df82021ef32b8a3376f86ace3616a722a715ee7ad4f7ea8c49cea5687.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0adc9bcdd6a102e3fea41f2fcfe88fec88559aeec6f7ae50e3a44198c4c3b2fc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4db52548f12c65c3cd2f59b1e3f53152136b16db4db9cdc3e65d3f58c858f7e2.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000130007": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/049b6a22d4692ac201224ff16f7ee3633319dc4eb9be2c5e750b8900a335d0e4.jpg",
         "category": [
@@ -440865,6 +441046,53 @@
             "https://img-eshop.cdn.nintendo.net/i/95e94231cb7ff48896515295f3728ba56f254ce367b046b7891f4079c6e33f3d.jpg"
         ],
         "size": 5980028928,
+        "version": null
+    },
+    "70010000130080": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/689f2fa831c529ccb52e00d4deec72de68863f8d69dd790ccef2e01191f6c265.jpg",
+        "category": [
+            "시뮬레이션",
+            "퍼즐"
+        ],
+        "description": "배송품을 수령하고 분류하며, 라벨에서 오류를 찾아내고 자동화를 통해 물류센터 효율을 극대화할 수 있습니다. 물류센터를 업그레이드하고 확장해 나만의 소포 제국을 만들어 보세요!\n\n검사\n• 소포 라벨을 확인해 중량, 목적지, 운송 방식 등 다양한 정보를 검사하세요.\n• 바코드를 입력하거나 스캔하고, 불법 물품을 찾아내기 위해 소포를 개봉해 보세요.\n• 끊임없이 바뀌는 기준에 따라 소포를 승인하거나 거부하세요.\n\n자동화\n• 첨단 감지 장비를 사용해 라벨 검사를 자동화하세요.\n• 컨베이어 벨트와 보관 시스템을 활용해 물류센터 처리량을 높이세요.\n• 복잡한 시스템을 구축해 물류센터의 효율을 극대화하세요.\n\n분류\n• 운송 방식과 승인 상태에 따라 소포를 분류하고 보관하세요.\n• 소포를 올바른 운송 방식으로 출고하고, 적절한 날짜에 발송되도록 관리하세요.\n• 적재기와 하역기를 활용해 복잡한 보관 및 출고 시스템을 설계하세요.\n\n확장\n• 물류센터를 확장해 새로운 하역장 구역을 잠금 해제하고 더 많은 소포를 받아보세요.\n• 라이선스를 취득하고 장비를 업그레이드해 소포당 더 많은 수익을 올리세요.\n• 물류센터, 검사 테이블, 컨베이어 벨트, 보관 선반 등 다양한 요소를 마음껏 꾸며보세요!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/43238a683748e29aa8438a6c182ec79dbdede41a8e34df4285ae0669109514ca.jpg",
+        "id": "0400087028F00000",
+        "intro": "이 소포 검사 시뮬레이터에서 소포와 우편물을 검사하고 처리하세요!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "es",
+            "pt",
+            "en",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "pl"
+        ],
+        "name": "Parcel Simulator",
+        "nsuId": 70010000130080,
+        "numberOfPlayers": 1,
+        "publisher": "Fellow Traveller",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/ce73bbf35037fa604f9b0d7a50622866422a9a8c6f96d1e7af3ef8117795ba5d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dd6bf89abbbf8c342b6fafedb119021147e3b68d44cdf5c2000521149a92f21f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d8571bc200ee10997126ac145cf679f304f2959a1ecfa2bc2d577aa3dc6a6d49.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7c7572d13d924ba38d03b0b74382b0fc22bbfa64068878b1692cc92f8e5b0b14.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c0450e2e15228fe8cd41f654e4328a6dcab0dbfbfb39beef404950528f2f1123.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f9450ccb2e2d7abf8d4108bb4d27a4b986989ac4572f6185cb4144f6270f0354.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000130097": {
@@ -443805,6 +444033,58 @@
             "https://img-eshop.cdn.nintendo.net/i/9ef63796687a3318fada10a3c0f80ad77539aec6a300ea24541e556fd0157c2f.jpg"
         ],
         "size": 538968064,
+        "version": null
+    },
+    "70010000131074": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7d2e72bd3dd87c64b24b719bdaa9b3ef50f4ba7437befc2861b84f77653b4980.jpg",
+        "category": [
+            "시뮬레이션",
+            "어드벤처",
+            "액션",
+            "기타"
+        ],
+        "description": "모래를 깊이 파고, 찾은 물건을 팔고, 장비를 업그레이드하며 친구들과 함께 더 깊이 파 내려가세요. 해변 아래 어딘가에 숨겨진 보물이 여러분을 기다리고 있어요.\n\n《어 게임 어바웃 디깅 어 홀: 투게더》에서는 전작의 미니멀한 재미를 그대로 살리면서, 많은 분들이 원하셨던 두 가지에 집중하고 싶었습니다. 더 오래 파고, 함께 팔 수 있게 말이죠.\n\n땅을 파고, 자원을 찾고, 장비를 업그레이드하고, 아래에 무엇이 기다리고 있는지 알아보는 건 여전합니다. 하지만 이번에는 혼자 팔 필요가 없어요. 물론 저희처럼 친구가 없다면 여전히 혼자서도 플레이할 수 있습니다.\n\n한 끼 식사값보다 저렴하고, 더 오래 즐길 수 있고, 친구들과 함께하면 훨씬 더 재미있어요.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/87597cf7e8faf34c189f6e43544f7c3b908a450da6931abb70a2cf21a53ca203.jpg",
+        "id": "0400C0E029208000",
+        "intro": "해변에서 구멍을 파는 미니멀한 게임, 이제 친구들과 함께 즐겨보세요.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "어 게임 어바웃 디깅 어 홀: 투게더",
+        "nsuId": 70010000131074,
+        "numberOfPlayers": 1,
+        "publisher": "Rokaplay",
+        "rating": 0,
+        "ratingContent": [
+            "공포"
+        ],
+        "region": null,
+        "releaseDate": 20261204,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/af61933142ccc1ece89450d493b672317bf1a4a36933b708b409f3b2d30c7414.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b771a1061a72f2bb3646d094e68e8f8c43dc69b02705484e0369cec1657de395.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b4848a21f21ffbcd68c8d9e4fba74aea533d06d66c3c50b71c1a523a7d0310ca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9649fe3c46e943612b847f008e1533260e569ca399ea086de0e4c83e52b550b1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1bd0621d07cb22d480dd9aa36c51f24604e909b0d0a38eb984fd9eccd39b3e97.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d6eefbf3a58884e6ab93068623af5071c4fc5a64cd5c7ddfb518e368487db60.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000131078": {
@@ -463727,6 +464007,58 @@
         "size": 212860928,
         "version": null
     },
+    "70010000138170": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0add9b24bf0fa705568384ea5879dd103c29555cbd69a752e239e23809bc1f33.jpg",
+        "category": [
+            "액션",
+            "어드벤처",
+            "RPG",
+            "기타"
+        ],
+        "description": "어둠에 빠진 이야기\nRavenswatch는 이야기와 전설 속의 영웅이 되어 긴장감 가득한 전투에서 무시무시한 괴물 무리를 학살하는 탑다운 로그라이크 액션 게임입니다. Curse of the Dead Gods©를 성공으로 이끈 Passtech Games가 새로운 공식과 손을 뗄 수 없으며 몇 번이고 다시 플레이할 가치가 있는 게임 경험과 함께 돌아왔습니다. Ravenswatch는 혼자 플레이하거나 최대 4명의 플레이어와 협력하여 플레이할 수 있습니다.\n\n유명한 이야기에서 영감을 얻은 9명의 영웅\n저마다 독특한 개성과 게임플레이를 선사하는 9명의 영웅으로 플레이하세요. 늑대인간이 된 빨간 모자, 몰락한 원숭이 왕인 손오공, 사악한 힘을 지닌 눈의 여왕 등, 여러분이 기억하는 것보다 잔혹한 모습으로 돌아온 친숙한 캐릭터들의 어두운 면모를 엿볼 수 있습니다.\n\n레버리에서 나이트매어를 몰아내세요\n나이트매어가 꿈의 세계를 침공해 앞길에 있는 모든 것을 타락시키고 있습니다. 이에 Ravenswatch가 그 악에 맞서 결정적인 전투를 이끌고 위태로운 균형을 회복시킬 전 세계의 이야기 및 전설 속 영웅들을 불러모으고 있습니다.\n그러나 영웅들마저도 타락을 피할 수는 없었습니다. 이 악의 뿌리는 어디까지 이어지는 걸까요?\n* 각각 마법에 걸린 숲과 늪, 천일야화, 아서왕 전설에서 영감을 얻었으며 여러 활동으로 가득한 3개의 오픈 맵을 탐험하세요.\n* 아기돼지 삼형제, 신드바드, 요정 모르간 등 레버리의 주민을 돕고, 추후 전투에서 도움이 될 귀중한 보상을 획득하세요.\n* 여러 차례 시도하며 각 캐릭터와 레버리에 얽힌 이야기를 알아내세요.\n* Ravenswatch는 다크 판타지 분위기와 만화책 스타일이 절묘하게 어우러진 게임입니다.\n\n1인 모드에서나 협동 모드에서나 긴장감 넘치는 게임플레이\n나이트매어를 물리치고 최종장에 진입하려면 견고한 빌드와 집중력 또는 훌륭한 팀워크가 필요합니다. 3일 내로 힘을 길러야만 합니다. 준비가 됐다는 느낌이 들거나... 더는 선택의 여지가 없을 때 챕터 보스를 마주하세요.\n* 로그라이크의 전통을 철저하게 따르는 Ravenswatch는 어렵지만 커뮤니티의 피드백에 힘입어 공정하고, 밸런스가 잡혀 있고, 잘 다듬어진 게임입니다.\n* 장대한 보스 전투와 50가지가 넘는 강력하고 저마다 독특하게 디자인된 적.\n* 레벨을 완료할 때마다 새로운 특성을 고르고 영웅의 스킬을 개선할 수 있습니다. 특성, 아이템, 꿈을 조합해 가장 강력한 빌드를 만들어 보세요.\n* 친구들과 함게하거나 매치메이킹 기능을 사용하면 더욱 재밌습니다. 협동 모드에서 최대 4인의 플레이어와 함께 영웅 간의 시너지와 관계를 알아보세요.\n\n반복 플레이의 재미\n게임을 플레이하는 동안 시간을 최적화하고 획득하는 업그레이드를 최대한 활용하세요. 새로 시도할 때마다 활동과 적으로 가득한 새로운 지도를 탐험하세요. 다음 시도를 시작하기 전에 새로운 영웅과 콘텐츠를 잠금 해제하세요.\n* 200가지가 넘는 특성, 50가지 마법 아이템, 끝없는 빌드 조합.\n* 다양한 활동이 기다리는 무작위 생성 맵.\n* 더 어려운 시련에 도전하거나 원하는 속도로 Ravenswatch를 즐길 수 있게 해주는 4가지 난이도와 사용자 지정 게임 모드.\n* 정기 업데이트로 추가되는 무료 신규 콘텐츠.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/46809c5bc4fd7f37d4830ab184e503d78737801b6021e2a1d7ef1a253bba4881.jpg",
+        "id": "0100E6701DF4E000",
+        "intro": "옛날이야기와 전설 속의 몰락한 영웅인 여러분은 세계를 타락시키려고 침범한 나이트매어와 맞서 중대한 전투를 치러야 합니다.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Ravenswatch - Nintendo Switch 2 Edition",
+        "nsuId": 70010000138170,
+        "numberOfPlayers": 1,
+        "publisher": "Nacon",
+        "rating": 15,
+        "ratingContent": [
+            "폭력성",
+            "사용자 상호작용",
+            "인게임 구매"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8a570a6ff3cf61f268fdef1f98a11192fa499e4bb717891965b544c79cd088db.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/36077bbef1bb83421ff9fa95380ae2e3784b046a4a8757399275583ab4af6cee.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d081fb32485cb4a4bfa6f412159121a1032371103d12cf9d017ac3e385437de7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b48de260a625cdaa5deba21855137e0009b58e310ddadd1d2b08b1de84109d4d.jpg"
+        ],
+        "size": 4711251968,
+        "version": null
+    },
     "70010000138176": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/faaeee1ae2b0a340e0cf16d66f6df423d23009d20a463dba23eed576af07e5fa.jpg",
         "category": [
@@ -464081,6 +464413,52 @@
             "https://img-eshop.cdn.nintendo.net/i/716ec81d2a84e45de8c7942d2587ee52efdd431f5f7313fa260c292df65a6235.jpg"
         ],
         "size": 493879296,
+        "version": null
+    },
+    "70010000138300": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0d13ce8b18d294acb2a1052b749b1108f45f8e2e5722b29a5eca16a373a64d53.jpg",
+        "category": [
+            "RPG",
+            "어드벤처"
+        ],
+        "description": "Queen’s Domain은 레트로 판타지 액션 RPG입니다. 니어시드 섬의 해안가에 떠밀려 온 당신은, 아버지를 찾고 이 정체 모를 섬의 어두운 비밀을 밝히기 위해 여정을 시작합니다.\n\n전설의 성검 엔두를 휘둘러 발판에서 발판으로 비행하고, 곳곳에 비밀과 위험을 품은 채 서로 얽혀 있는 미로 같은 세계를 발견하세요.\n\n클래식한 스태미너 미터, 강력한 모으기 공격, 무기 전용 특수 공격, 보조 투척 무기를 활용해 액션 위주의 전투를 즐기세요. 레벨을 올리고, 장신구를 착용하고, 방대한 근접 무기들을 활용해 여정을 진행하며, 섬의 가장 어두운 곳에서 당신을 기다리는 몬스터 군단과 강력한 보스들에 맞서 싸우세요.\n\n특징:\n\n- 비밀을 간직한 채 서로 얽혀 있는 섬을 탐험\n\n- 매력적으로 만들어진 레트로 판타지 아트\n\n- 스태미너 미터, 특수 공격, 투척 무기 등을 활용하는 액션 전투\n\n- 성검을 사용한 비행 이동(업그레이드하면 비행 거리 증가!)\n\n- 수십 시간의 모험 및 탐험 콘텐츠\n\n- 50가지 이상의 근접 무기를 발견, 장비 및 업그레이드\n\n- 경험치를 사용해 레벨을 올리고, 맛있는 음식을 섭취해 능력치 향상\n\n- 20가지 이상의 보조 투척 무기를 다양하게 전략적으로 활용\n\n- 100종 이상의 적, 미니 보스 및 보스",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/b845be79f53b2edada4d9a932d0e5ab8ae7f165900c79458c17c4d4cd762f6f4.jpg",
+        "id": "0400878028EB4000",
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "pt",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "ru",
+            "zh-Hans"
+        ],
+        "name": "Queen's Domain",
+        "nsuId": 70010000138300,
+        "numberOfPlayers": 1,
+        "publisher": "Future Friends Games",
+        "rating": 15,
+        "ratingContent": [
+            "선정성"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/1656534ce4dc7df8af004b3cd5a3a9bb475188c9eaf1a01da2048530f3b6815e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4deb9af79756ca7c6d4171844ab33f0ccaf72241b71780a0ea7a51fc5bb897d5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1437521462b38a5501aa4b750ee98fd789f1762bf2e50ffcfed49cc4891a6167.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/24286f8703c596a80a861653e9729a9c6132c4e64fc5a8c0b85a3fe5dacdd442.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/acf6cc0491a4a00a992e00c9d3ed451f6cd4fdcc55af1e817ac9127ecc238fc6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c12d40749287c0d7631e1fd7ec2c600400996506a0650cee90b719e962a781b3.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000138318": {
@@ -466911,6 +467289,101 @@
         "size": 255852544,
         "version": null
     },
+    "70010000139310": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5952b5464fc980cb86161574eb2cd949576a5f5cbbfd20c3f121bc6eb2a14aeb.jpg",
+        "category": [
+            "아케이드",
+            "액션"
+        ],
+        "description": "“SPACE CHASER”는 1979년 TAITO에서 출시한 액션 게임입니다.\n우주선을 조종하여 날아오는 미사일을 피하면서 맵에 있는 모든 점을 지워야 합니다.\n중앙에 있는 지형을 이용해 미사일을 피하든, 연료를 소모해 가속하여 도망치든, 미사일을 따돌리는 과정은 특별한 스릴을 선사합니다.\n\n“Arcade Archives” 시리즈는 클래식 아케이드 게임을 충실히 재현한다는 컨셉으로 개발되었습니다. 난이도 및 화면 설정, 되감기, 연사 기능, 다중 저장 슬롯 등 편리한 기능도 포함되어 있습니다. 또한 온라인 랭킹을 통해 전 세계 플레이어들과 최고 점수를 겨룰 수 있습니다.\n“Arcade Archives 2”는 기존 Arcade Archives 시리즈에 포함된 “ORIGINAL MODE”, “HI SCORE MODE”, “CARAVAN MODE”에 새로운 “TIME ATTACK MODE”를 추가했습니다. “TIME ATTACK MODE”에서는 획득한 점수와 관계없이 최대한 빠르게 게임을 클리어하는 것을 목표로 합니다. 또한 VRR(가변 재생률) 지원이 추가되어 오리지널 아케이드 경험을 더욱 가깝게 재현할 수 있습니다.\n“Arcade Archives” 시리즈로 시대를 정의한 이 상징적인 아케이드 게임들을 즐겨보세요!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7ee752fc5e40f427856dc89c1a3d622712f584bb3ee52ba8cd7ea60d9184ea3c.jpg",
+        "id": "040087902A8AA000",
+        "intro": "미사일을 피하세요!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives 2 SPACE CHASER",
+        "nsuId": 70010000139310,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2e38eb41c03a3c998edaa4d6205f92e419bca64ce5db1fa9b282fe7aebe6484d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/439d4d97175b03cc5e653b36bff0398e2df5981ea95482252e874def12015a44.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6897ba796247c616c123b86c7c6ebf9a58a92079ddbb1f6482783c17a0978abc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d6f50fc6da7ca399246c4865acad5859d8940faea38a789b19b567ef49e53892.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/545f23f42484f1aa34de2ad536f4af9ad8ea081af779f7a736a20ed2aba2b079.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/89af0eb6f83dd8b2f95fddf0fc71c8e398e0561df9b5f79362fb82b5d603bdb2.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70010000139316": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5408f45a122d3960885c38643f725e7bbe8db54800d172d0ebb77ebda623b044.jpg",
+        "category": [
+            "시뮬레이션",
+            "어드벤처",
+            "RPG"
+        ],
+        "description": "모든 이를 환영하는 Palia의 세계를 둘러보세요. Palia는 생명체를 키우고 꿈꾸던 집을 지으며 제작과 탐험을 할 수 있는 무료 판타지 라이프 시뮬레이션 어드벤처 게임입니다. Palia를 집처럼 편한 장소로 만들 방법은 끝도 없이 많습니다. 이 따스하고도 화려한 세계에서는 어딜 가든 편안하고도 즐겁게 지낼 수 있답니다.\n\n판타지에서 꿈꾸던 삶을 살아보세요\n모험과 설정으로 가득한 세계에 뛰어드세요. 퀘스트를 완료하고 고대 인간의 비밀을 밝히며 Palia 마을 주민들과 관계를 돈독히 하고, 나만의 목장에서 귀여운 동물 친구들을 기르고, 여러분 주변의 스토리를 만들어 보세요.\n\n함께 제작, 건설을 하며 기억에 남는 순간을 만드세요\n무한에 가까운 가능성으로 이상적인 공간을 만들어 보세요! 건물 블록을 배치하고, 정원 일 장식을 사용하여 안팎으로 여러분만의 집 풍경을 만들어 보세요. 여러분의 창의력을 모두에게 보여주고, 집 둘러보기에 참여하여 커뮤니티의 멋진 디자인을 보며 영감을 얻어보세요. 개인 서버를 대여하고 친구들을 초대해 집 부지를 넘어선 새로운 디자인에 도전해 보세요.\n\n파티를 꾸려 에코 원정을 떠나세요\n약간의 마법과 따뜻한 마음이 가득한 아늑한 던전 탐험을 경험해 보세요. 혼자서 또는 친구들과 함께 정성껏 만든 던전을 탐험하고, 아스트랄 룬 주문을 장착하고, 누구나 쉽게 즐길 수 있는 가벼운 액션으로 에코링을 정화해 보세요.\n\n고대 왕국이 다스렸던 땅, 로열 하이랜드로 떠나세요\n시간이 지나며 잊힌 고대 궁전의 폐허를 둘러싼 광활한 지역, 로열 하이랜드로 떠나세요. 새로운 마을 주민들과 독특한 동식물을 만나고, 햇살이 내리쬐는 이 아름다운 땅에 숨겨진 오랜 비밀을 밝혀내 보세요.\n\n말에 올라타 새로운 모험을 떠나세요\n나만의 말과 함께 Palia의 아름다운 풍경을 가로지르며 가능성이 넘치는 세계를 더 빠르고 멀리 모험하세요.\n\n고대 마법의 숲, 엘더우드의 비밀을 밝히세요\n가는 곳마다 서프라이즈로 가득한, 빽빽한 마법의 숲을 탐험해 보세요. 새로운 유물, 생물, 곤충과 더불어 엘더우드의 수수께끼를 친구와 함께 밝혀보세요.이벤트와 미니게임을 즐기세요.\n\n함께 성장하는 세계\nPalia는 한 해 도안 시즌 업데이트와 축제로 변화하고 성장합니다. 매 시즌마다 새로운 모험, 게시판 퀘스트, 커뮤니티 이벤트, 진행할 수 있는 길, 친구들과 함께 즐길 깜짝 콘텐츠가 찾아옵니다. 가을과 겨울부터 봄과 여름까지, 언제든 돌아와서 즐길 신선한 재미가 가득합니다.\n\n계속되는 관계를 만드세요\n연애 가능한 마을 주민과 의미 있는 관계를 맺거나, 동료 모험가와 함께 잊을 수 없는 여행을 떠나보세요. 거부할 수 없을 정도로 귀여운 봉제 인형, 포테이토 포드와 스티커를 모으고 거래하며 한 번에 하나씩 우정을 쌓아보세요.\n\n탐험과 채집을 하며 풍성한 수확을 즐기세요\n킬리마 골짜기, 바하리만, 엘더우드와 로열 하이랜드를 돌아다니며 희귀한 곤충을 수집하고, 재료를 찾으며 Palia의 아름다운 풍경을 즐겨보세요. 집 부지를 가꾸고, 정원을 돌보며 꿈꾸던 삶을 살아보세요.\n\n여러분의 모험을 여러분의 방식으로 즐겨보세요\n혼자든 친구와 함께든, Palia는 항상 여러분을 환영합니다. 새로운 친구, 멋진 마법과 닮은꼴 모험, 그리고 끝없는 매력으로 가득한, 마음이 편해지는 커뮤니티를 둘러보세요.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0385cfa9a800b69f32bbc4281e42d344d15596385b6faf9077104665b1cb98a9.jpg",
+        "id": "040001102A89E000",
+        "intro": "여러분과 친구를 위한 판타지 라이프 시뮬레이션 어드벤처 게임, Palia에 오신 걸 환영합니다!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "팔리아 (Palia)",
+        "nsuId": 70010000139316,
+        "numberOfPlayers": 1,
+        "publisher": "Singularity 6",
+        "rating": 12,
+        "ratingContent": [
+            "약물",
+            "사용자 상호작용",
+            "인게임 구매"
+        ],
+        "region": null,
+        "releaseDate": 20261209,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b4ffaa90cc6bd1ffcb5a682d1baf6afd0bb43a926d8d6870732d6a09df817103.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1c9c44e808bf0ee4a2e9ddb9d96f2995fced36782e30ca0329627dd72d4951b3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8d8f9d3d55f67e1351d89b6bafbf17c83bae2a5709e1eec85ad12dd203360352.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/28e13887cd6d76f97204237dd984c2b802db2443a3aa6b59fca803a066690ee0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d9f7a95a0542c099cccb80fc0e4fe3076fe379e472477587ca40d1270bb67be.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c9f2774388830a3023bafb977a2cfeed0b6e9e881626df6018151160ec2fc2e4.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000139321": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5c8013dc6adeab485044385b913384667be27b60133dc7584570538282d318fc.jpg",
         "category": [
@@ -468634,7 +469107,7 @@
         "description": "파스텔빛 구름 사이를 유유히 날며 길 잃은 영혼들을 돕고, 산꼭대기 높은 곳에 자리한 나만의 집을 직접 꾸며 보세요. 따뜻한 모닥불 곁에서 낯선 이와 친구가 되거나, 친구와 함께 하늘에서 한가로이 낚시를 하며 추억을 나누세요.\n\nSpirit Crossing에서 다른 플레이어들은 그림자로 나타납니다. 하이파이브를 나누거나 활동을 함께하면 그림자에 색이 피어오르며, 실루엣 뒤에 있던 사람의 모습이 드러납니다. 그렇게 새로운 친구가 생길 수도 있습니다.\n\n새로운 사람을 만나거나 대화할 기분이 아니신가요? 부담 갖지 않으셔도 됩니다. 원하시는 기간만큼 다른 사람과의 만남을 끌 수 있습니다.\n\n이 게임은 아주 작은 친절, 그리고 스쳐 가는 짧은 인연만으로도 외로움이 조금은 덜어지는 순간들을 담고 있습니다.\n\n패션에 진심인 분들을 위해 완성된 수백 가지 디자인으로 나만의 독특한 스타일을 뽐내세요. 헤어스타일, 염색, 믹스 앤 매치 의상으로 룩을 완성하고, 수십 가지 이모트로 표정까지 더해 보세요.\n\n아늑한 오두막부터 본격적인 성까지, 친구들을 맞이할 최고의 공간을 설계해 보세요. 그런 다음 가구와 화분, 러그, 램프, 자그마한 소품들로 가득 채워, 쓸쓸하게 비어 있는 선반 하나 남지 않도록 해보세요.\n\nSpirit Crossing은 5년 넘게 개발해 온 작품입니다. 이 프로젝트의 중심에는, 게임이 사람들을 이어 주고 친절을 북돋우며 이 혼란스러운 세상 속 외로움을 덜어 주어야 한다는 저희의 믿음이 자리하고 있습니다.",
         "developer": null,
         "frontBoxArt": null,
-        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/487f09db64cdef29a031e87597847b16630e0bc1033a1cedee899b1d377acb8d.jpg",
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/a3feeb167e938bba17bc505b3e572cb4ebf3df03a115c870f488980124237aac.jpg",
         "id": "040062B028E76000",
         "intro": "낯설고도 새로운 당신만의 집에 오신 것을 환영합니다.",
         "isDemo": false,
@@ -469739,6 +470212,49 @@
             "https://img-eshop.cdn.nintendo.net/i/72ae36e56c9320589cf6d75bb08519a3526f7c1154b769d2b5a4004f88022653.jpg"
         ],
         "size": 2265972736,
+        "version": null
+    },
+    "70010000140348": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9abcf690db7950d926543a8877ffca44ab52a0057cf9fae65d5c2ca77635f971.jpg",
+        "category": [
+            "액션",
+            "슈팅"
+        ],
+        "description": "서기 20XX년. 돌연 습격해 온 미지의 외계 생명체와 “전지구방위기구군” EDF와의 전쟁을 그린 『지구방위군 5』의 속편. EDF의 병사가 되어 무수히 덤벼드는 거대한 적을 섬멸하고 지구의 평화를 지키는 액션 슈팅.\n\n◆스토리\n서기 20XX년. 오랫동안 계속된 미지의 침략자와의 전쟁에서 인류는 승리했다.\n적 프라이머가 사라진 후, 지구에 정적이 돌아왔다.\n하지만 인구는 10%까지 감소했고, 문명은 붕괴 위기에 직면해 있었다.\n살아남은 사람들은 전력을 다해 인류의 부흥에 계속 힘쓰며, 지구에 남은 위협과 맞섰다…\n그리고 3년의 세월이 흘러, 또다시 희망 없는 신세계에서 다시 지구의 운명에 저항하는 때가 온 것이다.\n\n◆신세계에서 지구의 미래를 구하라.\n오랫동안 지구를 괴롭힌 침략자의 정체가 드디어 밝혀진다. 시리즈 최초로 황폐해진 세계를 무대로, 닥쳐오는 깊은 절망의 연쇄… 하지만 EDF의 병사가 되어 싸우는 당신의 존재가, 인류를 최고의 환희로 이끌 것이다. 자, 용기와 지혜를 이용해 맞서 싸워라.\n\n◆시리즈 역사상 최대 볼륨. 온라인 협력 플레이 대응.\n역대 최고의 미션 수와 무기/병기를 수록. 모든 미션에서 최대 4인까지 온라인 협력 플레이 대응.\n4개의 병과를 조종하여, 전국의 리얼 EDF 대원과 함께 싸워라.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/74ae81dd7edd97ad830756638da3b7509e8ffb9840248684335e7a15c4fbeaf2.jpg",
+        "id": "040061002AB14000",
+        "intro": "절망의 미래를 살아라.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "지구방위군 6 for Nintendo Switch 2",
+        "nsuId": 70010000140348,
+        "numberOfPlayers": 2,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2585a3cb21255a70ce8f7c9848b093ecb63735c5b5c97c7c707043e40ff7592a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/caeba87eb7060f8aa6a9570de7b0b648e37a030bdac8a1a31074fb61ae3d5bef.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9ae9b8ec84afeab350d9ba22275f747f712fa8f91a3cbd5a15a284d3e4c78fbf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a948405c518b1d7b7e073573d0d980cc1b2f5f859736b8410889660e48a935f7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d5706a35382e4632c1d656c7d5fa89568b68673ecfe588d6dc326c3d0105ec8d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/18539849590e76a3890bf6cd6fb8946604caf8d3011b3e1be46c5d0679d9c307.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000140360": {
@@ -474479,6 +474995,54 @@
             "https://img-eshop.cdn.nintendo.net/i/2f1756c03a113383d9798b446bebb12d02ff1295164d1a41ff21d27ffc28a129.jpg"
         ],
         "size": 724566016,
+        "version": null
+    },
+    "70010000145378": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2b2298f3a33b1f8827cd9b11317dd0383e408c75dcf05a61d2e374c021151fbb.jpg",
+        "category": [
+            "음악",
+            "파티",
+            "시뮬레이션",
+            "기타"
+        ],
+        "description": "Stage Tour는 음악 리듬 게임의 새로운 진화입니다. 밴드를 결성하고 무대에 올라 투어를 떠나 보세요. 장르 역사상 손꼽히는 규모의 출시 사운드트랙을 선보이는 지금이야말로, 스포트라이트의 주인공이 될 기회입니다!\n\n나만의 밴드 결성\nGibson과의 공식 파트너십을 통해 충실하게 구현한 180종 이상의 Gibson®, Epiphone®, Kramer® 기타를 잠금 해제하고 수집하세요. 각자 고유한 성격과 잠금 해제 가능한 꾸미기 변형을 지닌 50명 이상의 개성 넘치는 밴드 동료로 라인업을 완성하고, 무대 위에서 나만의 독보적인 존재감을 뽐내보세요.\n\n무대에 오르세요\n리드 기타, 그루브 기타/베이스, 드럼, 보컬을 지원하며, 컨트롤러로 4레인 및 5레인 아케이드 모드를 즐길 수 있습니다. 원하는 악기를 선택하고 쉬움, 보통, 어려움, 전문가 난이도 중에서 골라보세요. 드럼의 경우, 전문가 플러스도 선택할 수 있습니다.\n\n90곡 이상의 공식 라이선스 곡\n메탈리카, 롤링스톤즈, 레드 핫 칠리 페퍼스, 올리비아 로드리고, 블링크182, 파라모어, 슬립낫, 뮤즈 등, 60년에 걸친 음악의 역사를 아우르는 화려한 출시 셋리스트와 함께 마음껏 즐겨보세요!\n\n180종 이상의 수집 가능한 기타\nStage Tour를 진행하며 게임 속에서 Gibson®, Epiphone®, Kramer® 등의 실제 기타를 180종 이상 발견하고, 잠금 해제하며, 수집해 보세요.\n\n투어를 떠나보세요\n완전히 새로운 로그라이트 방식의 투어 모드에 도전해 보세요. 플레이할 때마다 밴드를 위한 새로운 선택지, 도전, 기회가 주어지며, 끝없이 반복 플레이할 수 있는 경험을 선사합니다.\n\n함께 플레이\n혼자서 무대에 오르거나, 크로스 플랫폼 플레이를 지원하는 로컬 또는 온라인 플레이를 통해 협동 멀티플레이어 모드에서 밴드와 함께 플레이할 수 있습니다. 원하는 악기를 자유롭게 조합하여 나만의 방식으로 함께 즐겨보세요.\n\n나만의 밴드 결성\n50명 이상의 개성 넘치는 밴드 멤버 중에서 선택하여 나만의 스타일이 담긴 라인업을 구성하세요. 자유롭게 조합하여 개성 넘치는 밴드를 결성할 수 있습니다.\n\n다양한 플레이 방식\n빠른 플레이로 바로 게임을 시작하거나, 연습 및 판정 모드에서 실력을 갈고닦거나, 노래방 모드로 가볍게 즐겨보세요.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/99d47ff7707aed7f3e5954f6ac4667e69421e28bba422e87ff38f9f6b568b4cb.jpg",
+        "id": "0400C9402741A000",
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "pl"
+        ],
+        "name": "STAGE TOUR",
+        "nsuId": 70010000145378,
+        "numberOfPlayers": 4,
+        "publisher": "RedOctane Games",
+        "rating": 15,
+        "ratingContent": [
+            "약물",
+            "인게임 구매"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/cc91ab1a20b16edc927f41261ecd87dc4582dd063cdb7eca848f6f3e17977b8f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0cb357f7e4e0ae49de2ee2d908ff07faf272d81892c97776450a9c0022ec45e4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/78a500f45cc794a1cb4aa60f1ea14e4bb39d3c7b66ccb4d66256349e3a731914.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ca628cd98e3c21a6e52525a9f67ab576fea2e4cf08b6b413d409d2dcd70b3e4a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3a5dfe6eb42a4d81c6b489d3564000ece34d2349de54e2ed95f6b16e5d61bef4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1b4d80f1aa5745666c75a6579c4122c1f49a17c9dd7b8fce4196c978ea3a1c59.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70030000006005": {
@@ -778571,7 +779135,7 @@
     "70050000078279": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a7dd27f9780a7605e717020f96d3a970325db0d861f51abdac8b0c4898900ce7.jpg",
         "category": null,
-        "description": "핑크색 무베리 소와 레트로 스타일 의상을 만나보세요!\n\n2027년 1월 출시 예정",
+        "description": "핑크색 무베리 소와 레트로 스타일 의상을 만나보세요!",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -785957,8 +786521,10 @@
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "040058D02973B386",
+        "ids": [
+            "040058D02973B386"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
@@ -795262,9 +795828,9 @@
         "version": null
     },
     "70050000082650": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2ecd6e3deca0d6e16f1693462d94aa2ee3c9f639ed6691153867a5ee73409e4b.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0b0855482f6e4c05d9edfdfb668cc8183d2e55cb44e3d98e3ac7356aca1aea3b.jpg",
         "category": null,
-        "description": "고르간의 남동생 조그가 채석봉 광산으로 돌아왔지만, 기분이 영 좋지 않아요! 고르간이 나약해져 인간들에게 굴복했다고 생각하는 조그. 인간들이 생각만큼 나쁘지 않다는 사실을 조그에게 납득시킬 수 있을까요?\n\n• 새로운 결혼 후보: 고르간의 남동생 조그!\n• 채석봉 광산에 최고 난이도의 추가 층이 개방됩니다!\n• 광산 할인 패스를 받으세요!\n• 추가 의뢰 및 스토리 콘텐츠!\n\n2026년 12월 출시 예정",
+        "description": "고르간의 남동생 조그가 채석봉 광산으로 돌아왔지만, 기분이 영 좋지 않아요! 고르간이 나약해져 인간들에게 굴복했다고 생각하는 조그. 인간들이 생각만큼 나쁘지 않다는 사실을 조그에게 납득시킬 수 있을까요?\n\n• 새로운 결혼 후보: 고르간의 남동생 조그!\n• 채석봉 광산에 최고 난이도의 추가 층이 개방됩니다!\n• 광산 할인 패스를 받으세요!\n• 추가 의뢰 및 스토리 콘텐츠!",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -795287,19 +795853,28 @@
         "region": null,
         "releaseDate": 20261210,
         "rightsId": null,
-        "screenshots": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/f15ee570a99e2b37293d11d8d9f2e22cb0289f84b1be58c8be71054836828345.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/433b432670304792a6abc717e73ab5ced99bc9f456b3ac6d704dc46fda13cd49.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b166478190c1689fd3d9115dcbc8e6c1294332b94a5a8409cb4be72028d490a2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5fc27e27e0dd14635a04ab8607c791b805a5f435e68dce0211ff6b1181cf6065.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9b2137b5f5028ac3331cf0da53e4fcc0cac79f28bd88e102b74ff5b83ba8435.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/25a25c822e6ce8b5626c37d24710443415a4d5efa0f55d063fc5914220292673.jpg"
+        ],
         "size": 3145728,
         "version": null
     },
     "70050000082651": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f24c97200280f8abac6f6ec506d40ac1535fe1450a34556568fa56b5b2b41444.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4b9c81529ea45570a85db4ac250ca50d8045c074a90c1b8c3f46b9230e0c9dcd.jpg",
         "category": null,
-        "description": "네라가 외딴섬에 떠밀려 온 에미라는 신비로운 소녀를 발견했어요! 자신이 동경하는 배우의 뒤를 따르고 싶은 에미는 미지의 세계를 탐험하기 위해 길을 떠났어요! 에미가 테라디아의 생활에 적응할 수 있도록 도와줄 수 있을까요?\n\n• 새로운 결혼 후보 등장! 배우 에미!\n• 새로운 외딴섬, 보물섬을 방문하세요!\n• 프리야의 낚시터 및 제작 공방 할인 패스를 받으세요!\n• 추가 의뢰 및 스토리 콘텐츠!\n\n2026년 12월 출시 예정",
+        "description": "네라가 외딴섬에 떠밀려 온 에미라는 신비로운 소녀를 발견했어요! 자신이 동경하는 배우의 뒤를 따르고 싶은 에미는 미지의 세계를 탐험하기 위해 길을 떠났어요! 에미가 테라디아의 생활에 적응할 수 있도록 도와줄 수 있을까요?\n\n• 새로운 결혼 후보 등장! 배우 에미!\n• 새로운 외딴섬, 보물섬을 방문하세요!\n• 프리야의 낚시터 및 제작 공방 할인 패스를 받으세요!\n• 추가 의뢰 및 스토리 콘텐츠!",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "0100839022643005",
+        "ids": [
+            "0100839022643005"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
@@ -795315,8 +795890,15 @@
         "region": null,
         "releaseDate": 20261210,
         "rightsId": null,
-        "screenshots": null,
-        "size": 0,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8e5147332330b58b5b09dadd8fd50d04aedf650e8fec1974d2603ee7bebd3fed.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d360c1af0f1af4130eb42d9ba2ed69b5c14a294819728f1c61ffb7602971cc1b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d69a69314d5fe8d2c9f53ffcf8d10ab7f72309069ecfd13ed2bebfc06e017b1c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5619f38a837c74c25edf991095741e6d59f7cf4b81791a94ba27c2ec1549bc22.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b5c1f29154caa68c2b24702daeafae16c1d4c649f9777de0b213d266aed00eac.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d0e19dcfa665da615522ea2281b3f3bbea9b96edc55a260d48657931c2e6b87.jpg"
+        ],
+        "size": 3145728,
         "version": null
     },
     "70050000082652": {
@@ -795518,6 +796100,383 @@
         "rightsId": null,
         "screenshots": null,
         "size": 3145728,
+        "version": null
+    },
+    "70050000082819": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bc9ec2c3b3c3d096ce7d1b4b28ff1262042262b88aa7f23e6e9b5e6bf50c8732.jpg",
+        "category": null,
+        "description": "몇 번이고 시간을 여행하며 인류를 구하려던 한 병사가 플레이어의 분신이 되기 전에 걸어온 운명이란?\n\n선택받은 엘리트 EDF 대원에게 선사하는 『지구방위군 5』에 이어지는 전일담. 15종 이상의 고난이도 추가 미션을 수록. 「잃어버린 나날」에서는 누구도 본 적 없는 경악스러운 적이 기다린다.\n\n이 싸움에 희망은 없다. 그리고 이 운명에는 저항할 수 없다.\n하지만 고난이도 미션을 제패하고자 하는 자에게는 70종 이상에 이르는 새로운 무기가 나타날 것이다.\n\n오프라인 화면 분할 플레이/온라인 협력 플레이 대응.\n\n※포함되는 무기 / 병기는 게임 본편의 무기 획득 시스템과 동일하게 본 DLC 미션 중에 「무기 아이템」을 수집하여 획득 및 성장합니다. 본 DLC를 구매하는 즉시 사용 가능한 것은 아닙니다.\n\n※추가 미션 팩 1 「Lost Days」는 2027년 2월 하순 발매 예정입니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15385",
+        "ids": [
+            "040061002AB15385"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "추가 미션 팩 1 「Lost Days」",
+        "nsuId": 70050000082819,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270225,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/99733d53cbdc548b24f9d99517cd0e8c212dc538b8a7fa9f12c8030e4de7a9a6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9a812eabd260c2d1f79e64fabbabba8700fdbdbcfaaa9ed0a3c709a1b7f6d1bb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0ebceaf7315f09ef2410e1dbf31d601ccc0fa970b9a7d072036518626ddf4d57.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8b3423c87257cc59f6ef91552f4b4aa7496f6b352ab7d05bc12a952020860f64.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/994174cdc40bdccabed40a9793994087ccf47bd18c9c17994af18b0e3ccca05c.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082821": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fce793f72c86660774d98892bb7316c96ef2872805a5da99026da816037e572c.jpg",
+        "category": null,
+        "description": "특수한 페인트로 도장된 커스텀 타입 군용 바이크.\n특수 병기 「포스 세이버」를 장비. 차체 전방에 빛의 검을 만들어 적을 벤다.\n지하에서 요청을 보내는 것도 가능하다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15001",
+        "ids": [
+            "040061002AB15001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "레인저 전용 탑승 병기 「프리저 넘버 6」",
+        "nsuId": 70050000082821,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7df75e219fcc157b719be8aa470fbc5f4bf9ae5db620a32abbb817e5f4329681.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eeb8063104e2b38cf127983b1361bb97e578daf0257ea8bd56828ae5f830b9e2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1852936645782b09a162922b2f0e8970b4dd34ba6fdc94f83629b26afd57504e.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082822": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/87fef139c470495ccd3dd76dfe61ce6ee6ca7e2eb82468c9e72c4ff05280841f.jpg",
+        "category": null,
+        "description": "특수한 페인트로 도장된 무장 헬리콥터.\n네이팜탄을 탑재. 아래 방향으로 수직 투하한다.\n투하 요청에 필요한 공적이 적어 편리하다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15002",
+        "ids": [
+            "040061002AB15002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "에어 레이더 전용 탑승 병기 「에우로스 넘버 6」",
+        "nsuId": 70050000082822,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/88febf0cbfe8f0c0d1455ba8060ebfd4f2e5805c2433988dce03c991b5567f3b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f47a9058736b782520f515d8bd39464f63fe5b948b09a7c876658ce954d24a0e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e868eb818ec1b39da782e6c90fe02f1fbad3c9e1bc68bb606a18f0bf2621cd2e.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082823": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4b97b916a430e76f91ed51728d4d63d95cb26e468c9c43456e8686f78dc040a6.jpg",
+        "category": null,
+        "description": "특수한 페인트가 칠해진 자주 미사일로 다목적 미사일을 탑재했다.\n미사일은 유도 성능이 있으며 조준한 적을 향해 날아간다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15004",
+        "ids": [
+            "040061002AB15004"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "에어 레이더 전용 탑승 병기 「네글링 넘버 6」",
+        "nsuId": 70050000082823,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4b90400440a6658b260b9af16e2b8c4a7118237d1faaf36d81516ec7f4ef84b5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/43b9f7ef95855f15d4e03efec7239ffb721abb2193106e6d8b883382272d0293.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e4d06e53cbdce1885a025134198adcb74bfd98403ef586c4476ccd3b7e7ecdd8.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082824": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1a75a784c3a9f4ce25799e63931aa7bde9a8eff979e2edc929b2d0c70d2e991e.jpg",
+        "category": null,
+        "description": "근접전용 블레이드. 빛의 칼날을 만들어 적을 벤다. 사정거리가 매우 짧으므로 적에게 가까이 붙지 않으면 명중시킬 수 없지만 그만큼 파괴력은 엄청나다.\n포스 블레이드와는 달리 파워를 축적하지 않고도 사용할 수 있다. 그 덕분에 한 손으로 장비해도 효과적인 운용이 가능하다. 파워드 스켈레톤의 등 부위에는 「점프 부스터」가 장착된다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB1500C",
+        "ids": [
+            "040061002AB1500C"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "펜서 전용 무기 「전인도 영식」",
+        "nsuId": 70050000082824,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a6d11513d38d060c5b06431e5af1c49d048e99ffa5f3333ebfa40750d3aacb86.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0d4c9107b9ddf0229864de901250a32068d667b8cb3c87e437923391f51be23e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a53c94dcbd445a43857a57487c8ccecff44f68958c098e9a94f1221ca69273df.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082825": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d4972c20e4d23dc1143a36b0850844a5b3fb5a3d3267ec37003f8b72a7809d84.jpg",
+        "category": null,
+        "description": "물리 운동을 반전시키는 장치.\n공격 버튼을 누르고 있는 동안 물리 운동을 180도 반전시키는 자기장을 형성한다.\n기동 중에는 열량이 상승하며 내구도 상한에 다다르면 냉각(재장전)된다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB1500D",
+        "ids": [
+            "040061002AB1500D"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "펜서 전용 무기 「프로토 리플렉터」",
+        "nsuId": 70050000082825,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e88690d3704ecdf292c342a62a355317265397c45b4c82fd1ff2009a161fb029.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1293260551fd96ef4d17868eeb3e76d258c48ee0b2c94a960b00534431393ddb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f087b5eb21f3623203c4c78cbed1450c54f040f7c2344bada1a542dad74c72e6.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082826": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0bb24770fa296fb460083d4d496a76fde9fda96d7a58ebd44ce2d7f98fd0a9cd.jpg",
+        "category": null,
+        "description": "이번 전장은 시리즈 사상 최초의 「가상 공간」. EDF 전략 정보부의 「대 프라이머 가상 국지전 시뮬레이터」가 싸움의 무대이다.\n\n침략자와의 가상 전투를 체험할 수 있는 시뮬레이터 내에는 강인한 병사를 육성하기 위함인지 상상을 뛰어넘는 강적이 기다린다. 전략 지원 AI 「말리스」가 창조한 적은 하나같이 흉악한 최악의 침략자들뿐이다.\n\nEDF 대원들에게 경고한다. 이 시뮬레이터는 위험하다. “영웅”만이 발을 들일 수 있는 성역이며 광기로 충만하다. 하지만 30종 이상의 고난이도 미션을 제패하고자 하는 자에게는 100종 이상에 이르는 새로운 무기가 나타날 가능성이 있다.\n\n오프라인 화면 분할 플레이/온라인 협력 플레이 대응.\n\n※포함되는 무기 / 병기는 게임 본편의 무기 획득 시스템과 동일하게 본 DLC 미션 중에 「무기 아이템」을 수집하여 획득 및 성장합니다. 본 DLC를 구매하는 즉시 사용 가능한 것은 아닙니다.\n\n※추가 미션 팩 2 「Visions of Malice」는 2027년 3월 하순 발매 예정입니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15386",
+        "ids": [
+            "040061002AB15386"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "추가 미션 팩 2 「Visions of Malice」",
+        "nsuId": 70050000082826,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270325,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/837efb8d04ee71ab291913e3dcb8e37d8d65c82f746c2708f97fc02ee8f25f02.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/98089859cce965730f2c4e506f2720d35aaadb28f8bbc9bc7a8bf37ef7933c7e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4ed44442980f2297a5d72280dd68920e68e6e933cae599a3d3f7473b1c9d1348.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eefac5475f05ab4602d424854e480e233d4e4e31a7bb08d9e27677c6e2d96152.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9b2d17d99174e01ab9451ac50ccfdec35c83660be391db3fa35958674a30c61.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082827": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e30c3bde3299e2cef77aeb203aea6925eaf1bdb5645e5860b6b8b428b960db55.jpg",
+        "category": null,
+        "description": "나노머신이 든 특수 캡슐. 투척한 캡슐이 착탄하면 캡슐이 터지면서 넓은 범위에 나노머신을 퍼뜨린다.\n나노머신은 구름 같은 형태로 주위 물체에 영향을 끼치며,\n중심부일수록 농도가 짙고 강력한 효과를 발휘한다.\n\n나노머신은 부착하면 단단하게 굳어 부착물 주변에 보이지 않는 장갑을 형성한다.\n파손된 아머를 일시적으로 수리하는 데 이용되며 「탑승 유닛 내구도」나 「병사의 체력」을 회복시킬 수 있다.\n\n나노머신은 제작이 어려워 공급량이 한정적이기 때문에 재장전이 불가능하다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15008",
+        "ids": [
+            "040061002AB15008"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "레인저 전용 무기 「에어리얼 리버서 M0」",
+        "nsuId": 70050000082827,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/73d8f724c315d28517d100eb11c6608c915bd912bfa4958ce3ff6a6415569b4c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2351dcdaaa9a2ced1839010571fb40601cf3a298224c400593b4d5a3a64d2cbd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8fe3052245ab227f5b6be7f2abeb5aa3714782e9c8ffb9d29903b2c974c692b3.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082828": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ab11aa842a29d0aa8600059e474e8e2733bc03d946e1f42618637c6c7e18815f.jpg",
+        "category": null,
+        "description": "조준경이 파손된 대구경 저격총.\n강력한 파괴력과 관통력을 가지고 있다. 물체를 관통하기 때문에 사격 선상에 있는 모든 것에 대미지를 입힐 수 있다. 사거리와 정확도 모두 우수하다. 단, 관통력을 높여 주는 특수 장전 장치 때문에 쏠 때마다 탄환을 장전해야 한다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15006",
+        "ids": [
+            "040061002AB15006"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "레인저 전용 무기 「MR98 팽 Broken」",
+        "nsuId": 70050000082828,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/26e83c0bb4a89ccd44b4cf69a9230f5ab0c56361204ae99c47ef200b50e1a040.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/95343e4b08f2f8c8c3dfec9761eee330b727a26d5533dd053a7b70a656e0eaae.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/91a809aaa2496ae2f429d2245a12c9f7410bfb0af1f63146502ff366591ab0ec.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082829": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/50712b5bab1c4e338d15e34c36937896a0e08e9387c013ca062da68e5d4691b4.jpg",
+        "category": null,
+        "description": "포격 전용으로 조정된 특수한 스켈레톤. 반동 흡수용 스태빌라이저를 탑재하여\n사격에 필요한 성능이 강화되었다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB1500E",
+        "ids": [
+            "040061002AB1500E"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "펜서 전용 강화 파츠 「거너즈 스켈레톤」",
+        "nsuId": 70050000082829,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/97c85ffb21793f4fba78bfa00e6f661b45e792fd2ea0552f7c0ecc345b2f9400.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2d2ed2122c38a0db9ff416346f94d785a787822fc82b47c01bb4beedda01750c.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082830": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7cbfba11f930310627bb8dca23f21df41c9d09a328634d9a9433f1b7fdc6ff83.jpg",
+        "category": null,
+        "description": "화학 폭탄.\n여러 가지 화학 물질이 들어간 캡슐을 투척한다. 착탄 시 화학 물질이 서로 섞이며 부식성 가스를 발생시킨다.\n부식성 가스는 한동안 잔류하며 부근의 물체를 천천히 녹인다.\n\n인체뿐만 아니라 기계도 파괴하는 탓에, 위험한 화학 무기로 분류되어 조약을 통해 금지되었다.\n그러나 전황이 악화함에 따라 전시 특례로서 사용이 허가되었다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040061002AB15007",
+        "ids": [
+            "040061002AB15007"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "레인저 전용 무기 「A60 바이너리탄」",
+        "nsuId": 70050000082830,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4a9d520ea932b88b2226b6e1f3359f8fff18a32e3e0903ee308bc2cf3b51abd3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4dab0693d032379d3f8e502c2f8a8db37d64a956c542d39bf02115b72e802602.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/04d182e6eb5c5774a3df77e3deac65805d13a26dd6b7e20ca87f8393c1f9cb8d.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70050000082924": {
@@ -796948,7 +797907,7 @@
     "70050000085511": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fb435ddd972a79a62a9ede26905a68e48dc2ace37434458936b52776ca31fee4.jpg",
         "category": null,
-        "description": "Power-Up Kit은 Daisenryaku SSB 2(Nintendo Switch™2 버전)용 다운로드 콘텐츠입니다. 육성한 부대를 이어 가며 총 30개 맵을 공략하는 캠페인 모드, 추가 생산 타입 \"Pakistan\", 추가 BGM 등이 포함됩니다.\n\n캠페인 모드에서는 생산 타입을 선택하고 부대를 육성하며 5개 작전 구역을 공략합니다. 맵을 클리어하면 생산할 수 있는 새로운 병기가 늘어나며, 육성한 부대를 다음 전장으로 이끌어 전력을 발전시킬 수 있습니다.\n\n수록 내용:\n- 캠페인 모드\n\n- 추가 생산 타입 \"Pakistan\"\n\n- 추가 병기\n  - Haider\n  - Al-Khalid\n  - Hamza Armored Vehicle\n  - SH-15 Wheeled 155mm SPH\n  - Fatah MLRS\n  - Alamgir\n  - Tughril-class Frigate\n  - Jinnah-class Frigate\n  - Hangor-class Submarine\n  - Guerrilla Infantry\n\n- 추가 맵\n  - Battle of Yashima\n  - Battle for Hokuriku\n  - Battle of Dannoura\n  - Battle for Tohoku\n  - Battle for Kyushu\n  - Battle for Hokkaido\n  - Battle for the Highlands\n  - Eastern Plains Battle\n  - Mountain Campaign\n  - Battle of the Strait\n  - Southern Seas Campaign\n  - Tengen Campaign\n  - War of Independence\n  - Mexican-American War\n  - Siege of Vicksburg\n  - Battle of the East Coast\n  - Cuban Missile Crisis\n  - Across the Bering Strait\n  - Far East II\n  - Signal Fires of Gyerim\n  - Talons and Fangs of Garuda\n  - Storm Clouds Over the Malacca Strait\n  - Crossroads of the Archipelago\n  - Mekong Twilight\n  - Battle for Citadel Albion\n  - Battle for Iron Heritage\n  - Battle of Hürtgen Forest\n  - Alpine Triangle\n  - Compass of Four Kings\n  - Rhineland Breakthrough\n\n- 추가 BGM\n  - Markhor of the Cliff\n\n- 특전(게임 내에서 사용할 수 있는 병기)\n  - Power-Up Kit 특전: XB-70 Valkyrie",
+        "description": "Power-Up Kit은 Daisenryaku SSB 2(Nintendo Switch™2 버전)용 다운로드 콘텐츠입니다. 육성한 부대를 이어 가며 총 30개 맵을 공략하는 캠페인 모드, 추가 생산 타입 \"Pakistan\", 추가 BGM 등이 포함됩니다.\n\n캠페인 모드에서는 생산 타입을 선택하고 부대를 육성하며 5개 작전 구역을 공략합니다. 맵을 클리어하면 생산할 수 있는 새로운 병기가 늘어나며, 육성한 부대를 다음 전장으로 이끌어 전력을 발전시킬 수 있습니다.\n\n수록 내용:\n- 캠페인 모드\n\n- 추가 생산 타입 \"Pakistan\"\n\n- 추가 병기\n  - Haider\n  - Al-Khalid\n  - Hamza Armored Vehicle\n  - SH-15 Wheeled 155mm SPH\n  - Fatah MLRS\n  - Alamgir\n  - Tughril-class Frigate\n  - Jinnah-class Frigate\n  - Hangor-class Submarine\n  - Guerrilla Infantry\n\n- 추가 맵\n  - Battle of Yashima\n  - Battle for Hokuriku\n  - Battle of Dannoura\n  - Battle for Tohoku\n  - Battle for Kyushu\n  - Battle for Hokkaido\n  - Battle for the Highlands\n  - Eastern Plains Battle\n  - Mountain Campaign\n  - Battle of the Strait\n  - Southern Seas Campaign\n  - Tengen Campaign\n  - War of Independence\n  - Mexican-American War\n  - Siege of Vicksburg\n  - Battle of the East Coast\n  - Cuban Missile Crisis\n  - Across the Bering Strait\n  - Far East II\n  - Signal Fires of Gyerim\n  - Talons and Fangs of Garuda\n  - Storm Clouds Over the Malacca Strait\n  - Crossroads of the Archipelago\n  - Mekong Twilight\n  - Battle for Citadel Albion\n  - Battle for Iron Heritage\n  - Battle of Hürtgen Forest\n  - Alpine Triangle\n  - Compass of Four Kings\n  - Rhineland Breakthrough\n\n- 추가 시나리오 맵\n  - Operation Caribbean Shield: The Ember of Bolívar\n\n- 추가 BGM\n  - Markhor of the Cliff\n\n- 특전(게임 내에서 사용할 수 있는 병기)\n  - Power-Up Kit 특전: XB-70 Valkyrie",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -796978,7 +797937,7 @@
     "70050000085512": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b6c3e474cde9eb9e725af1546bc31eeced89c685a2f62253374cff1a52b4d69a.jpg",
         "category": null,
-        "description": "\"India\" Weapon, Map & BGM Pack은 Daisenryaku SSB 2(Nintendo Switch™2 버전)용 다운로드 콘텐츠입니다. 추가 생산 타입 \"India\", 맵, BGM을 수록하며, \"India\" 및 기존 생산 타입에도 새로운 병기를 추가합니다.\n\n수록 내용:\n- 추가 생산 타입 \"India\"\n\n- 추가 병기\n  - HAL AMCA\n  - Tejas\n  - Mi-35\n  - HAL Prachand\n  - Zorawar\n  - Arjun\n  - Bhim 155mm SPH\n  - Prithvi\n  - Visakhapatnam-class DD\n  - Shivalik-class FF\n  - Talwar-class FF\n  - Kamorta-class Corvette\n  - Vikrant\n  - Jalashwa\n  - Arihant-class SSBN\n  - Kalvari-class SS\n  - Sakura-class Patrol Vessel (Production Type: Japan)\n  - Type 100 MBT (Production Type: China)\n  - Fujian (Production Type: China)\n  - Hai Kun-class Submarine (Production Type: Other)\n  - KF-21 Boramae (Production Type: South Korea)\n  - LAH-1 Mireuon (Production Type: South Korea)\n  - Choe Hyon-class DD (Production Type: North Korea)\n  - Type 25 SSM (Production Type: Japan)\n  - NMESIS (Production Type: USA)\n  - K-300P Bastion-P (Production Type: Russia)\n  - YJ-12B (Production Type: China)\n  - Hsiung Feng III (Production Type: Other) *もしくはTaiwan（Steamの場合）\n  - SSM-700K Haeseong (Production Type: South Korea)\n  - Padasuri-6 (Production Type: North Korea)\n  - Anti-Ship Missile (Production Type: Common)\n\n- 추가 맵\n(DLC \"Power-Up Kit\"을 보유한 경우 캠페인 모드에도 추가됩니다.)\n  - Kurukshetra\n  - Tear of Ceylon\n  - Indus Watershed\n  - Impregnable Valley\n  - Sky Fortress\n  - Afterglow of Shambhala\n\n- 추가 BGM\n  - Bengal Tiger",
+        "description": "\"India\" Weapon, Map & BGM Pack은 Daisenryaku SSB 2(Nintendo Switch™2 버전)용 다운로드 콘텐츠입니다. 추가 생산 타입 \"India\", 맵, BGM을 수록하며, \"India\" 및 기존 생산 타입에도 새로운 병기를 추가합니다.\n\n수록 내용:\n- 추가 생산 타입 \"India\"\n\n- 추가 병기\n  - HAL AMCA\n  - Tejas\n  - Mi-35\n  - HAL Prachand\n  - Zorawar\n  - Arjun\n  - Bhim 155mm SPH\n  - Prithvi\n  - Visakhapatnam-class DD\n  - Shivalik-class FF\n  - Talwar-class FF\n  - Kamorta-class Corvette\n  - Vikrant\n  - Jalashwa\n  - Arihant-class SSBN\n  - Kalvari-class SS\n  - Sakura-class Patrol Vessel (Production Type: Japan)\n  - Type 100 MBT (Production Type: China)\n  - Fujian (Production Type: China)\n  - Hai Kun-class Submarine (Production Type: Other)\n  - KF-21 Boramae (Production Type: South Korea)\n  - LAH-1 Mireuon (Production Type: South Korea)\n  - Choe Hyon-class DD (Production Type: North Korea)\n  - Type 25 SSM (Production Type: Japan)\n  - NMESIS (Production Type: USA)\n  - K-300P Bastion-P (Production Type: Russia)\n  - YJ-12B (Production Type: China)\n  - Hsiung Feng III (Production Type: Other)\n\n  - SSM-700K Haeseong (Production Type: South Korea)\n  - Padasuri-6 (Production Type: North Korea)\n  - Anti-Ship Missile (Production Type: Common)\n\n- 추가 맵\n(DLC \"Power-Up Kit\"을 보유한 경우 캠페인 모드에도 추가됩니다.)\n  - Kurukshetra\n  - Tear of Ceylon\n  - Indus Watershed\n  - Impregnable Valley\n  - Sky Fortress\n  - Afterglow of Shambhala\n\n- 추가 시나리오 맵\n  - The Battle of Bangui: The French-Russian Secret War\n\n- 추가 BGM\n  - Bengal Tiger",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -797068,7 +798027,7 @@
     "70050000085516": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4d1fac3a3337d5ebcbe9a44d0c075b1c8c5db718fb351376a941715fabf03263.jpg",
         "category": null,
-        "description": "\"Australia\" Weapon, Map & BGM Pack은 Daisenryaku SSB 2(Nintendo Switch™2 버전)용 다운로드 콘텐츠입니다. 추가 생산 타입 \"Australia\", 맵, BGM을 수록하며, \"Australia\" 및 기존 생산 타입에도 새로운 병기를 추가합니다.\n\n수록 내용:\n- 추가 생산 타입 \"Australia\"\n\n- 추가 병기\n  - Tiger ARH\n  - CH-47 Chinook\n  - AS21 Redback\n  - Bushmaster\n  - AS9 Huntsman SPH\n  - NASAMS\n  - SEA3000\n  - SSN-AUKUS\n  - Hobart-class DDG\n  - Anzac-class Frigate\n  - Hunter-class Frigate\n  - Canberra-class LHD\n  - Collins-class SS\n  - M1A2 SEP Abrams (Production Type: USA, Australia, Other)\n  - PrSM (Production Type: USA, UK, Australia)\n  - MADIS (Production Type: USA)\n  - 2S35 Koalitsiya-SV (Production Type: Russia)\n  - S-500 Prometey (Production Type: Russia)\n  - IRIS-T SLM (Production Type: Germany, Sweden)\n  - Type 127 Frigate (Production Type: Germany)\n  - Eitan Wheeled APC (Production Type: Israel)\n  - XQ-58A Valkyrie (Production Type: USA)\n  - S-70 Okhotnik (Production Type: Russia)\n\n- 추가 맵\n(DLC \"Power-Up Kit\"을 보유한 경우 캠페인 모드에도 추가됩니다.)\n  - Blue Mountains\n  - Frontier Wars\n  - Taranaki Mist\n  - Tropical Front\n  - Ironbottom Sound\n  - Hegemony of the Ocean\n\n- 추가 BGM\n  - Kangaroo Punch",
+        "description": "\"Australia\" Weapon, Map & BGM Pack은 Daisenryaku SSB 2(Nintendo Switch™2 버전)용 다운로드 콘텐츠입니다. 추가 생산 타입 \"Australia\", 맵, BGM을 수록하며, \"Australia\" 및 기존 생산 타입에도 새로운 병기를 추가합니다.\n\n수록 내용:\n- 추가 생산 타입 \"Australia\"\n\n- 추가 병기\n  - Tiger ARH\n  - CH-47 Chinook\n  - AS21 Redback\n  - Bushmaster\n  - AS9 Huntsman SPH\n  - NASAMS\n  - SEA3000\n  - SSN-AUKUS\n  - Hobart-class DDG\n  - Anzac-class Frigate\n  - Hunter-class Frigate\n  - Canberra-class LHD\n  - Collins-class SS\n  - M1A2 SEP Abrams (Production Type: USA, Australia, Other)\n  - PrSM (Production Type: USA, UK, Australia)\n  - MADIS (Production Type: USA)\n  - 2S35 Koalitsiya-SV (Production Type: Russia)\n  - S-500 Prometey (Production Type: Russia)\n  - IRIS-T SLM (Production Type: Germany, Sweden)\n  - Type 127 Frigate (Production Type: Germany)\n  - Eitan Wheeled APC (Production Type: Israel)\n  - XQ-58A Valkyrie (Production Type: USA)\n  - S-70 Okhotnik (Production Type: Russia)\n\n- 추가 맵\n(DLC \"Power-Up Kit\"을 보유한 경우 캠페인 모드에도 추가됩니다.)\n  - Blue Mountains\n  - Frontier Wars\n  - Taranaki Mist\n  - Tropical Front\n  - Ironbottom Sound\n  - Hegemony of the Ocean\n\n - 추가 시나리오 맵\n  - The Collapse of the First Island Chain: Operation Sakishima Recapture\n\n- 추가 BGM\n  - Kangaroo Punch",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -923814,6 +924773,40 @@
         "size": 1600126976,
         "version": null
     },
+    "70070000041372": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e30622ae999cf77e00587829a8599c7b53cae134325beeb2975f8bd12c320d88.jpg",
+        "category": null,
+        "description": "『지구방위군 6 for Nintendo Switch 2 디럭스 에디션』 게임 본편과 추가 DLC가 세트로 구성된 시즌 패스를 합리적인 가격으로 구매할 수 있는 상품입니다.\n\n◆디럭스 에디션 구성◆\n・게임 본편\n・지구방위군 6 for Nintendo Switch 2 시즌 패스\n\n◆시즌 패스 대상 콘텐츠◆\n・레인저 전용 탑승 병기 「프리저 넘버 6」\n・에어 레이더 전용 탑승 병기 「에우로스 넘버 6」\n・에어 레이더 전용 탑승 병기 「네글링 넘버 6」\n・펜서 전용 무기 「전인도 영식」\n・펜서 전용 무기 「프로토 리플렉터」\n・레인저 전용 무기 「MR98 팽 Broken」\n・레인저 전용 무기 「A60 바이너리탄」\n・레인저 전용 무기 「에어리얼 리버서 M0」\n・펜서 전용 강화 파츠 「거너즈 스켈레톤」\n・추가 미션 팩 1 「Lost Days」(2027년 2월 하순 발매 예정)\n・추가 미션 팩 2 「Visions of Malice」(2027년 3월 하순 발매 예정)",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "절망의 미래를 살아라.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "지구방위군 6 for Nintendo Switch 2 디럭스 에디션",
+        "nsuId": 70070000041372,
+        "numberOfPlayers": null,
+        "publisher": "Clouded Leopard Entertainment",
+        "rating": 19,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2585a3cb21255a70ce8f7c9848b093ecb63735c5b5c97c7c707043e40ff7592a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9ae9b8ec84afeab350d9ba22275f747f712fa8f91a3cbd5a15a284d3e4c78fbf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0d4c9107b9ddf0229864de901250a32068d667b8cb3c87e437923391f51be23e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e4d06e53cbdce1885a025134198adcb74bfd98403ef586c4476ccd3b7e7ecdd8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/994174cdc40bdccabed40a9793994087ccf47bd18c9c17994af18b0e3ccca05c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9b2d17d99174e01ab9451ac50ccfdec35c83660be391db3fa35958674a30c61.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70070000041377": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dbde0a04e99c2e9ccaa1338e7c0830883f234fe79d7d92a057c7d24425918bea.jpg",
         "category": null,
@@ -924375,7 +925368,7 @@
             "https://img-eshop.cdn.nintendo.net/i/bee806f127725d5f9f91c43abf844f792148295f66db29d297095a990cbd2523.jpg",
             "https://img-eshop.cdn.nintendo.net/i/0dcc2547b11b6af02114e01895f630df5781a1f2a49f4179c690edb6085cc4a3.jpg"
         ],
-        "size": 4648337408,
+        "size": 4651483136,
         "version": null
     },
     "70070000041593": {
@@ -924634,6 +925627,40 @@
             "https://img-eshop.cdn.nintendo.net/i/40dead167c364470971ff2b2ce6f1ecff7d2ad4d848fc51e999a2bb08d818fbc.jpg"
         ],
         "size": 1635778560,
+        "version": null
+    },
+    "70070000041642": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4ad9815a6015e774b6febd99c0a33aae724cc690233e78e5cdb66b99190e7105.jpg",
+        "category": null,
+        "description": "프리미엄 에디션 구성품\n- 기본 게임\n- 의상 팩: Run Fast, Riding Sun, Yellow Leaves, Quack & Grind 스킨\n- 커리어 팩: 스케이트보드, BMX 애드온 및 리지 얼티밋 팩 (8개 이벤트 포함)\n- 프렌지 팩: Pockett car, Pockett plane, Pockett hovercraft, 쇼다운 장난감 팩(장난감 3개 포함)\n\n대규모 멀티플레이어 레이스와 진화하는 콘텐츠\n30명 이상의 플레이어들과 실력을 겨루고 좌충우돌하며 결승선에 도달하세요! 리퍼블릭은 시즌 이벤트, 신규 종목, 챌린지 등으로 끊임없이 변화를 추구합니다. 즉석 레이스, 트릭 대회, 또는 여유로운 크루 라이딩에 참여하세요. 대규모 멀티플레이어 경기장에는 언제든 뛰어들어 레이스를 즐길 만한 새로운 이유가 있죠!\n\n생동감 넘치는 심리스 오픈 월드 탐험\n자전거, 스키, 스노보드, 윙수트 사이를 빠르게 전환하며 도심의 거리와 요세미티, 자이언, 브라이스 협곡, 옐로스톤, 그랜드 캐니언 같은 미국의 상징적인 국립공원들을 누비세요.\n\n캐릭터 커스터마이징\n상징적인 브랜드부터 전설적인 스트리트웨어까지 방대한 꾸미기 아이템을 잠금 해제하고, 슬로프와 트레일을 지배하며 자신의 스타일을 뽐낼 룩을 완성하세요.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "프리미엄 에디션에는 기본 게임, 스케이트보드, BMX, Pockett car, Pockett plane 애드온과 의상 팩이 포함되어 있습니다!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "라이더스 리퍼블릭 프리미엄 에디션",
+        "nsuId": 70070000041642,
+        "numberOfPlayers": null,
+        "publisher": "Ubisoft",
+        "rating": 12,
+        "ratingContent": [
+            "폭력성"
+        ],
+        "region": null,
+        "releaseDate": 20261209,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/5dff808be77d85bee0132d8b798a93a185e40c26fec6a59676f8444737d39dd2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a24c19f40095f6344873ef1734e0f4466566f5faeac8c4909a9f1200c180338e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cdb3fc3bb17ef902b1a821e648d877f4769fa05ff4f1e19434c7564be2e276b4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/03a31e94572b6423d4a1f811ca99b4cffb51b00be205dd6da55e3fad30d88698.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0ff95698d7459c11de53968baf28ea0936b099614510ed540ed8fa483cfb416c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d91b26dad22c42a84a4a067dbe5e12ef636371f834cecde318fc440dd0e8df80.jpg"
+        ],
+        "size": 2147483648,
         "version": null
     },
     "70070000041648": {

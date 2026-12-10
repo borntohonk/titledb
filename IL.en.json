@@ -6494,7 +6494,8 @@
             "ru",
             "ko",
             "zh-Hans",
-            "zh-Hant"
+            "zh-Hant",
+            "th"
         ],
         "name": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition",
         "nsuId": 70010000096822,
@@ -6515,7 +6516,7 @@
             "https://img-eshop.cdn.nintendo.net/i/aa17491ae95046a9493e1d64f57f8c9dabc3efa163d8072ffaddb49fcdacb795.jpg",
             "https://img-eshop.cdn.nintendo.net/i/d2c3cb8964507fc116e2ee409ace71fcdca5b76f905f49aab685928fffabd64e.jpg"
         ],
-        "size": 17688428544,
+        "size": 17696817152,
         "version": null
     },
     "70010000096826": {
@@ -18252,9 +18253,9 @@
         "version": null
     },
     "70050000073729": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bf639620047d02f513c6d454ab7dd5282cb26381d088269fa4b082cc6f73796a.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5907c6cac9bac162ea036b7fca8efd37096d945e4b999bf422f362388e1f8b9e.jpg",
         "category": null,
-        "description": "Get stylish with accessories! Play dress up with Pokémon using sunglasses, bowties and more. You’ll also be able to befriend new Pokémon and decorate with new furniture.",
+        "description": "Get stylish with accessories! Play dress up with Pokémon using sunglasses, bowties and more. Set trends with new furniture and befriend even more Pokémon pals.\n\nMeet Galcremie!\nA fashion-loving Alcremie adorned with an assortment of sweets has appeared! This peculiar Pokémon who goes by Galcremie will teach you all about fashion and style.\n\nDress to impress\nHelp your Pokémon friends accessorise from head to tail with hats, ribbons and even wings. Pokémon will follow different trends too – beautiful, cool, tough and more! If you're not sure what to pick, ask Galcremie what theme is best for the occasion.\n\nSnap trendy pics!\nPicked some fashionable outfits? Set the stage with matching furniture and wallpapers, then snap some stylish photos! Add a frame and some stickers for that finishing touch.",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -18266,7 +18267,7 @@
         "isDemo": false,
         "key": null,
         "languages": null,
-        "name": "Part 2: Additional new features",
+        "name": "Part 2: Dazzling Decorations",
         "nsuId": 70050000073729,
         "numberOfPlayers": null,
         "publisher": "Nintendo",
@@ -18275,12 +18276,15 @@
             "In-game purchases"
         ],
         "region": null,
-        "releaseDate": 20270331,
+        "releaseDate": 20261209,
         "rightsId": null,
         "screenshots": [
-            "https://img-eshop.cdn.nintendo.net/i/bee76a5ecdaa2b0897309beb7b7ff4f67e54d9c13e8817b2fce92807327fade7.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/c362cd246d072ac8e0c5edfcb93cc30a8f2c3cc949451338ce1951cbabc93a53.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/7868ab55894145a03895d6086edf782b0509e6d6c1de8740d6f78b64e8aa936b.jpg"
+            "https://img-eshop.cdn.nintendo.net/i/5990bb0f054f6ca994432e06e51fec8ca380fbaa4c30c35f1597ffcf449e80b0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0c53c2305f15d5a6e0e11766b4c24439520efba11f7e17c5240ff700cad4417c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1cb642a7b6c327141b7f4c0c432a52e84383b7ebb2f537df55ba26e74b90a7f9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ae009498f267805e6ed36fbd6fc677e2628ea9d9dc55c58e59edbf1e9fee314b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6e0741aa8306a463905f520d28518b36f8d93bd4961741d0687b5d6f2a4ab54c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2e73aba291069d7e4b00d6cdd74b8ad4b65a076470405884aee328c8604f7233.jpg"
         ],
         "size": 0,
         "version": null

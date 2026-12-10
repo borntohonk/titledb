@@ -490570,10 +490570,10 @@
         "nsuId": 70010000101621,
         "numberOfPlayers": 4,
         "publisher": "Aspyr",
-        "rating": 6,
+        "rating": 10,
         "ratingContent": [
             "Comic Mischief",
-            "Mild Fantasy Violence"
+            "Fantasy Violence"
         ],
         "region": null,
         "releaseDate": 20261110,
@@ -506748,7 +506748,7 @@
         "category": [
             "Action"
         ],
-        "description": "■ Experience the story of Attack on Titan from beginning to end\n\nThis title is a compilation of the Attack on Titan game series, allowing you to experience the story from its beginning to its conclusion. The game features brand-new story developments in addition to intense new battles against the Nine Titans, who make their first in-game appearance here. Memorable scenes from previous titles have also been rebuilt to offer a fresh experience.\n\n■ Omni-directional mobility action—soar through the air and slay Titans\n\nThe omni-directional mobility action has evolved, letting you zip through the air with even greater freedom. Titans now move in more varied and unpredictable ways, posing an even deadlier threat. Together, these upgrades deliver intense battles where you read each Titan’s movements on the fly and take them down with flexible, responsive tactics. You can also turn on simple controls, so even players who aren’t confident with action games can pull off maneuvers worthy of a veteran Scout.\n\n■ Assemble your own squad and undertake deadly Exterior Missions\n\nA new feature, Special Exterior Missions, makes its debut in this title. Together with your squadmates, you will take on life-or-death missions in the vast and perilous world outside the walls. Faced with the overwhelming threat of oncoming Titans, whether you advance or retreat is a decision entrusted to you, the squad leader.",
+        "description": "■ Experience the story of Attack on Titan from beginning to end\n\nThis title is a compilation of the Attack on Titan game series, allowing you to experience the story from its beginning to its conclusion. The game features brand-new story developments in addition to intense new battles against the Nine Titans, who make their first in-game appearance here. Memorable scenes from previous titles have also been rebuilt to offer a fresh experience.\n\n■ Vertical Maneuvering Equipment—soar through the air and slay Titans\n\nVertical maneuvering has evolved, letting you zip through the air with even greater freedom. Titans now move in more varied and unpredictable ways, posing an even deadlier threat. Together, these upgrades deliver intense battles where you read each Titan’s movements on the fly and take them down with flexible, responsive tactics. You can also turn on simplified controls, so even players who aren’t confident with action games can pull off maneuvers worthy of a veteran Scout.\n\n■ Assemble your own squad and undertake deadly Exterior Missions\n\nA new feature, Special Exterior Missions, makes its debut in this title. Together with your squadmates, you will take on life-or-death missions in the vast and perilous world outside the walls. Faced with the overwhelming threat of oncoming Titans, whether you advance or retreat is a decision entrusted to you, the squad leader.",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3207be80cb7ba2d560c051ba533ece3470d88eda327349e4d21e161778f0fad7.jpg",
@@ -506785,7 +506785,9 @@
             "https://img-eshop.cdn.nintendo.net/i/78935dc6cbd8c003b27a432dceea1855012bc95d614b5addccaf2fa7eec0cda8.jpg",
             "https://img-eshop.cdn.nintendo.net/i/024f1e10b7a091073a967eae126c1c3cf37fe61431d28c70bf2620aeaa5d6c80.jpg",
             "https://img-eshop.cdn.nintendo.net/i/da45f3f341f9e8079d4894c4695121fb734a81b688f547ffe49e5dfcdccd0aec.jpg",
-            "https://img-eshop.cdn.nintendo.net/i/133850fbc728d36bd3dc9877fbf38580344a110a5b6c5bb96d6eb4f715349555.jpg"
+            "https://img-eshop.cdn.nintendo.net/i/133850fbc728d36bd3dc9877fbf38580344a110a5b6c5bb96d6eb4f715349555.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3273e98fd16bf0d9bf02fbdc8a23258f766c56910655818d02cda89a6fda71a7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/911e130fb3df222033454645337e071a255112cec393aa1ec3364beb99a298a5.jpg"
         ],
         "size": 0,
         "version": null
@@ -509579,6 +509581,48 @@
             "https://img-eshop.cdn.nintendo.net/i/63a86d0f75bfcda9791dd58750521bbb3899ce7350a3529fd168daa3dfeab024.jpg"
         ],
         "size": 248512512,
+        "version": null
+    },
+    "70010000104835": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8e74830797858dea91c978bff15021303e3836df6c7dd04d1d757d3eeaaf164b.jpg",
+        "category": [
+            "Adventure"
+        ],
+        "description": "<Story>\nJabberwock Island—once a popular tourist destination, this now uninhabited island remains oddly pristine. You and your classmates at Hope's Peak Academy have been brought to this island for a school trip. However, the fun time in the sun ends abruptly as Monokuma returns with his murderous scheme. Trapped on this island of mutual killing, your only hope of escape rests in solving the island’s mysteries. But be warned—sometimes the truth can be its own despair...\n\n<A brand-new scenario the fans were waiting for!>\nThis latest installment features an all-new storyline built on the foundation of \"Danganronpa 2: Goodbye Despair\". The original setting and cast of characters are back, but a single incident leads to an entirely new set of victims, culprits, and tricks. The new scenario offers the same volume of content as the original, delivering a complete and immersive experience.\n\n<The original scenario, now powered up!>\nAlso included is the original \"Danganronpa 2: Goodbye Despair\" scenario, adapted to modern platforms with updated visuals and refined presentation. Enjoy the thrilling story with beautiful new graphics and quality-of-life improvements!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/894890849ad6f97d37c5705f30c4fbcc34519d208f441137b03e9a875f88482e.jpg",
+        "id": "040084B02512E000",
+        "intro": "Featuring an all-new storyline based on \"Danganronpa 2: Goodbye Despair\"!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Danganronpa 2x2",
+        "nsuId": 70010000104835,
+        "numberOfPlayers": 1,
+        "publisher": "Spike Chunsoft US",
+        "rating": 17,
+        "ratingContent": [
+            "Blood",
+            "Intense Violence",
+            "Sexual Themes",
+            "Strong Language"
+        ],
+        "region": null,
+        "releaseDate": 20270114,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/f31e28a93014bacac3018e5d858a5c80928ffc08d1c0ca7e45ad8de2bca67f53.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9e9201e12f149535b2862060cfd51f21dc0239cbfa37c57737c9a9f1aa086f26.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d349c6d3052b138b7645e03d4eb79137122041e5751befac243b93bb620ca694.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4915dbe61c692a9e7a3f74c4766d4246874bf555a3b8b5af9ba6fec65b2e9b95.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eb51ded2d19c8b3ad908e24b795420379352a588cfb0e99e8c47301611ecba17.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/42970cbdd6d97d9404e7ef9604379e6927228c92643a88e703e4390842178fa7.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000104837": {
@@ -528593,6 +528637,54 @@
             "https://img-eshop.cdn.nintendo.net/i/93380384111cd57cda9f73714bc3feb756c4ce4fc7079884b83023af90672731.jpg"
         ],
         "size": 0,
+        "version": null
+    },
+    "70010000108838": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fb4ecd1d2084c7ae3609b8cce6170c15eff555cbc9e5a77561ceac0472ef89e4.jpg",
+        "category": [
+            "Shooter",
+            "Party"
+        ],
+        "description": "BANG! BANG! BANDITS, the party-style gun shooting game that the whole family can enjoy, is now available as the Nintendo Switch™ 2 Edition!\n\nSet in a bright and pop world with simple controls anyone can master, this title has been further powered up by the performance of the Nintendo Switch 2.\n\nWith new support for GameShare, you can now easily play together not only with those nearby but also with people far away. Furthermore, the visuals have evolved to be even more beautiful and vivid! Enjoy an even more thrilling gameplay experience on a high-impact screen with silky-smooth motion.\n\n■Intuitive controls that require zero explanation! Anyone can play immediately!\nSimple controls: just hold the Joy-Con™ in one hand as a handgun and aim and shoot at the enemies on the screen!!\nAutomatically move around the field, aim and shoot at all the enemies that appear, and collect lots and lots of coins!\nThere is no bullet limit, so you can fire as much as you want!\nThere's nothing to it, just shoot away!\n\n■12 types of stages x 2 leagues, for a lot of fun to be had!\nThe Normal League, where the battles take place, has 12 stages with different characteristics, including jungles, urban areas, ruins, and caves.\nOnce you've conquered all the stages in the Normal League, you can challenge the Wild League, which is the most difficult mode available!\n\n■Unique enemy characters run amok all over the screen!\nDefeat the Goomin that attack you one after another, and defeat the evil boss waiting at the end of the stage!\n\n■Enjoy 2 different ways to play: Challenge Mode and Battle Mode!\nStart with low-class stages in Challenge Mode and then conquer the most difficult stages.\nYou can play alone or in a team of 2 to 4 people! If each player has a Joy-Con, you can enjoy competitive play, such as single battles (individual battles) where 2-4 players compete for the highest score, or team battles where 2 teams of 2 players compete for the highest score!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/9b84a7aacdd1fe7fa5febe35aaa9bf691f98a4e4f31f40ea0b99c3f7d9570d14.jpg",
+        "id": "010052E01F8FC000",
+        "intro": "Bang bang away! It feels great!\nA new party-style shooting game that can be enjoyed by both children and adults is now available!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "BANG! BANG! BANDITS Nintendo Switch 2 Edition",
+        "nsuId": 70010000108838,
+        "numberOfPlayers": 4,
+        "publisher": "NIPPON COLUMBIA",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261207,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7bc4e1120917cbcce5868493063e99b9993d01851e01dc120b5c7b45f9aacefa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fee89ef71321a06288ac6667e4ed8c6be5ab3249071fe323aeb1a259cb5bd7a2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/66a1d6054881a0207c33048486162b534b828e79bcd7fbdd33085cfa5cc39fb9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8d4b302841025ebedfeeacd965b2cf4a1354710a8e37a95726ac0580b31b833d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5509329059b7a8540d76c8abbefca18435627924e1bcaf24a2b12d0301044010.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9a6a7e7ae9447f9ada6a27afeba861faea00bcb04b51a9f99d141f445cb807cc.jpg"
+        ],
+        "size": 4256169984,
         "version": null
     },
     "70010000108861": {
@@ -578434,6 +578526,54 @@
         "size": 2513436672,
         "version": null
     },
+    "70010000118994": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2b2298f3a33b1f8827cd9b11317dd0383e408c75dcf05a61d2e374c021151fbb.jpg",
+        "category": [
+            "Music",
+            "Party",
+            "Multiplayer",
+            "Simulation"
+        ],
+        "description": "Stage Tour is the next evolution of music rhythm games. Build your band, hit the stage, and go on tour. Featuring one of the largest launch soundtracks in the history of the genre, there's never been a better time to step into the spotlight.\n\nBUILD YOUR BAND\nUnlock and collect over 180 authentic Gibson®, Epiphone® and Kramer® guitars through Stage Tour's official partnership with Gibson. Complete your lineup with over 50 unique bandmates, each with their own personality and unlockable cosmetic variants, and create a stage presence that's uniquely yours.\n\nHIT THE STAGE\nSupports Lead Guitar, Groove Guitar/Bass, Drums, Vocals and controller for 4-Lane and 5-Lane Arcade Mode. Pick up your instrument of choice and choose from Easy, Medium, Hard, or Expert difficulties. Or, Expert Plus on Drums.\n\n90+ OFFICIALLY LICENSED SONGS\nRock out to a launch setlist spanning six decades of music, featuring Metallica, The Rolling Stones, Red Hot Chili Peppers, Olivia Rodrigo, blink-182, Paramore, Slipknot, Muse and more!\n\n180+ COLLECTIBLE GUITARS\nDiscover, unlock and collect more than 180 authentic in-game Gibson®, Epiphone® and Kramer® guitars throughout Stage Tour.\n\nGO ON TOUR\nTake on the all-new roguelite Tour Mode, where every run brings new choices, challenges and opportunities for your band, creating an endlessly replayable experience.\n\nPLAY TOGETHER\nTake the stage solo or with a band in cooperative multiplayer with local or online play, including cross-platform play. Mix and match instruments in any combination and play together your way.\n\nBUILD YOUR BAND\nChoose from 50+ unique bandmates and build a lineup that reflects your style. Mix, match and make your band your own.\n\nMORE WAYS TO PLAY\nJump into Quickplay, sharpen your skills in Practice and Judgements, or keep things casual with Karaoke.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/99d47ff7707aed7f3e5954f6ac4667e69421e28bba422e87ff38f9f6b568b4cb.jpg",
+        "id": "0400C9402741A000",
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "pl"
+        ],
+        "name": "STAGE TOUR",
+        "nsuId": 70010000118994,
+        "numberOfPlayers": 4,
+        "publisher": "RedOctane Games",
+        "rating": 13,
+        "ratingContent": [
+            "Lyrics",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261209,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b395bdd66cd28ea58f3859b1b113e8f205ecb0012fd30f360deafe5c0f1a2197.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6bc0f401219612e3679bfc4dcef9165ae82e9a392ec28b9257209294dd854185.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b984e13f253885c90bb1eb9bef2c0742befd2bcb441d0fd7ee580bda0d70a263.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bda340048a618b87e366bc273b5696e90e764b2f6a248b8826d94a689f068bb7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/20d7cf79a4923f81f08b1473b3fb52f68b86c59751ba8200d136c9133ae4deee.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/db3085b24be1a3005a260d52e1cead97d245f4b3d2a2efb4598494909653cf19.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000118996": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b87d4b580750b328912bd85196303ac9b7712846cbb710e78980525d0789025a.jpg",
         "category": [
@@ -579853,7 +579993,7 @@
         "name": "Cities: Skylines - Expanded Edition",
         "nsuId": 70010000119229,
         "numberOfPlayers": 1,
-        "publisher": "ParadoxInteractive",
+        "publisher": "Paradox Interactive",
         "rating": 6,
         "ratingContent": [
             "In-Game Purchases"
@@ -584554,8 +584694,8 @@
         "description": "Experience the pinnacle of adventure with Tomb Raider: Legacy of Atlantis, a stunning reimagining of the 1996 genre-defining game.\n\nAs Lara Croft, harness your wits and athleticism to explore exotic locations lost to time—from the jungles of Peru to the ancient ruins of Greece, the deserts of Egypt, and a mysterious Mediterranean island shrouded in myth. Traverse treacherous landscapes, solve deadly contraptions, and face lethal predators as you hunt for the scattered pieces of the Scion, an artifact of immeasurable power.\n\nWhether you're a veteran raider or new to Lara's world, Tomb Raider: Legacy of Atlantis delivers jaw-dropping visuals powered by Unreal Engine 5, modern game design, and new surprises, while honoring the spirit and atmosphere of Lara Croft's debut adventure.",
         "developer": null,
         "frontBoxArt": null,
-        "iconUrl": null,
-        "id": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7dfec6c37f9da89c29166383d79678adfe6ff346c0376e2ae7b8faf7cbdc656a.jpg",
+        "id": "0400A0A02767C000",
         "intro": "A stunning reimagining of Lara Croft's 1996 debut adventure.",
         "isDemo": false,
         "key": null,
@@ -589044,7 +589184,6 @@
             "Blood and Gore",
             "Drug Reference",
             "Intense Violence",
-            "Nudity",
             "Sexual Themes",
             "Strong Language",
             "Users Interact"
@@ -593972,7 +594111,7 @@
             "Board Game",
             "Strategy"
         ],
-        "description": "Build magical landscapes, raise spooktacular landmarks, and craft a monsterrific paradise for friendly beasties. Design a carefree, scare-free world of spooky delights. \n\nBuild the most beautiful worlds you can or try to construct the highest-scoring kingdoms. It’s entirely up to you! \n\nA MODE FOR EVERY MOOD \n\nFangtopia Mode - Jump right in and craft delightfully spooky worlds in short, restful sessions \nGhoulish Mode - Settle in and build bigger, bolder worlds with a wider spread of tile types   \nIsland Mode - Connect an ocean of archipelagos by laying down railway track tiles for the Ghost Train\n\nHOW TO PLAY\n\nMATCH TILES\nPlace land tiles from a stack, connecting terrain of the same type to score points and expand your kingdom. Watch as your world grows into a hauntingly beautiful landscape filled with misty mountains, dark woods, ghostly railways, snaking rivers, charming towns, and more! \n\nBUILD LANDMARKS\nMeet score goals to acquire a wide array of weird and wonderful landmarks, then complete their special objectives to unlock more tiles and expand your world. What new and devious discoveries will you make as your kingdom expands?  \n\nDISCOVER MONSTERS\nComplete portal objectives to draw friendly monsters into your world, then place their habitats! Where does the werewolf's forest belong? Which mountain cluster is just right for the yeti? All manner of quirky creatures are out there, just waiting to find their perfect home! \n\n\nALL TREATS, NO TRICKS\n\n-100% scare-free: Fangtopia’s fiends are friendly, not frightening! \n-No time pressure: Relax and build your world at your own pace \n-Collect them all: Unlock over 100 unique titles for your kingdom \n-Global & Friends leaderboards: Compete for the crown of Fangtopia \n-Interactive sticker book: Fulfil special goals to grow your cozy collection \n-ASMR Audio Mode: Relax your senses and switch on ASMR settings for added comfort",
+        "description": "Build magical landscapes, raise spooktacular landmarks, and craft a monsterrific paradise for friendly beasties. Design a carefree, scare-free world of spooky delights. \n\nBuild the most beautiful worlds you can or try to construct the highest-scoring kingdoms. It’s entirely up to you! \n\nA MODE FOR EVERY MOOD \n\nFangtopia Mode - Jump right in and craft delightfully spooky worlds in short, restful sessions \nGhoulish Mode - Settle in and build bigger, bolder worlds with a wider spread of tile types   \nIsland Mode - Connect an ocean of archipelagos by laying down railway track tiles for the Ghost Train\nCreative Mode - No goals, just ghouls! Build a world without limitations using unlocked landscape tiles\n\n\nHOW TO PLAY\n\nMATCH TILES\nPlace land tiles from a stack, connecting terrain of the same type to score points and expand your kingdom. Watch as your world grows into a hauntingly beautiful landscape filled with misty mountains, dark woods, ghostly railways, snaking rivers, charming towns, and more! \n\nBUILD LANDMARKS\nMeet score goals to acquire a wide array of weird and wonderful landmarks, then complete their special objectives to unlock more tiles and expand your world. What new and devious discoveries will you make as your kingdom expands?  \n\nDISCOVER MONSTERS\nComplete portal objectives to draw friendly monsters into your world, then place their habitats! Where does the werewolf's forest belong? Which mountain cluster is just right for the yeti? All manner of quirky creatures are out there, just waiting to find their perfect home! \n\n\nALL TREATS, NO TRICKS\n\n-100% scare-free: Fangtopia’s fiends are friendly, not frightening! \n-No time pressure: Relax and build your world at your own pace \n-Collect them all: Unlock over 100 unique titles for your kingdom \n-Global & Friends leaderboards: Compete for the crown of Fangtopia \n-Interactive sticker book: Fulfil special goals to grow your cozy collection \n-ASMR Audio Mode: Relax your senses and switch on ASMR settings for added comfort",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7895261ec09b8bfc39e0f4b1c6d95b6aa897fefbac080d1020549e42392430f9.jpg",
@@ -616081,6 +616220,56 @@
         "size": 260046848,
         "version": null
     },
+    "70010000126735": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d3e4c16c2c5595a2478536a87f01b72a32454472e3bdfadb71bea02cd005fcbf.jpg",
+        "category": [
+            "Adventure",
+            "Action"
+        ],
+        "description": "Now available on Nintendo Switch™ 2, Ancestors: The Humankind Odyssey is a third-person open world survival game set during the dawn of humanity. New additions include documentary-style narration, a feature-rich photo mode, and quality-of-life improvements.\n---\nAncestors: The Humankind Odyssey is a third-person open world survival game where you Explore, Expand, and Evolve to advance your clan to the next generation in this exhilarating adventure from Panache Digital Games.\n\nEmbark on the most incredible odyssey known to humankind: human evolution. Spanning from 10 million to 2 million years ago, begin your journey, before us, in Neogene period Africa. Explore a beautiful yet ruthless world, from swinging through tree branches in the jungle to stalking prey across the golden savannah grasslands. Decide what attributes to learn and hone in order to pass down knowledge to future generations, from crafting tools to enhancing evasive tactics against predators. Just like real life, make sure to eat, drink, and sleep to stay alive and have the energy to face any danger that may come your way.\n\nGrow your clan and find strength in numbers as you progress through critical evolutionary stages of human evolution. Your choices will write your clan’s story and determine if you can survive your evolution.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/aefa46084d2a4eb8cdfbdc08e2356801c24cc76faad19ba2c8129126904c90ea.jpg",
+        "id": "04008C7028508000",
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Ancestors: The Humankind Odyssey",
+        "nsuId": 70010000126735,
+        "numberOfPlayers": 1,
+        "publisher": "Fictions",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Partial Nudity",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261208,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/316972c9ed6b7626f80f58510c3a31044f6f991a64e0fbbaccc77be578cf5979.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/20cfeadd9739182cfc66d3d5f61c4b73760ed247c25a221c22702ea27f7ec689.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b1a619235fc595df0a025643584013e233ebe8d569e7e7ddf6970cfde26bfc7a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7d45df21e039cedb7d04bf554f17a41b234dfbae63bdefe6fb0ac08d7815da70.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000126741": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4670a5877b08884a7ff4f253ece7935445035f9149764b9fa4557d4244a473f3.jpg",
         "category": [
@@ -622805,6 +622994,45 @@
         "size": 0,
         "version": null
     },
+    "70010000128221": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7dea4167f7f7d7e55389cecbe18fab7a42f15eddc2f5642205f7aa77f92a40b1.jpg",
+        "category": [
+            "Action"
+        ],
+        "description": "*This title uses the Japanese ROM, but all in-game text is in English, as the game was originally designed with English in-game text.\n\n\"FRONT LINE\" was released by TAITO in 1985 for an 8-bit home console.\nCarry a Pistol and Hand grenade, master driving the Armored vehicle and Tank, overcome numerous obstacles, and advance toward the Enemy camp!!\n\nThe Enemy camp lies beyond the Valley, Field, and Bridges. After reaching it, blow up the innermost part of the Enemy camp with Hand grenade to clear the game.\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/96e260efab8a172dd958d8ca1ee710586302648c955fc65886a51f0204cd8e78.jpg",
+        "id": "0400D2B028AB8000",
+        "intro": "The intensity of the frontline and the fierce battles will captivate you.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Console Archives FRONT LINE",
+        "nsuId": 70010000128221,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 10,
+        "ratingContent": [
+            "Fantasy Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4f838edc6dd9dc6de3343d60e6f5b37caf7eea3c151dbd53651a88bcdbaafa81.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c51b805fd90701eb5013cb141581914b06d7c55ca729c7e208fb0ecde263a608.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4f453c17808943ea83a64250fa31d0ff12e55cf45f057a80ea3ca030c4bbb754.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e1c5dbe398b7decb97c449a39b7db6228aaf1cafb46902560959a0cbbaa0f9fe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/06e53a0812d8c7262f7ef6aa07d71978cbe36045eea7eb6ff6b5c32bb3324d27.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2e62aa90f0fdb77ceb8d1dc1b3fd71b59e5314a62154a4c889c00884ba380c3e.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000128227": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3a18a5a9818af1166e4f93e3413e3a34a0e3457a7a37b3f5118813eb53ca0695.jpg",
         "category": [
@@ -623941,6 +624169,57 @@
             "https://img-eshop.cdn.nintendo.net/i/5e88ac9666ad4322d8ad659be7ceb01c31bdc27c6bcbcb83d9ca7db10ba7e175.jpg"
         ],
         "size": 72351744,
+        "version": null
+    },
+    "70010000128615": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0cc2a124aebdd8784ddf5b07df1134641daa3f9cdc2f9f27fff68f7aaa81c8dc.jpg",
+        "category": [
+            "Simulation",
+            "RPG",
+            "Adventure",
+            "Multiplayer"
+        ],
+        "description": "It’s time to leave big-city life in Pokyo behind and start a new chapter of your life on Coral Island!\n\n\nBe who you want and create the idyllic farm of your dreams, where you’ll tend crops, nurture animals, and build a bond with the natural world around you. Help revitalize the nearby town and its surrounding coral reefs, and forge relationships with a vibrant community of more than 70 fellow people who call Coral Island home.\n\n\nFarm. Decorate. Craft. Explore. Relax. Your future—and the future of Coral Island—is what you make of it.\n\n\nBuild Your Dream Farm\nTransform your overrun land on Coral Island into a lush and lively dreamscape—you decide what to build, what crops to grow, and which animals you’d like to tend.\n\n\nWrite your own story:\nThe story changes with each season, but life goes with the flow. Spend your days exploring, or build a life with someone special. Save the seas, brave the caves, or focus on your farm. It’s up to you!\n\n\nMultiplayer Farming:\nTeam up with up to 3 friends (4 farmers total) to build the farm of your dreams! Grow crops, share resources, and uncover local mysteries together. Whether you're farming, fishing, or exploring—life’s better with friends!\n\n\nBe yourself:\nChoose from a wide variety of outfits, accessories, and physiques—you’ll find plenty of options to express yourself, find your style, and be whoever you want to be.\n\n\nBefriend a diverse cast of islanders:\nGet to know the 70+ characters from all walks of life who live on Coral Island. Converse with them, find out more about their interests, and try to impress them with just the right gift.\n\n\nFind that special someone:\nMeet 25 singles who are ready to mingle! Build relationships, sweep them off their feet, and find the one—and when you’re ready, embark on a new chapter of your story together at the farm.\n\n\nRestore an island once paradise:\nMake Coral Island a better place for everyone! Take part in community projects to liven up the town, expand the local museum, and discover how to restore heritage sites. Increase the town's rank and  your community will thrive!\n\n\nCatch of the day:\nIsland living has a lot of perks, including being just a stone's throw away from fun activities like hunting for insects and catching fish.\n\n\nDive the ocean & mine the caverns:\nGo diving to restore the coral reef, or mine precious gemstones in the cavern. Whatever you decide to do, you’ll find loot to hone your tools and upgrade the quality of your livestock and crops.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8d9fec020a4fd8c13530f688ccb208b47b7ca3ec5d12fc94ebc4c18b06cfbd5b.jpg",
+        "id": "0400823028B8A000",
+        "intro": "Coral Island is a vibrant, laid-back farm sim reimagined with multiplayer!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "ko",
+            "zh-Hans",
+            "th"
+        ],
+        "name": "Coral Island",
+        "nsuId": 70010000128615,
+        "numberOfPlayers": 1,
+        "publisher": "Balor Games",
+        "rating": 10,
+        "ratingContent": [
+            "Alcohol Reference",
+            "Comic Mischief",
+            "Fantasy Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261207,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/11aca29a78f5c720927e6c9c37a1c7c278fc893b4808ddff8ed8e0bdb7d3a2b7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4588ffdc980509ad770598cd311ac90495ab4efb8bb2bc9cfc82bc7ee8cc4371.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3165693f75bd2d99799354a483914ba5b659172aa9a294b42bad8e4a13e58bed.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/63102bce56297931a20683c66fb7f762f27723b5cb35439af6dc0247e328af00.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/680798f6322b67a3fa89ca47b5df3139103670825ec992f0e3e4a2d1dad35776.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5790255e057be6edb37c26fbd59b924020f0bb8acb870d802030d82188076e56.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000128620": {
@@ -629828,7 +630107,7 @@
         "description": "Glide through pastel clouds, heal troubled spirits along the way, and design your own home nestled high on a mountain peak. Befriend strangers around a warm campfire, or share memories while lazily fishing in the sky with a friend.\n\nIn Spirit Crossing, you can play together or by yourself, for as long as you like. Each stranger you befriend blooms into color, revealing the unique person behind their gray shadow.  Make a friend, or just quietly share the same little corner of the world. Our game is built around small acts of kindness, and the way even brief connections can make us feel a little less alone.\n\nShow off your style with hundreds of hairstyles, dyes, head coverings, prosthetics, and mix-and-match outfits, then bring it all to life with dozens of expressive emotes. Come as you are, or try on someone new! Then design the ultimate space to host your friends, from cozy cottage to full-blown castle. Fill it with enough furniture, plants, rugs, lamps, and tiny trinkets to ensure no shelf goes tragically undecorated.\n\nFrom Spry Fox:\nSpirit Crossing has been in development for over five years. At the heart of this project is our belief that games should bring people together, encourage kindness, and reduce loneliness in this chaotic world we live in.",
         "developer": null,
         "frontBoxArt": null,
-        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/487f09db64cdef29a031e87597847b16630e0bc1033a1cedee899b1d377acb8d.jpg",
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/16aed1034a3c714984b598f67573e4179845d97e0e1dccf6f957bcd068b93e59.jpg",
         "id": "040062B028E76000",
         "intro": "Welcome to your strange new home.",
         "isDemo": false,
@@ -630079,6 +630358,52 @@
             "https://img-eshop.cdn.nintendo.net/i/5912d77992142370796ca32cac23d62513065c3ac4633276778ce15ef3584806.jpg"
         ],
         "size": 551550976,
+        "version": null
+    },
+    "70010000129998": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/675d067c3d3adb922c5622874590c3b773aa63f530eeb3a7bf4f7c78ed1bb996.jpg",
+        "category": [
+            "Shooter",
+            "Fighting",
+            "Arcade",
+            "Other"
+        ],
+        "description": "Several years after the tragedy of the previous game—\nAn apprentice Grim Reaper and a Vampire Hunter.\nTheir intersecting fates open the doors to a new battlefield.\nThe abyss of an \"Urban Fantasy\"\nencroaching upon everyday life... now manifests.\n\nShikhondo Act II begins on a brand-new stage!\n\n\n▶ The \"Soul Collect\" System\nUnleash your power all at once to obliterate your enemies with the ultimate skill: \"Soul Collect.\"\nThe thrilling tension and the sheer exhilaration of unleashing overwhelming firepower will deeply immerse you in the world of Shikhondo.\n\n▶ A Mesmerizing Dance of Bullets! Boss Battles\nAt the end of each stage, captivating bosses with diverse and unique designs await.\nWill you be able to survive these fierce battles to the bitter end...?\n\n▶ Diverse Game Modes to Expand Your Experience\n・Local Co-op Play: Supports 2-player simultaneous play. On the Nintendo Switch™ 2, you can easily share a controller to enjoy the game together anytime!\n・Mouse Control Compatibility: Compatible with mouse controls, allowing for even more precise control and gameplay!\n・Dual Mode: A single-player mode where you can swap between two characters on the fly.\n・Boss Rush Mode: Take on a relentless gauntlet of formidable foes with no time to catch your breath!\n・Music Room: Take a break and relax while listening to the game's beautiful soundtrack.\n\nFurthermore, we've implemented a wide range of difficulties—from \"Novice\" for series beginners who want to comfortably enjoy the story, to \"Extreme\" for veterans looking to push their limits.\nIt has been crafted as a title that anyone can truly enjoy.\n\nFully Voiced by a Stellar Cast!\n・Grim Reaper            CV: Ikumi Hasegawa\n・Vampire Hunter        CV: Yoshino Aoyama\n・Sister Maria             CV: Sayumi Suzushiro",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/fb462c5c43b654ffc341d24eb8ef4350201bcea25a75a313c33da13656b42d8f.jpg",
+        "id": "0400386028EE8000",
+        "intro": "When the girl reached out her hand,\nthe soul of the other girl took it.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Shikhondo: Blue Pieta",
+        "nsuId": 70010000129998,
+        "numberOfPlayers": 2,
+        "publisher": "CFK",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/62437e5f8a524c7d2221b701086b0c34881db8731432fefc2a1ef44a0657e5e5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c6eb65f84592e931193390f39aa47d7a9d4b7799014a1cb239c829260f0e2257.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3d896ffe76fb9cab3090b0c46f206c5eded973013fd3c532dc5c0b672e63c4e3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8a759f1df82021ef32b8a3376f86ace3616a722a715ee7ad4f7ea8c49cea5687.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0adc9bcdd6a102e3fea41f2fcfe88fec88559aeec6f7ae50e3a44198c4c3b2fc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4db52548f12c65c3cd2f59b1e3f53152136b16db4db9cdc3e65d3f58c858f7e2.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000130003": {
@@ -630422,6 +630747,53 @@
             "https://img-eshop.cdn.nintendo.net/i/95e94231cb7ff48896515295f3728ba56f254ce367b046b7891f4079c6e33f3d.jpg"
         ],
         "size": 5980028928,
+        "version": null
+    },
+    "70010000130076": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/689f2fa831c529ccb52e00d4deec72de68863f8d69dd790ccef2e01191f6c265.jpg",
+        "category": [
+            "Simulation",
+            "Puzzle"
+        ],
+        "description": "Receive and sort deliveries, examine labels for mistakes, and automate to maximise warehouse efficiency. Upgrade and expand your warehouse to build your parcel empire!\n\nINSPECT\n• Examine parcel labels for weight, destination, cargo type and more.\n• Key-in or scan barcodes, and dissect parcels for contraband.\n• Approve or deny parcels against ever-changing criteria.\n\nAUTOMATE\n• Automate label inspections using advanced processing and detection machines.\n• Increase warehouse throughput using conveyor belts and storage systems.\n• Build complex systems to maximise warehouse efficiency.\n\nSORT\n• Categorise and store parcels by cargo type and approval status.\n• Route parcel exports via the correct cargo type and ensure they ship on a suitable day.\n• Design complex storage and extraction systems with loaders and unloaders.\n\nEXPAND\n• Expand your warehouse to unlock new delivery bays and receive even more parcels.\n•  Acquire licenses and upgrade your equipment to earn more money per parcel.\n• Customise your warehouse, inspection table, conveyor belts, storage racks, and much more!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/43238a683748e29aa8438a6c182ec79dbdede41a8e34df4285ae0669109514ca.jpg",
+        "id": "0400087028F00000",
+        "intro": "Inspect and process parcels and packages in this parcel inspection simulator!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "es",
+            "pt",
+            "en",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "pl"
+        ],
+        "name": "Parcel Simulator",
+        "nsuId": 70010000130076,
+        "numberOfPlayers": 1,
+        "publisher": "Fellow Traveller",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261209,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/12e31f3e804b9b9c573b815e1fb48ab760e39b7bda2842b173ba596d2106824a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d26ffe96a00dceb47e0c9164239f0f6acf7b88e1806c6293bbbdbb9091689aab.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fdceab31db1d944f5bb49f576dc7655dd0ab8d86eb69353c19ae64a0b188bc21.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d22a1fd53c21f5e2f528bcb0ec2a2bb10ecd252f50fb46c12c207be6ae2a5de1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/50567e7dae66a32fb445d4a093c13c450d0c773cf3afbfae1fd38bc2c6ccf28e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/08470d96d931bea1c2e604b75f0d8b1329aa7229793b6c67076cc7d4368f11c9.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000130082": {
@@ -631679,8 +632051,8 @@
         "description": "As the world teeters on the brink of annihilation, the final battle against Sephiroth begins.\nA meteor mars the sky, monstrous planetary guardians wreak havoc across the globe, and the fires of war rage. Now, Cloud and his companions must stand against this chaos to not only decide the planet's fate, but bring a legendary conflict to its conclusion.\n\nIn the final chapter of the FINAL FANTASY VII remake project, the scale has never been larger and the stakes have never been higher. Take to the skies and explore a boundless world, fight alongside a fully assembled party, master strategic and dynamic combat, and prepare yourself for the climactic finale.\n\nA vast planet awaits. Everything leads here.\n\n■Explore the World on a Planetary Scale\nSoar the skies with your airship—the Highwind—and explore a vast, interconnected world. Choose where to drop and skydive down to areas of interest across a wide variety of biomes, cities, and remote frontiers.\n\n■An Iconic Ensemble, Fully United\nFight alongside a roster of unique companions, including newly playable party members Cid Highwind and Vincent Valentine. Each character brings distinct combat roles and abilities to the fray, greatly expanding your strategic options.\n\n■Refined Action and Strategy\nExperience the series’ iconic hybrid of real‑time action and command‑based combat in its most polished form yet. Seamlessly switch between party members, issue commands in Tactical Mode, and unleash powerful abilities and synergies to overcome colossal threats.\n\n■Deep Customization and Builds\nPrepare your team for the battles ahead with extensive customization options. Adjust your characters' weapons, armor, skills, materia, and FITS—a new system which adds class-based abilities and special outfits. Refine your builds to suit your playstyle and adapt to each unique encounter.\n\nThose with save data* from the following titles will be eligible to receive this special offer.\nFINAL FANTASY VII REMAKE INTERGRADE (Main Story)\n• Summoning Materia: Chocobo & Moogle\n• FINAL FANTASY VII REMAKE Weapon Skin Set\n\nFINAL FANTASY VII REBIRTH\n• Summoning Materia: Phoenix\n• FINAL FANTASY VII REBIRTH Weapon Skin Set\n\n*These bonuses will be unlocked upon completing the main game, even without save data.\n*Save data must be saved on the Nintendo Switch™ 2 console.\nImages are in development and may vary from the final product.",
         "developer": null,
         "frontBoxArt": null,
-        "iconUrl": null,
-        "id": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/21e53ea1f1e5cb8d65fb4dfcf6a829791aec6a12ec0d2f229b9c588c737dcf21.jpg",
+        "id": "040028D029056000",
         "intro": "A vast planet awaits. Everything leads here.",
         "isDemo": false,
         "key": null,
@@ -633619,6 +633991,59 @@
         "size": 0,
         "version": null
     },
+    "70010000130992": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/487e026355c3cabf1ba6eade22f1cce745bdc86e1ec9b11830be6f15b5e22c37.jpg",
+        "category": [
+            "Adventure",
+            "Fighting",
+            "Action",
+            "Simulation"
+        ],
+        "description": "Relive your high school days in the town of Agefield. It’s the early 2000s, and graduation is on the horizon. REBEL with your friends, win over your dream girl and ROCK the school! A coming-of-age adventure about friendship, love, and rebellion inspired by the raunchy teen comedies of the era.\n\nCOMPLEX TIME AND SCHOOL SYSTEM\nAttend Agefield High School as new student Sam. Help your new friends, Kale and Axel, pull off their \"Rock the School\" plan and leave your mark as a legend! But... there's a time and school system which means you have to be in class until the afternoon on weekdays! But you know what? Cool kids skip class and do whatever they want.\n\nGET BACK TO THE EARLY 2000s\nBesides going to class and playing main missions, the small open world of Agefield is free to explore! Featuring the Agefield High School campus, two neighborhoods, the town center and the countryside. Earn some pocket money by getting good grades or skip class and earn cash by doing side missions. You can buy things like clothes, bikes and more. But keep an eye out for teachers and the cops if you break the law!\n\nTHE 'ROCK THE SCHOOL' PLAN\nJust when Sam was about to graduate from high school, his parents decided to move to a small town called Agefield. On Sam's first day at Agefield High, he meets Kale. Kale has a plan to ROCK the last few months at school because he wants to leave his mark as a LEGEND. He enlisted the help of Axel, a self proclaimed rockstar, now it's time to execute the plan. But they need one more to be onboard. Kale believes Sam is exactly the right person for the job.\n\nSo you in, dude?\n\nKEY FEATURES\n• A story about teenagers with a total gameplay duration of 8-10h.\n• Time & School System with school attendance.\n• Small Open-World featuring the school campus, neighborhoods, town center and countryside.\n• 30 Main Missions with 2 different endings.\n• 15 Side Missions.\n• 5 Different lesson types featuring English, Math, Geography, German and Music.\n• Shops to buy bikes, clothes, hairstyles, tattoos, accessories, dirty magazines, and more.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/509763d4bed705739f43d044f5dfb499f6a7abe9cea080e563fb8508eb7346d7.jpg",
+        "id": "04005560291E0000",
+        "intro": "Become a legend in this nostalgic 2000s open-world high school adventure.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "pl"
+        ],
+        "name": "Agefield High: Rock the School",
+        "nsuId": 70010000130992,
+        "numberOfPlayers": 1,
+        "publisher": "Perpetual Europe",
+        "rating": 17,
+        "ratingContent": [
+            "Partial Nudity",
+            "Sexual Themes",
+            "Strong Language",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261207,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/01a1dc4c25a65b67344c9ac45173b31e2e7a252326338f55aa6f57e7aca6c457.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/816356034313f2befefff62075669300a48eea759c5dcae3b3ac01974bacdbd0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fd03e708eb7edf22a2e4ddb0b9e26f75275fc8334779aa0bb6a9eb0c0ca7412a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c1d5453349de61e5e56c9c219e8a898b18281f97e1c8de4ecd1bcc1311d9fbc8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f38104e09c31ba911993910a799270f53c3200d62ca6c870449195d732804f8f.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000131010": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5a855b11278c2840f3a7315695f8bf1129946b1e0c52055ffb0dd71fd2b058e7.jpg",
         "category": [
@@ -633828,6 +634253,58 @@
             "https://img-eshop.cdn.nintendo.net/i/9ef63796687a3318fada10a3c0f80ad77539aec6a300ea24541e556fd0157c2f.jpg"
         ],
         "size": 538968064,
+        "version": null
+    },
+    "70010000131070": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/10a83a8c22a1e78a5b866e3ed7820a7952da5d2e5fa690c763aa1ee946ac02ae.jpg",
+        "category": [
+            "Simulation",
+            "Multiplayer",
+            "Adventure",
+            "Action"
+        ],
+        "description": "Dig deep into the sand, sell what you find, upgrade your equipment and keep digging further and further together. Somewhere beneath the beach, a promised treasure is waiting for you.\n\n\nWith A Game About Digging a Hole Together, we wanted to keep the minimalist formula of the first game and focus on what many of you asked for: more time to dig and the ability to dig together.\n\nIt is still about digging, finding resources, upgrading your equipment and seeing what is waiting below. But this time, you don't have to dig by yourself. Though of course, you still can if, like us, you don't have any friends.\n\nCosts less than a matcha latte, lasts longer and is way more fun with friends.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/cbdd9ef62630101edf18e3dc24f069a6f42adb9f5a4ca928b80bf0ddf693ef4e.jpg",
+        "id": "0400C0E029208000",
+        "intro": "A minimalist game about digging a hole at the beach, now with friends.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "A Game About Digging A Hole™ Together",
+        "nsuId": 70010000131070,
+        "numberOfPlayers": 1,
+        "publisher": "Rokaplay",
+        "rating": 10,
+        "ratingContent": [
+            "Fantasy Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261204,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/af61933142ccc1ece89450d493b672317bf1a4a36933b708b409f3b2d30c7414.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9c44bc927bcfef678af47d73cc9387e0258b6424ef900867edd11efbd2364891.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b4848a21f21ffbcd68c8d9e4fba74aea533d06d66c3c50b71c1a523a7d0310ca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ce7bdf9096780ec2334749e4eb881b2c7d3f53fa94b4439bff3ef63689a33001.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1bd0621d07cb22d480dd9aa36c51f24604e909b0d0a38eb984fd9eccd39b3e97.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d6eefbf3a58884e6ab93068623af5071c4fc5a64cd5c7ddfb518e368487db60.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000131080": {
@@ -658086,6 +658563,60 @@
         "size": 212860928,
         "version": null
     },
+    "70010000138167": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0add9b24bf0fa705568384ea5879dd103c29555cbd69a752e239e23809bc1f33.jpg",
+        "category": [
+            "Action",
+            "Adventure",
+            "Other"
+        ],
+        "description": "TALES GONE DARK\nRavenswatch is a top-down roguelike action game in which you play as heroes of tales and legends that must slay hordes of nightmarish creatures in nerve-racking fights. After the success of Curse of the Dead Gods©, Passtech Games returns with an improved formula and an addictive game experience with endless replay value. It can be played solo or with up to four players in co-op.\n\n9 HEROES INSPIRED BY POPULAR TALES\nPlay as 9 heroes, each with a unique twist and individual gameplay, including Little Red Riding Hood, who suffers from lycanthropy; Sun Wukong, the fallen monkey king; the Snow Queen with her evil powers; and many other familiar characters who have a darker side and are more violent than you might remember.\n\nBANISH THE NIGHTMARE FROM REVERIE\nThe Nightmare has invaded the world of dreams and is corrupting everything in its wake. Faced with this evil, the Ravenswatch is gathering heroes from tales and legends from all over the world to lead a crucial battle and restore the fragile balance.\nBut the heroes themselves have been corrupted. How deep do the roots of this evil go?\n* Explore 3 open maps filled with activities and inspired by enchanted forests and marshes, One Thousand and One Nights, and Arthurian legends respectively.\n* Help the inhabitants of Reverie, such as the Three Little Pigs, Sinbad the Sailor and Morgan the fairy, and earn valuable rewards to help you in your future battles.\n* Reveal the story of each character and Reverie, run after run.\n* Ravenswatch is a meticulously crafted combination of a dark fantasy atmosphere with a comic book style.\n\nNERVE-RACKING GAMEPLAY, SOLO OR CO-OP\nTo defeat the Nightmare and reach the final chapter, you will need a strong build, focus and/or excellent teamwork. You have 3 days and 3 nights to increase your power. Face the chapter boss when you feel ready… or when you no longer have a choice.\n* In the purest tradition of the roguelike genre, Ravenswatch is a challenging game but fair, balanced and refined thanks to community feedback.\n* Epic boss battles and over 50 formidable, uniquely designed enemies.\n* With each level completed, you earn the right to choose a new talent and improve your heroes' skills. Combine talents, items and dreams to craft the most powerful builds.\n* Even more fun with friends or using the matchmaking feature: explore the synergies and relationships between heroes with up to four players in co-op.\n\nHIGH REPLAY VALUE\nDuring your game, optimize your time and make the best use of the upgrades you earn. With each new run, explore a new map filled with activities and enemies. Unlock new heroes and new content from one run to the next.\n* Over 200 talents, 50 magical items and endless build combinations.\n* Randomly generated maps with a wide range of activities.\n* 4 difficulty levels and customized game modes for an even greater challenge or to enjoy Ravenswatch at your own pace.\n* Regular updates will add new free content.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/46809c5bc4fd7f37d4830ab184e503d78737801b6021e2a1d7ef1a253bba4881.jpg",
+        "id": "0100E6701DF4E000",
+        "intro": "The revenge of tales and legends",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Ravenswatch - Nintendo Switch 2 Edition",
+        "nsuId": 70010000138167,
+        "numberOfPlayers": 1,
+        "publisher": "Nacon",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Fantasy Violence",
+            "Users Interact",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8a570a6ff3cf61f268fdef1f98a11192fa499e4bb717891965b544c79cd088db.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ed8cbdc87afa744113943abac3918a96b9f45b51b022213f0fe96f4ca56e1949.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7cf230829c34a846f8069bcf66cc288920faccdd032e2abca98ad27783d3e34d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d081fb32485cb4a4bfa6f412159121a1032371103d12cf9d017ac3e385437de7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b4d3d7b1cddd40abce5ca09060ef04b4333e1299be31289e11a93dc3c7cc3050.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/83e9d69cb03626cc3a0c799a5cea44e5e8271cc9445046053e1af95bce3dc6e3.jpg"
+        ],
+        "size": 4711251968,
+        "version": null
+    },
     "70010000138172": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/faaeee1ae2b0a340e0cf16d66f6df423d23009d20a463dba23eed576af07e5fa.jpg",
         "category": [
@@ -661560,6 +662091,106 @@
         "size": 255852544,
         "version": null
     },
+    "70010000139306": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5952b5464fc980cb86161574eb2cd949576a5f5cbbfd20c3f121bc6eb2a14aeb.jpg",
+        "category": [
+            "Arcade",
+            "Action"
+        ],
+        "description": "\"SPACE CHASER\" is an action game released by TAITO in 1979.\nControl your spaceship to erase all the dots in the map while avoiding incoming missiles.\nWhether you use the terrain in the center to dodge them or spend fuel to accelerate away, shaking off the missiles offers a special kind of thrill.\n\nThe “Arcade Archives” series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n“Arcade Archives 2” adds a new “TIME ATTACK MODE” to the lineup of “ORIGINAL MODE,” “HI SCORE MODE,” and “CARAVAN MODE” included in the Arcade Archives series. In “TIME ATTACK MODE,” players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the “Arcade Archives” series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7ee752fc5e40f427856dc89c1a3d622712f584bb3ee52ba8cd7ea60d9184ea3c.jpg",
+        "id": "040087902A8AA000",
+        "intro": "Evade the missiles!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives 2 SPACE CHASER",
+        "nsuId": 70010000139306,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 6,
+        "ratingContent": [
+            "Mild Fantasy Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2e38eb41c03a3c998edaa4d6205f92e419bca64ce5db1fa9b282fe7aebe6484d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/439d4d97175b03cc5e653b36bff0398e2df5981ea95482252e874def12015a44.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6897ba796247c616c123b86c7c6ebf9a58a92079ddbb1f6482783c17a0978abc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d6f50fc6da7ca399246c4865acad5859d8940faea38a789b19b567ef49e53892.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/545f23f42484f1aa34de2ad536f4af9ad8ea081af779f7a736a20ed2aba2b079.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/89af0eb6f83dd8b2f95fddf0fc71c8e398e0561df9b5f79362fb82b5d603bdb2.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70010000139312": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5408f45a122d3960885c38643f725e7bbe8db54800d172d0ebb77ebda623b044.jpg",
+        "category": [
+            "Simulation",
+            "Adventure",
+            "RPG",
+            "Multiplayer"
+        ],
+        "description": "Discover a welcoming world in Palia, a free-to-play fantasy life sim adventure where you can craft, explore, and create the life and home of your dreams. With nearly endless ways to make Palia your home, you’ll find relaxation and joy in every corner of this vibrant, heartwarming world.\n\nLive Your Fantasy Dream Life\nDive into a world rich with adventure and lore. Complete quests that reveal the secrets of Ancient Humans, deepen your connections with Palia’s Villagers, raise adorable animal companions on your Ranch, and help shape the story around you.\n\nCraft, Build, and Make Memories Together\nDesign your ideal space with near limitless possibilities! Craft items, place Building Blocks, landscape with Yardwork Decor, and experiment with Home Lines to create a home that’s uniquely yours, both inside and out. Display your creativity and join Home Tours to get inspired by the community's incredible designs. Rent a private server and invite your friends to innovate with designs beyond your Home Plot.\n\nParty-up for Echo Expeditions\nDiscover cozy dungeon crawling with a little magic and plenty of heart. Adventure solo or team up with friends as you explore handcrafted dungeons, equip Astral Rune spells, and cleanse Echolings through approachable, lite-action gameplay.\n\nJourney to the Royal Highlands, a Land of Ancient Majesty\nStep into the Royal Highlands, a sprawling region surrounding the ruins of an ancient palace lost to time. Meet new Villagers, encounter unique flora and fauna, and uncover long-forgotten secrets hidden across these beautiful, sun-kissed lands.\n\nSaddle Up for New Adventures\nMeet your very own horse and journey side by side across Palia’s gorgeous landscapes where every mounted adventure becomes faster, farther, and full of possibilities.\n\nDiscover the Secrets of Elderwood, an Ancient Magical Forest\nExplore a dense, magical forest filled with surprises around every corner. Discover new artifacts, creatures, insects, and more when you unveil Elderwood's mysteries with friends.\n\nA World That Grows With You\nPalia changes and evolves throughout the year with seasonal updates and celebrations. Each season brings new adventures, Bulletin Board quests, community events, progression paths, and surprises to enjoy with friends. Between fall and winter to spring and summer, there’s always something fresh to enjoy that will keep you coming back.\n\nBuild Lasting Relationships\nGrow meaningful relationships with lovable Villagers or team up with fellow adventurers for unforgettable journeys. Chill out by collecting and trading irresistibly adorable Plushies, Potato Pods, and Stickers, fostering friendships one collectible at a time.\n\nExplore, Gather, and Thrive\nWander through Kilima Valley, Bahari Bay, the Elderwood, and the Royal Highlands to gather rare insects, forage for ingredients, and enjoy the scenic beauty of Palia. Tend to your home plot, nurture your garden, and live your dream life.\n\nYour Adventure, Your Way\nWhether solo or with friends, Palia is a place where you’re always welcome. Discover a cozy community filled with new friends, enchanting magic, shared adventures, and endless charm.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0385cfa9a800b69f32bbc4281e42d344d15596385b6faf9077104665b1cb98a9.jpg",
+        "id": "040001102A89E000",
+        "intro": "Welcome to Palia, The Cozy Community Sim For You and Your Friends!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Palia",
+        "nsuId": 70010000139312,
+        "numberOfPlayers": 1,
+        "publisher": "Singularity 6",
+        "rating": 10,
+        "ratingContent": [
+            "Alcohol Reference",
+            "Fantasy Violence",
+            "Mild Language",
+            "Mild Suggestive Themes",
+            "Use of Tobacco",
+            "Users Interact",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261208,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b4ffaa90cc6bd1ffcb5a682d1baf6afd0bb43a926d8d6870732d6a09df817103.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1c9c44e808bf0ee4a2e9ddb9d96f2995fced36782e30ca0329627dd72d4951b3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8d8f9d3d55f67e1351d89b6bafbf17c83bae2a5709e1eec85ad12dd203360352.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/28e13887cd6d76f97204237dd984c2b802db2443a3aa6b59fca803a066690ee0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d9f7a95a0542c099cccb80fc0e4fe3076fe379e472477587ca40d1270bb67be.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c9f2774388830a3023bafb977a2cfeed0b6e9e881626df6018151160ec2fc2e4.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000139317": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5c8013dc6adeab485044385b913384667be27b60133dc7584570538282d318fc.jpg",
         "category": [
@@ -664181,6 +664812,52 @@
         "size": 69206016,
         "version": null
     },
+    "70010000140487": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2f2956c0cd0d63f78c0ac67460fbcc38bff420c9489fbd71e8a4303c70c63bc3.jpg",
+        "category": [
+            "Simulation",
+            "Education",
+            "Adventure",
+            "Other"
+        ],
+        "description": "Take care of your animals and your farm, sell your goods to the cute Forest Folk, upgrade your farm, and fulfill small orders from the Harmony Tree to fill the tiny island with life again. If you wish, you can go on dates with friendly locals, each with their own unique personality and backstory!\n\nWe keep it accessible so that even parents can let their kids explore the island worry-free. There’s no rush, no stress—just a peaceful environment filled with charming animals, farm life, and a beautiful island to discover.\n\n• Run your own cozy farm shop and sell goods\n• Care for animals and build bonds\n• Grow crops and gather resources\n• Complete Harmony Tree quests to restore the island\n• Befriend or date friendly locals, each with their own unique personality\n• Relaxing, pressure-free gameplay with no time limits\n• Also designed for short, enjoyable play sessions",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/12aa07db07a1fa8b8a24ae687fe1a999b8f6a453608ac26fc4bef46cb9a20c5a.jpg",
+        "id": "0100D9501FE7A000",
+        "intro": "Run your own farm shop, without any pressure!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "pt",
+            "zh-Hans"
+        ],
+        "name": "Sugardew Island - Nintendo Switch™ 2 Edition",
+        "nsuId": 70010000140487,
+        "numberOfPlayers": 1,
+        "publisher": "Rokaplay",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/af241b1a6d5ba3a276aca4c8ed46d6c3709208f5541402f4dfa118e943572ada.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/742df11517f99e1b68a9a9630da2c633cc95b1571931246df76d000cfe078a79.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4808aaa408eed5be7ddb2678ab33500388aca97ab90db2af72d572aaba30d4c4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dcafe8cdb884ea8c9796cce0e8cca836e6786337a9a5f7eeb904f755060ae6c9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/615e64634a4d17dacec0ba4f8a6987c1f3611eba3b641cf9b2b61faa9b22bb82.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9263a38e7624144c2a45dbcbfa30ee3a173c7150d76dc646ea663aefe3a3306f.jpg"
+        ],
+        "size": 1312817152,
+        "version": null
+    },
     "70010000140501": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/939ac1fa365037130d2798705ee86604a3f1fb6673bcc53efb667ba5be01fa32.jpg",
         "category": [
@@ -664705,7 +665382,7 @@
             "https://img-eshop.cdn.nintendo.net/i/3140b5a02215187c967b8a1d1735a3bb2b09a849766162512146c79fa63b9884.jpg",
             "https://img-eshop.cdn.nintendo.net/i/12783dd86afcf22a798d2ec10b36c7ad7b0a111a8e6387cd414bd1c1ba709569.jpg"
         ],
-        "size": 12514754560,
+        "size": 12588154880,
         "version": null
     },
     "70010000140795": {
@@ -666856,6 +667533,51 @@
             "https://img-eshop.cdn.nintendo.net/i/7ecec68aed0140d07467c1131ba8c56f2252e03761da5583998c92dd04d852db.jpg"
         ],
         "size": 282066944,
+        "version": null
+    },
+    "70010000142142": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/36994aacf2b2a414b7f0d546c23719ff0d917ffa10db617d19492a7b49a880ba.jpg",
+        "category": [
+            "RPG",
+            "Adventure",
+            "Strategy",
+            "Simulation"
+        ],
+        "description": "Embark on an epic fantasy JRPG adventure in the world of Valhalard, a planet created by the Divine Creator, Nal Tauzent and divided among four great nations. When six mysterious crystals suddenly fall from the sky in the year 6350 of the New Ceressia Era, peace collapses and chaos spreads across the land. Leifer, a captain in the 7th Knight Division of the Alexand Kingdom, and his childhood friend, the mage Torte, are tasked with investigating the crystals and the strange events surrounding their hometown. Joined by memorable allies from across the world, they set out on a journey that will uncover divine secrets and decide the fate of Valhalard in this classic turn-based fantasy RPG.\n\nExperience strategic turn-based battles powered by the signature energi system of the Alphadia series. Build up the Break Gauge to unleash devastating Break Skills, and awaken hidden power through Energi Drive to gain massive stat boosts and unlock exclusive abilities. Gather ingredients during your travels and create powerful meals through both creative cooking and recipe-based systems. Featuring a large cast of heroes, vibrant fantasy settings, character progression, and fast-paced command battles, this remake of Alphadia IV delivers a nostalgic yet refined JRPG experience for fans of retro role-playing games and anime-inspired adventures.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/fd37c3797f14c1ed6f008f526e147aad94d90422051501b8cd84055254645721.jpg",
+        "id": "0100065029936000",
+        "intro": "Awaken the power of energi in a classic fantasy RPG adventure!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Alphadia F - Nintendo Switch 2 Edition",
+        "nsuId": 70010000142142,
+        "numberOfPlayers": 1,
+        "publisher": "KEMCO",
+        "rating": 13,
+        "ratingContent": [
+            "Fantasy Violence",
+            "Suggestive Themes",
+            "Use of Alcohol",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e4bfdb390d38314609a692e4bfedaaa3ab6587094ac582c6bfc962e67a504115.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5a44f9f52c49a458f4b0c2a0c39976dd97e37e9519d7dcac7a6b39b222f41ee5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/073ebf3b63f3bef3b69f2b85a3e79f39510423a7e465510d8c11e6f4086dee59.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/860b397fd654bfe1d07a204420a82b2454953bc57e7b810777f8001d07283f9f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b6c481e84c9b0975803aafcf4aa02d5ee6f0b74d5559517488dd58d240f3a236.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2cea55fe87193bc08253c0e63bcbd2deb1cada5004da12401a636a5a3088e626.jpg"
+        ],
+        "size": 538968064,
         "version": null
     },
     "70010000142164": {
@@ -978426,6 +979148,188 @@
         "size": 0,
         "version": null
     },
+    "70050000076184": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b167b23966edb273f03f4b8b81b19baad4e46978c943569d56544977d17bf8b6.jpg",
+        "category": null,
+        "description": "FINAL FANTASY VII REVELATION's Additional Content, Story DLC 1: Sephiroth.\nThis content is planned to be released between Winter 2027 and Spring 2028.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "FINAL FANTASY VII REVELATION Story DLC 1: Sephiroth",
+        "nsuId": 70050000076184,
+        "numberOfPlayers": null,
+        "publisher": "SQUARE ENIX",
+        "rating": 13,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20281231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076185": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6daa82529f504084b3108fbd8fd4cdbd46c58d2b2d6a7a3025852ec8fa1896cb.jpg",
+        "category": null,
+        "description": "FINAL FANTASY VII REVELATION's Additional Content, Story DLC 2: Vincent & the Turks.\nThis content is planned to be released between Winter 2027 and Spring 2028.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "FINAL FANTASY VII REVELATION Story DLC 2: Vincent & the Turks",
+        "nsuId": 70050000076185,
+        "numberOfPlayers": null,
+        "publisher": "SQUARE ENIX",
+        "rating": 13,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20281231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076186": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fac8f92c836b06e15f10408fc60bca8dbcda2c7ae7506a3098d8f50230fd7209.jpg",
+        "category": null,
+        "description": "A summoning materia that summons Polydroid Alexander in the game.\n*This content may be made available for purchase at a later time.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Summoning Materia: Polydroid Alexander",
+        "nsuId": 70050000076186,
+        "numberOfPlayers": null,
+        "publisher": "SQUARE ENIX",
+        "rating": 13,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270408,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076187": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/718e9e8c874a52603e3857853ea20a975d71f8780f0e685043d093888a9b5d99.jpg",
+        "category": null,
+        "description": "A bracelet that slightly restores MP after battle.\n*This content may be made available for purchase at a later time.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Armor: Nymphwing Bracelet",
+        "nsuId": 70050000076187,
+        "numberOfPlayers": null,
+        "publisher": "SQUARE ENIX",
+        "rating": 13,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270408,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076188": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/851e8b9de8bcb1067ef8ffc9a1e8bfc768a1e7a54cab4e245a8b280e6b82edb6.jpg",
+        "category": null,
+        "description": "A choker that restores HP when using a limit break attack.\n*This content may be made available for purchase at a later time.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Accessory: Risk Taker's Choker",
+        "nsuId": 70050000076188,
+        "numberOfPlayers": null,
+        "publisher": "SQUARE ENIX",
+        "rating": 13,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270408,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076189": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f6e6dce8e008c651c8856ad9c37e6c2823ed2f1c259b82211be4e57afa2d8700.jpg",
+        "category": null,
+        "description": "An item set for FINAL FANTASY VII REVELATION.\n\nThis product includes the following digital content:\n•Accessory: Reclaimant Choker (An accessory that slightly restores HP when enemies are defeated)\n•Survival Set (A set of items that will aid you during the early stages of your journey.)\n*This content may be made available for purchase at a later time.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Accessory: Reclaimant Choker & Survival Set",
+        "nsuId": 70050000076189,
+        "numberOfPlayers": null,
+        "publisher": "SQUARE ENIX",
+        "rating": 13,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270408,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000076190": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0f96b7b98b6513bccee489e1cb3fc1f9f9d33eb4b656fe51c64be2897f9afd63.jpg",
+        "category": null,
+        "description": "The Square Enix Digital Content Viewer can be used on a PC web browser. It can be accessed from the URL below.\n\nhttps://d-viewer.square-enix.com/\n\n1. Select \"Sign in with Square Enix account\" from the start screen.\n(Instructions for acquiring a Square Enix account can be found at: https://secure.square-enix.com/)\n2. On the main menu, go to “Voucher Code Input”.\n3. Enter the serial code included in the email that arrives after payment for the product/s has completed.\n4. The Content can now be viewed from the title list.\n\n*The Digital Art Book and Digital Mini Soundtrack (henceforth referred to as “the Content”) can be accessed using the Square Enix Digital Content Viewer.\n*The Square Enix Digital Content Viewer is an application provided by Square Enix for viewing digital content. It can be used to view digital content included with Square Enix products, such as digital art books or soundtracks.\n*A Square Enix account is required to access the Content.\n　Instructions for acquiring a Square Enix account can be found here (https://secure.square-enix.com/)\n*The Square Enix Digital Content Viewer can be used via a PC internet browser.\n*To access the Square Enix Digital Content Viewer, please use the URL and code included in the e-mail sent after completing payment on the Nintendo eShop. Please make sure you are able to receive e-mails before purchasing.\n*Payments on the Nintendo eShop will be processed starting one week before the product release date, but the Square Enix Digital Content Viewer can only be accessed from the release date onward.\n*Data transmission costs incurred through using this service will be borne by the customer.\n*The digital content items may be put on sale separately at a later date.\n\n■ Square Enix Digital Content Viewer supported languages:\nInterface: Japanese, English, French, German, Italian, Spanish, Traditional Chinese, Simplified Chinese, Korean\n\n■ Digital Art Book / Digital Mini Soundtrack supported languages:\nInterface: Japanese, English",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Digital Mini Soundtrack & Digital Art Book",
+        "nsuId": 70050000076190,
+        "numberOfPlayers": null,
+        "publisher": "SQUARE ENIX",
+        "rating": 13,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270408,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
     "70050000076203": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e3cc57c58fcb1e215fc909a7bbca0509728c700cf64b0d5913edbe8f33f41221.jpg",
         "category": null,
@@ -999247,6 +1000151,38 @@
         "size": 3145728,
         "version": null
     },
+    "70050000080165": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1adace26cbf6f41e4fec05b7a1e39ffb9d22c6808a927198b3a79a380ff0e9e3.jpg",
+        "category": null,
+        "description": "Tomb Raider: Legacy of Atlantis Parisian Fugitive Outfit (early unlock)",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0400A0A02767D002",
+        "ids": [
+            "0400A0A02767D002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Tomb Raider: Legacy of Atlantis Parisian Fugitive Outfit",
+        "nsuId": 70050000080165,
+        "numberOfPlayers": null,
+        "publisher": "Amazon Games",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Suggestive Themes",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20270212,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
     "70050000080171": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d70e83b5e724a3694102d29416cc9f4ddd6ca00b2a3d8c5e4fc4c6921bc89918.jpg",
         "category": null,
@@ -999483,6 +1000419,38 @@
         "rightsId": null,
         "screenshots": null,
         "size": 1048576,
+        "version": null
+    },
+    "70050000080188": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/326a8c16aa4fe51648620d4dc84221372f1feae9a842c6f2ada447d587a82d94.jpg",
+        "category": null,
+        "description": "Tomb Raider: Legacy of Atlantis DLC Story Pack\nExact release timing of the DLC Story Pack to be announced at a later date.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0400A0A02767D003",
+        "ids": [
+            "0400A0A02767D003"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Tomb Raider: Legacy of Atlantis DLC Story Pack",
+        "nsuId": 70050000080188,
+        "numberOfPlayers": null,
+        "publisher": "Amazon Games",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Suggestive Themes",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20271231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     },
     "70050000080199": {
@@ -1006024,7 +1006992,7 @@
         "version": null
     },
     "70050000082368": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2ecd6e3deca0d6e16f1693462d94aa2ee3c9f639ed6691153867a5ee73409e4b.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0b0855482f6e4c05d9edfdfb668cc8183d2e55cb44e3d98e3ac7356aca1aea3b.jpg",
         "category": null,
         "description": "Gorgan's younger brother Zog has returned to the Quarrytop Mine, and he's not a happy camper! Feeling that Gorgan has gone soft and sold out to the humans, can you convince him humans aren't as bad as he thinks?\n\n• New bachelor, Gorgan's younger brother Zog!\n• Extra High-difficulty floors unlocked in the Quarrytop Mine!\n• Get a Mine discount pass!\n• Additional requests and story content!",
         "developer": null,
@@ -1006049,7 +1007017,14 @@
         "region": null,
         "releaseDate": 20261210,
         "rightsId": null,
-        "screenshots": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/f15ee570a99e2b37293d11d8d9f2e22cb0289f84b1be58c8be71054836828345.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/433b432670304792a6abc717e73ab5ced99bc9f456b3ac6d704dc46fda13cd49.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b166478190c1689fd3d9115dcbc8e6c1294332b94a5a8409cb4be72028d490a2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5fc27e27e0dd14635a04ab8607c791b805a5f435e68dce0211ff6b1181cf6065.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9b2137b5f5028ac3331cf0da53e4fcc0cac79f28bd88e102b74ff5b83ba8435.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/25a25c822e6ce8b5626c37d24710443415a4d5efa0f55d063fc5914220292673.jpg"
+        ],
         "size": 3145728,
         "version": null
     },
@@ -1006407,14 +1007382,16 @@
         "version": null
     },
     "70050000082483": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f24c97200280f8abac6f6ec506d40ac1535fe1450a34556568fa56b5b2b41444.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4b9c81529ea45570a85db4ac250ca50d8045c074a90c1b8c3f46b9230e0c9dcd.jpg",
         "category": null,
         "description": "Nera has found a mysterious girl named Emmy that washed up on a remote island! Looking to follow in the footsteps of her acting hero, she set off to explore the unknown! Can you help her adjust to life in Teradea?\n\n• New bachelorette, Emmy the actress!\n• Visit Treasure Island, a new remote island!\n• Get a Fishing Zone discount pass!\n• Additional requests and story content!",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "0100839022643005",
+        "ids": [
+            "0100839022643005"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
@@ -1006430,8 +1007407,15 @@
         "region": null,
         "releaseDate": 20261210,
         "rightsId": null,
-        "screenshots": null,
-        "size": 0,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8e5147332330b58b5b09dadd8fd50d04aedf650e8fec1974d2603ee7bebd3fed.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d360c1af0f1af4130eb42d9ba2ed69b5c14a294819728f1c61ffb7602971cc1b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d69a69314d5fe8d2c9f53ffcf8d10ab7f72309069ecfd13ed2bebfc06e017b1c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5619f38a837c74c25edf991095741e6d59f7cf4b81791a94ba27c2ec1549bc22.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b5c1f29154caa68c2b24702daeafae16c1d4c649f9777de0b213d266aed00eac.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d0e19dcfa665da615522ea2281b3f3bbea9b96edc55a260d48657931c2e6b87.jpg"
+        ],
+        "size": 3145728,
         "version": null
     },
     "70050000082484": {
@@ -1007428,6 +1008412,171 @@
         "size": 3145728,
         "version": null
     },
+    "70050000084240": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/49024600e0a9b465fee35405dbf93c50db35620ad6ad2ebb612e1632a4b13d9c.jpg",
+        "category": null,
+        "description": "All characters' experience gained increases by 200%.\nEffect stacks for similar items.\nSettings can be changed in the options section of the menu.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100065029937001",
+        "ids": [
+            "0100065029937001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Experience x3 - Alphadia F",
+        "nsuId": 70050000084240,
+        "numberOfPlayers": null,
+        "publisher": "KEMCO",
+        "rating": 13,
+        "ratingContent": [
+            "Fantasy Violence",
+            "Suggestive Themes",
+            "Use of Alcohol",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000084241": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4a5b838070ff389ce080fb17935fd3a0232b8aa2987083ecb2b2a84c149b8164.jpg",
+        "category": null,
+        "description": "All characters' SP gained increases by 200%.\nEffect stacks for similar items.\nSettings can be changed in the options section of the menu.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100065029937002",
+        "ids": [
+            "0100065029937002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "SP x3 - Alphadia F",
+        "nsuId": 70050000084241,
+        "numberOfPlayers": null,
+        "publisher": "KEMCO",
+        "rating": 13,
+        "ratingContent": [
+            "Fantasy Violence",
+            "Suggestive Themes",
+            "Use of Alcohol",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000084242": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cce8117c1017b52f04e4ff3d784da1a381fa9bb6a9fbe6629a2206971169ee3a.jpg",
+        "category": null,
+        "description": "All characters' experience and SP gained increases by 100%.\nEffect stacks for similar items.\nSettings can be changed in the options section of the menu.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100065029937003",
+        "ids": [
+            "0100065029937003"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Experience & SP x2 - Alphadia F",
+        "nsuId": 70050000084242,
+        "numberOfPlayers": null,
+        "publisher": "KEMCO",
+        "rating": 13,
+        "ratingContent": [
+            "Fantasy Violence",
+            "Suggestive Themes",
+            "Use of Alcohol",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000084243": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/92fbb73d516661c4d3707388144e9837c2333f3d564cae348703d9661b2d2d82.jpg",
+        "category": null,
+        "description": "Damage dealt to enemies is doubled.\nSettings can be changed in the options section of the menu.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100065029937004",
+        "ids": [
+            "0100065029937004"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Damage x2 - Alphadia F",
+        "nsuId": 70050000084243,
+        "numberOfPlayers": null,
+        "publisher": "KEMCO",
+        "rating": 13,
+        "ratingContent": [
+            "Fantasy Violence",
+            "Suggestive Themes",
+            "Use of Alcohol",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000084244": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4dd923d4e0d16c6acb806f4062144746d5ea0ebcf82014d08f94bd7d0d0f6762.jpg",
+        "category": null,
+        "description": "Skills no longer consume EP/BG in battles.\nSettings can be changed in the options section of the menu.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100065029937005",
+        "ids": [
+            "0100065029937005"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "No Skill Cost - Alphadia F",
+        "nsuId": 70050000084244,
+        "numberOfPlayers": null,
+        "publisher": "KEMCO",
+        "rating": 13,
+        "ratingContent": [
+            "Fantasy Violence",
+            "Suggestive Themes",
+            "Use of Alcohol",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
     "70050000084250": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/109f91da1796e097cc11ee31b70296db8b5222730dc4c6538cf9ff97486a2725.jpg",
         "category": null,
@@ -1008278,7 +1009427,7 @@
     "70050000085323": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fb435ddd972a79a62a9ede26905a68e48dc2ace37434458936b52776ca31fee4.jpg",
         "category": null,
-        "description": "The Power-Up Kit is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes Campaign mode, where you carry over developed units and battle through all 30 maps, the additional Production Type \"\"Pakistan,\"\" additional BGM, and more.\n\nIn Campaign mode, choose a Production Type and develop your units while fighting through 5 operational zones. Clearing maps makes new weapons available for production, and you can carry your trained units into the next battlefield as you build up your forces.\n\nContents:\n- Campaign mode\n\n- Additional Production Type \"\"Pakistan\"\"\n\n- Additional Weapons\n  - Haider\n  - Al-Khalid\n  - Hamza Armored Vehicle\n  - SH-15 Wheeled 155mm SPH\n  - Fatah MLRS\n  - Alamgir\n  - Tughril-class Frigate\n  - Jinnah-class Frigate\n  - Hangor-class Submarine\n  - Guerrilla Infantry\n\n- Additional Maps\n  - Battle of Yashima\n  - Battle for Hokuriku\n  - Battle of Dannoura\n  - Battle for Tohoku\n  - Battle for Kyushu\n  - Battle for Hokkaido\n  - Battle for the Highlands\n  - Eastern Plains Battle\n  - Mountain Campaign\n  - Battle of the Strait\n  - Southern Seas Campaign\n  - Tengen Campaign\n  - War of Independence\n  - Mexican-American War\n  - Siege of Vicksburg\n  - Battle of the East Coast\n  - Cuban Missile Crisis\n  - Across the Bering Strait\n  - Far East II\n  - Signal Fires of Gyerim\n  - Talons and Fangs of Garuda\n  - Storm Clouds Over the Malacca Strait\n  - Crossroads of the Archipelago\n  - Mekong Twilight\n  - Battle for Citadel Albion\n  - Battle for Iron Heritage\n  - Battle of Hürtgen Forest\n  - Alpine Triangle\n  - Compass of Four Kings\n  - Rhineland Breakthrough\n\n- Additional BGM\n  - Markhor of the Cliff\n\n- Bonus (weapons usable in-game)\n  - Power-Up Kit Bonus: XB-70 Valkyrie",
+        "description": "The Power-Up Kit is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes Campaign mode, where you carry over developed units and battle through all 30 maps, the additional Production Type \"\"Pakistan,\"\" additional BGM, and more.\n\nIn Campaign mode, choose a Production Type and develop your units while fighting through 5 operational zones. Clearing maps makes new weapons available for production, and you can carry your trained units into the next battlefield as you build up your forces.\n\nContents:\n- Campaign mode\n\n- Additional Production Type \"\"Pakistan\"\"\n\n- Additional Weapons\n  - Haider\n  - Al-Khalid\n  - Hamza Armored Vehicle\n  - SH-15 Wheeled 155mm SPH\n  - Fatah MLRS\n  - Alamgir\n  - Tughril-class Frigate\n  - Jinnah-class Frigate\n  - Hangor-class Submarine\n  - Guerrilla Infantry\n\n- Additional Maps\n  - Battle of Yashima\n  - Battle for Hokuriku\n  - Battle of Dannoura\n  - Battle for Tohoku\n  - Battle for Kyushu\n  - Battle for Hokkaido\n  - Battle for the Highlands\n  - Eastern Plains Battle\n  - Mountain Campaign\n  - Battle of the Strait\n  - Southern Seas Campaign\n  - Tengen Campaign\n  - War of Independence\n  - Mexican-American War\n  - Siege of Vicksburg\n  - Battle of the East Coast\n  - Cuban Missile Crisis\n  - Across the Bering Strait\n  - Far East II\n  - Signal Fires of Gyerim\n  - Talons and Fangs of Garuda\n  - Storm Clouds Over the Malacca Strait\n  - Crossroads of the Archipelago\n  - Mekong Twilight\n  - Battle for Citadel Albion\n  - Battle for Iron Heritage\n  - Battle of Hürtgen Forest\n  - Alpine Triangle\n  - Compass of Four Kings\n  - Rhineland Breakthrough\n\n- Additional Scenario Map\n  - Operation Caribbean Shield: The Ember of Bolívar\n\n- Additional BGM\n  - Markhor of the Cliff\n\n- Bonus (weapons usable in-game)\n  - Power-Up Kit Bonus: XB-70 Valkyrie",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -1008308,7 +1009457,7 @@
     "70050000085324": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9b2ff78048d8a95aaf8338ffff4c233c2e8814cea391fef7d9b2c78a6193e5e8.jpg",
         "category": null,
-        "description": "The \"\"Australia\"\" Weapon, Map & BGM Pack is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes the additional Production Type \"\"Australia,\"\" additional maps, and additional BGM, while also adding new weapons to \"\"Australia\"\" and existing Production Types.\n\nContents:\n- Additional Production Type \"\"Australia\"\"\n\n- Additional Weapons\n  - Tiger ARH\n  - CH-47 Chinook\n  - AS21 Redback\n  - Bushmaster\n  - AS9 Huntsman SPH\n  - NASAMS\n  - SEA3000\n  - SSN-AUKUS\n  - Hobart-class DDG\n  - Anzac-class Frigate\n  - Hunter-class Frigate\n  - Canberra-class LHD\n  - Collins-class SS\n  - M1A2 SEP Abrams (Production Type: USA, Australia, Other)\n  - PrSM (Production Type: USA, UK, Australia)\n  - MADIS (Production Type: USA)\n  - 2S35 Koalitsiya-SV (Production Type: Russia)\n  - S-500 Prometey (Production Type: Russia)\n  - IRIS-T SLM (Production Type: Germany, Sweden)\n  - Type 127 Frigate (Production Type: Germany)\n  - Eitan Wheeled APC (Production Type: Israel)\n  - XQ-58A Valkyrie (Production Type: USA)\n  - S-70 Okhotnik (Production Type: Russia)\n\n- Additional Maps\n(Also added to Campaign Mode if you own the DLC \"\"Power-Up Kit\"\")\n  - Blue Mountains\n  - Frontier Wars\n  - Taranaki Mist\n  - Tropical Front\n  - Ironbottom Sound\n  - Hegemony of the Ocean\n\n- Additional BGM\n  - Kangaroo Punch",
+        "description": "The \"\"Australia\"\" Weapon, Map & BGM Pack is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes the additional Production Type \"\"Australia,\"\" additional maps, and additional BGM, while also adding new weapons to \"\"Australia\"\" and existing Production Types.\n\nContents:\n- Additional Production Type \"\"Australia\"\"\n\n- Additional Weapons\n  - Tiger ARH\n  - CH-47 Chinook\n  - AS21 Redback\n  - Bushmaster\n  - AS9 Huntsman SPH\n  - NASAMS\n  - SEA3000\n  - SSN-AUKUS\n  - Hobart-class DDG\n  - Anzac-class Frigate\n  - Hunter-class Frigate\n  - Canberra-class LHD\n  - Collins-class SS\n  - M1A2 SEP Abrams (Production Type: USA, Australia, Other)\n  - PrSM (Production Type: USA, UK, Australia)\n  - MADIS (Production Type: USA)\n  - 2S35 Koalitsiya-SV (Production Type: Russia)\n  - S-500 Prometey (Production Type: Russia)\n  - IRIS-T SLM (Production Type: Germany, Sweden)\n  - Type 127 Frigate (Production Type: Germany)\n  - Eitan Wheeled APC (Production Type: Israel)\n  - XQ-58A Valkyrie (Production Type: USA)\n  - S-70 Okhotnik (Production Type: Russia)\n\n- Additional Maps\n(Also added to Campaign Mode if you own the DLC \"\"Power-Up Kit\"\")\n  - Blue Mountains\n  - Frontier Wars\n  - Taranaki Mist\n  - Tropical Front\n  - Ironbottom Sound\n  - Hegemony of the Ocean\n\n- Additional Scenario Map\n  - The Collapse of the First Island Chain: Operation Sakishima Recapture\n\n- Additional BGM\n  - Kangaroo Punch",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -1008338,7 +1009487,7 @@
     "70050000085325": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b6c3e474cde9eb9e725af1546bc31eeced89c685a2f62253374cff1a52b4d69a.jpg",
         "category": null,
-        "description": "The \"\"India\"\" Weapon, Map & BGM Pack is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes the additional Production Type \"\"India,\"\" additional maps, and additional BGM, while also adding new weapons to \"\"India\"\" and existing Production Types.\n\nContents:\n- Additional Production Type \"\"India\"\"\n\n- Additional Weapons\n  - HAL AMCA\n  - Tejas\n  - Mi-35\n  - HAL Prachand\n  - Zorawar\n  - Arjun\n  - Bhim 155mm SPH\n  - Prithvi\n  - Visakhapatnam-class DD\n  - Shivalik-class FF\n  - Talwar-class FF\n  - Kamorta-class Corvette\n  - Vikrant\n  - Jalashwa\n  - Arihant-class SSBN\n  - Kalvari-class SS\n  - Sakura-class Patrol Vessel (Production Type: Japan)\n  - Type 100 MBT (Production Type: China)\n  - Fujian (Production Type: China)\n  - Hai Kun-class Submarine (Production Type: Other)\n  - KF-21 Boramae (Production Type: South Korea)\n  - LAH-1 Mireuon (Production Type: South Korea)\n  - Choe Hyon-class DD (Production Type: North Korea)\n  - Type 25 SSM (Production Type: Japan)\n  - NMESIS (Production Type: USA)\n  - K-300P Bastion-P (Production Type: Russia)\n  - YJ-12B (Production Type: China)\n  - Hsiung Feng III (Production Type: Other)\n  - SSM-700K Haeseong (Production Type: South Korea)\n  - Padasuri-6 (Production Type: North Korea)\n  - Anti-Ship Missile (Production Type: Common)\n\n- Additional Maps\n(Also added to Campaign mode if you own the DLC \"\"Power-Up Kit\"\")\n  - Kurukshetra\n  - Tear of Ceylon\n  - Indus Watershed\n  - Impregnable Valley\n  - Sky Fortress\n  - Afterglow of Shambhala\n\n- Additional BGM\n  - Bengal Tiger",
+        "description": "The \"\"India\"\" Weapon, Map & BGM Pack is downloadable content for Daisenryaku SSB 2 (Nintendo Switch™ 2 ) that includes the additional Production Type \"\"India,\"\" additional maps, and additional BGM, while also adding new weapons to \"\"India\"\" and existing Production Types.\n\nContents:\n- Additional Production Type \"\"India\"\"\n\n- Additional Weapons\n  - HAL AMCA\n  - Tejas\n  - Mi-35\n  - HAL Prachand\n  - Zorawar\n  - Arjun\n  - Bhim 155mm SPH\n  - Prithvi\n  - Visakhapatnam-class DD\n  - Shivalik-class FF\n  - Talwar-class FF\n  - Kamorta-class Corvette\n  - Vikrant\n  - Jalashwa\n  - Arihant-class SSBN\n  - Kalvari-class SS\n  - Sakura-class Patrol Vessel (Production Type: Japan)\n  - Type 100 MBT (Production Type: China)\n  - Fujian (Production Type: China)\n  - Hai Kun-class Submarine (Production Type: Other)\n  - KF-21 Boramae (Production Type: South Korea)\n  - LAH-1 Mireuon (Production Type: South Korea)\n  - Choe Hyon-class DD (Production Type: North Korea)\n  - Type 25 SSM (Production Type: Japan)\n  - NMESIS (Production Type: USA)\n  - K-300P Bastion-P (Production Type: Russia)\n  - YJ-12B (Production Type: China)\n  - Hsiung Feng III (Production Type: Other)\n  - SSM-700K Haeseong (Production Type: South Korea)\n  - Padasuri-6 (Production Type: North Korea)\n  - Anti-Ship Missile (Production Type: Common)\n\n- Additional Maps\n(Also added to Campaign mode if you own the DLC \"\"Power-Up Kit\"\")\n  - Kurukshetra\n  - Tear of Ceylon\n  - Indus Watershed\n  - Impregnable Valley\n  - Sky Fortress\n  - Afterglow of Shambhala\n\n- Additional Scenario Map\n  - The Battle of Bangui: The French-Russian Secret War\n\n- Additional BGM\n  - Bengal Tiger",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -1167671,7 +1168820,7 @@
     "70070000040739": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7e267ee07b22d26ae1f2b16711c75d8c790a2456ccd675e13a1c474a54052b12.jpg",
         "category": null,
-        "description": "Welcome to Call of Duty®: Warzone™, the massive free-to-play combat arena. Experience thrilling modes & new gameplay features including Battle Royale and Resurgence.\n\nBattle on Hajin in Call of Duty®: Warzone™.\n\nThere's never been a better time to drop back in with your squad. Season 1 brings two all-new Call of Duty®: Warzone™ Maps, delivering fresh experiences across the Modes. Explore Zodiac's rail yards and freight corridors or fight through Hajin's volatile exclusion zone as you discover new landing spots, build new strategies and explore new rotations.",
+        "description": "Welcome to Call of Duty®: Warzone™, the massive free-to-play combat arena. Experience thrilling modes & new gameplay features including Battle Royale and Resurgence.\n\nThere's never been a better time to drop back in with your squad. Season 1 brings two all-new Call of Duty®: Warzone™ Maps, delivering fresh experiences across the Modes. Explore Zodiac's rail yards and freight corridors or fight through Hajin's volatile exclusion zone as you discover new landing spots, build new strategies and explore new rotations.",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -1170012,7 +1171161,7 @@
     "70070000041192": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e4a8179b299d1445ba7e299b62aca475c3f4c03c6a78af0aa4b922918c61464b.jpg",
         "category": null,
-        "description": "Travel through time to gather allies and defeat the demon god Balor. Test your tactical prowess in battle as you guide four heroes on their interwoven journeys from past to present. Together, you’ll save the future from ruin—or fall trying.\n\nThe Heroic Games are about to begin!\n\nEnter the Dagdan Empire—a prosperous land ruled by the gods—and compete in the Heroic Games for the chance to be granted one wish. Powerful fighters from across the land have gathered to participate, including four heroes whose fortunes are tied to the fate of the world.\n\nPlay as Cai, a young boy determined to win the games to save his imprisoned father; Dietrich, a swordsman ever on the hunt for a stronger foe; Theodora, a queen seeking to fulfill the long-held dream of her homeland; and Leda, a musician with her sights set on revenge. The stories of these four heroes are key to this time-traveling saga of strength and steel.\n\nGuide your heroes to victory as each weaves their own tale\n\nPrepare for each match of the Heroic Games by exploring Dagda and its capital city of Dagsion. Learn techniques and hone skills at the training grounds, recruit allies and build bonds of friendship, and explore beyond Dagsion’s walls to gain experience and strengthen your forces in a variety of ways. How you spend your free time is up to you, but the tactical matches of the Games themselves will put your preparations to the test. Use everything you have at your disposal, including your heroes’ special abilities, to turn the tide of battle!\n\nAccess four additional stories, recruit gods to your side, and more in the Fire Emblem™: Fortune’s Weave Expansion Pass DLC\n\nThe Fire Emblem™: Fortune’s Weave Expansion Pass includes access to three waves of content. The release timing and details for what each wave of DLC includes are as follows:\n\n• Wave 1\nRelease date: 10/14/2026\nThis wave of DLC contains the following content:\n\n・Obtain prototype weapons for the four heroes, modeled after Heroes' Relics from Fire Emblem™: Three Houses\n\n• Wave 2\nRelease date: 12/31/2026\nThis wave of DLC contains the following content:\n\n・ Enlist the aid of powerful gods Aurora, Smyrnos, and Jurah in battle\n・ Gain the ability to wear new outfits\n\n• Wave 3\nRelease date: 12/31/2027\nThis wave of DLC contains the following content:\n\n・Play new stories featuring Bertrand, Talimun, Orchel, and Anatolia\n・New allies, classes, and more",
+        "description": "Travel through time to gather allies and defeat the demon god Balor. Test your tactical prowess in battle as you guide four heroes on their interwoven journeys from past to present. Together, you’ll save the future from ruin—or fall trying.\n\nThe Heroic Games are about to begin!\n\nEnter the Dagdan Empire—a prosperous land ruled by the gods—and compete in the Heroic Games for the chance to be granted one wish. Powerful fighters from across the land have gathered to participate, including four heroes whose fortunes are tied to the fate of the world.\n\nPlay as Cai, a young boy determined to win the games to save his imprisoned father; Dietrich, a swordsman ever on the hunt for a stronger foe; Theodora, a queen seeking to fulfill the long-held dream of her homeland; and Leda, a musician with her sights set on revenge. The stories of these four heroes are key to this time-traveling saga of strength and steel.\n\nGuide your heroes to victory as each weaves their own tale\n\nPrepare for each match of the Heroic Games by exploring Dagda and its capital city of Dagsion. Learn techniques and hone skills at the training grounds, recruit allies and build bonds of friendship, and explore beyond Dagsion’s walls to gain experience and strengthen your forces in a variety of ways. How you spend your free time is up to you, but the tactical matches of the Games themselves will put your preparations to the test. Use everything you have at your disposal, including your heroes’ special abilities, to turn the tide of battle!\n\nAccess four additional stories, recruit gods to your side, and more in the Fire Emblem™: Fortune’s Weave Expansion Pass DLC\n\nThe Fire Emblem™: Fortune’s Weave Expansion Pass includes access to three waves of content. The release timing and details for what each wave of DLC includes are as follows:\n\n• Wave 1\nRelease date: 10/14/2026\nThis wave of DLC contains the following content:\n\n・Obtain prototype weapons for the four heroes, modeled after Heroes' Relics from Fire Emblem™: Three Houses\n\n• Wave 2\nRelease date: 12/15/2026\nThis wave of DLC contains the following content:\n\n・Enlist the aid of powerful gods Aurora, Smyrnos, and Jurah in battle\n・Gain the ability to wear new outfits\n\n• Wave 3\nRelease date: 12/31/2027\nThis wave of DLC contains the following content:\n\n・Play new stories featuring Bertrand, Talimun, Orchel, and Anatolia\n・New allies, classes, and more",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -1170599,7 +1171748,7 @@
             "https://img-eshop.cdn.nintendo.net/i/bee806f127725d5f9f91c43abf844f792148295f66db29d297095a990cbd2523.jpg",
             "https://img-eshop.cdn.nintendo.net/i/0dcc2547b11b6af02114e01895f630df5781a1f2a49f4179c690edb6085cc4a3.jpg"
         ],
-        "size": 4648337408,
+        "size": 4651483136,
         "version": null
     },
     "70070000041307": {
@@ -1171654,6 +1172803,38 @@
         "size": 1305477120,
         "version": null
     },
+    "70070000041440": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e8a517d21ac00e53080f275ca428ecf86b2b38c3d86765a91657e9e4c8719746.jpg",
+        "category": null,
+        "description": "Enjoy the complete Sugardew Island experience on Nintendo Switch™ 2, with the base game and all available DLCs!\n\nRun your own cozy farm shop, care for adorable animals, grow crops and sell your goods to the cute Forest Folk. Complete small orders for the Harmony Tree to bring life back to the island, make new friends and enjoy a peaceful farming adventure without any pressure or time limits.\n\nThe Complete Collection includes:\n\n- Sugardew Island - Nintendo Switch™ 2 Edition\n- Sugardew Island - Cozy Outfits Pack\n- Sugardew Island - Halloween Costume\n- Sugardew Island - Christmas Costume\n- Sugardew Island - Vintage Farmer Outfit\n- Sugardew Island - Easter Costume",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Your complete cozy island adventure awaits!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Sugardew Island - Nintendo Switch™ 2 Edition - Complete Collection",
+        "nsuId": 70070000041440,
+        "numberOfPlayers": null,
+        "publisher": "Rokaplay",
+        "rating": 6,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261210,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/af241b1a6d5ba3a276aca4c8ed46d6c3709208f5541402f4dfa118e943572ada.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ca355001755c8b84082ed806f1c6ce693da38b4faadf3a444292c98c1157d990.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/57f582dbc3ff7114a8df46e23c5d7815fa4a009b6d859ac4a6ca449640131bcb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ccada0401613ba3d66402a95798f776f8059f7bea133022b022c4b1fd9d58fc7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/663684e7a27d202df4266412d6732a22655d0855ffec588b1f5840252b24cfb2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/51e305193c7ea243a6bf80051331dba5ff74ce0eb60df4bbc4c6d2fa75641845.jpg"
+        ],
+        "size": 1328545792,
+        "version": null
+    },
     "70070000041443": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34b7c3d9c13c5fd37a32d3acd215840d8674efdeee5c6ab4c161745ed3d137ec.jpg",
         "category": null,
@@ -1172153,6 +1173334,42 @@
             "https://img-eshop.cdn.nintendo.net/i/c78ba846ca69fbca1d0857b29e46069577d46edaecd0cf87eb8f7c5cb7d14cc6.jpg"
         ],
         "size": 662700032,
+        "version": null
+    },
+    "70070000041632": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f9bfe7b67e43650aef93d12162ea5f327fcb7f45c95802f4e8ede7619ac9c37e.jpg",
+        "category": null,
+        "description": "The Premium Edition includes:\n- The base game\n- Outfit Pack: Run Fast, Riding Sun, Yellow Leaves, and Quack & Grind skins\n- Careers Pack: add-ons for the skateboard, BMX, and Ridge Ultimate Pack (including 8 events)\n- Frenzy Pack: Pockett car, Pockett plane, Pockett hovercraft, and Showdown Toys Pack (including 3 toys)\n\nMASSIVE MULTIPLAYER RACES AND EVOLVING CONTENT\nGo head-to-head with over 30 players as you fight your way to the finish line! The Republic is always evolving with seasonal events, new sports, and challenges. Jump into pick-up runs, trick competitions, or laid-back crew rides. There's always a new reason to drop in, send it, and shred the massive multiplayer playground!\n\nEXPLORE A VIBRANT, SEAMLESS OPEN WORLD\nSwitch on the fly between bike, skis, snowboard, or wingsuit as you roam an expansive world of urban streets and iconic US national parks: Yosemite, Zion, Bryce Canyon, Yellowstone, Grand Canyon.\n\nCUSTOMIZE YOUR CHARACTER\nUnlock a vast array of cosmetic items, from iconic brands to legendary streetwear, and build a look to show off your style as you dominate the slopes and trails.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Riders Republic Premium Edition",
+        "nsuId": 70070000041632,
+        "numberOfPlayers": null,
+        "publisher": "Ubisoft",
+        "rating": 13,
+        "ratingContent": [
+            "Lyrics",
+            "Users Interact",
+            "In-Game Purchases (Includes Random Items)"
+        ],
+        "region": null,
+        "releaseDate": 20261209,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9482f0104f1713d4a83dee8be689c9c8531fb0b03ae6c1ec1396f0c618d0350c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f7cd5a083a1b3fdbfeb20bb0f19e290a1c6b6fcc70c9a1a7a1e7a59bdda0229a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0d536c4d0c3a79b6f1063d5f1c417855fb90ecf11dda5e22b7af4440c7b438a5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/22cbb13df03fa581b4aa416ee2568eba52c19077a779c1156ffe87c6a55d7190.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/77bd09d6030f068203c7692de843cc36d9d37696cd1fdea0bbabaff9382232f9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/39d0dcd02621e38daf8849248dacfda419c0d66a3db6a628925713e2a5a4ece3.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70070000041644": {
@@ -1174869,6 +1176086,43 @@
         "size": 1112539136,
         "version": null
     },
+    "70070000042547": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/30e26f966cfe8f3c9750eda8549269b45127713691de22f5294f7d18afb6a8f9.jpg",
+        "category": null,
+        "description": "Digital Deluxe Edition includes Danganronpa 2×2 game, materials created for this title, and access to the Photo Studio feature.\n\nDigital Deluxe Edition:\n・Main game\n・Digital Deluxe App\n*Please note that the Digital Deluxe App contains spoilers. We strongly recommend viewing it after completing the game.\n\nDigital Deluxe App\nEnjoy new illustrations and songs created for Danganronpa 2×2, as well as special, exclusive content.\n\n- Photo Studio\nA mode that lets you create your own photos by combining your choice of backgrounds, characters, expressions, and stickers.\n\n- Artwork Gallery\nA mode for viewing illustrations such as character design sketches and concept art.\n\n- Sound Gallery\nThe new sound gallery, featuring remixes of your favorite tracks from series veteran Masafumi Takada!\n\n- Character Gallery\nA mode where you can view the character sprites and different facial expressions, and voice clips. It also includes some facial expressions that were not used in the main game.\n\n- Special Trial Version\nA mode that allows you to play a version featuring an original storyline—previously available only as a playable demo at events.\n\n<Story>\nJabberwock Island—once a popular tourist destination, this now uninhabited island remains oddly pristine. You and your classmates at Hope's Peak Academy have been brought to this island for a school trip. However, the fun time in the sun ends abruptly as Monokuma returns with his murderous scheme. Trapped on this island of mutual killing, your only hope of escape rests in solving the island’s mysteries. But be warned—sometimes the truth can be its own despair...\n\n<A brand-new scenario the fans were waiting for!>\nThis latest installment features an all-new storyline built on the foundation of \"Danganronpa 2: Goodbye Despair\". The original setting and cast of characters are back, but a single incident leads to an entirely new set of victims, culprits, and tricks. The new scenario offers the same volume of content as the original, delivering a complete and immersive experience.\n\n<The original scenario, now powered up!>\nAlso included is the original \"Danganronpa 2: Goodbye Despair\" scenario, adapted to modern platforms with updated visuals and refined presentation. Enjoy the thrilling story with beautiful new graphics and quality-of-life improvements!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Featuring an all-new storyline based on \"Danganronpa 2: Goodbye Despair\"!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Danganronpa 2x2 Digital Deluxe Edition",
+        "nsuId": 70070000042547,
+        "numberOfPlayers": null,
+        "publisher": "Spike Chunsoft US",
+        "rating": 17,
+        "ratingContent": [
+            "Blood",
+            "Intense Violence",
+            "Sexual Themes",
+            "Strong Language"
+        ],
+        "region": null,
+        "releaseDate": 20270114,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/f31e28a93014bacac3018e5d858a5c80928ffc08d1c0ca7e45ad8de2bca67f53.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9e9201e12f149535b2862060cfd51f21dc0239cbfa37c57737c9a9f1aa086f26.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d349c6d3052b138b7645e03d4eb79137122041e5751befac243b93bb620ca694.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4915dbe61c692a9e7a3f74c4766d4246874bf555a3b8b5af9ba6fec65b2e9b95.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eb51ded2d19c8b3ad908e24b795420379352a588cfb0e99e8c47301611ecba17.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/42970cbdd6d97d9404e7ef9604379e6927228c92643a88e703e4390842178fa7.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70070000042754": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a77ebb733584c6cd69e3635006cece2bf16249c437bff8801eb163451d8af72b.jpg",
         "category": null,
@@ -1174936,6 +1176190,44 @@
             "https://img-eshop.cdn.nintendo.net/i/601c0dc55b62a86954da64d70ce2467d2be55aa5ab2defbf539bec0ff24232e6.jpg"
         ],
         "size": 0,
+        "version": null
+    },
+    "70070000043032": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6dd718ddfe3eb4c9e1e608aa8a64ef57126994b31d18273e4a8335ecfc12d6be.jpg",
+        "category": null,
+        "description": "The Agefield High: Rock the School & Greyhill Incident Double Pack combines two complete Nintendo Switch™ adventures, inviting you to confront the classic Grey aliens invading Greyhill and relive the nostalgia of your high school days in the town of Agefield. \n\nNote that Greyhill Incident is available on Nintendo Switch™ (compatible with Nintendo Switch™ 2), while Agefield High: Rock the School is available on Nintendo Switch™ 2. \n\nAgefield High: Rock the School:\n\nRelive your high school days in the town of Agefield. It’s the early 2000s, and graduation is on the horizon. REBEL with your friends, win over your dream girl and ROCK the school! A coming-of-age adventure about friendship, love, and rebellion inspired by the raunchy teen comedies of the era.\n\nGreyhill Incident Re-probed Edition:\n\nGreyhill Incident is a story-driven Survival-Horror game that takes place during the early 90s. As Ryan Baker, equipped with a baseball bat and a few bullets in his trusty revolver, the story takes you across the atmospheric neighbourhood of Greyhill, which is invaded by UFOs & Grey Aliens.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "The Agefield High: Rock the School & Greyhill Incident Double Pack",
+        "nsuId": 70070000043032,
+        "numberOfPlayers": null,
+        "publisher": "Perpetual Europe",
+        "rating": 17,
+        "ratingContent": [
+            "Blood",
+            "Partial Nudity",
+            "Sexual Themes",
+            "Strong Language",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261207,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/5b6eb87f8b4133f33c654ccf68dd9721b8bb8f4a34951d765978299bf7c0d347.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9d61cf406e6faecfcd2dc8e09057738f482accfd25b15e0e96a150fa6bf47cb5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ef55f36fdcd2fa074a4025c1323ae09280ef9f537a81c359c0a9bf57d30a6208.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5deed99d559ce789dc798673c92d42dd80f3540ce3b0552e88cd5334a8bc1fd5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4115fcd891536c30c8ae8ef513cc0e19d093019c1555909929c802012c3ebbc8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/13752d78d0372c4de69a2c0b31775e53e18b377b98274e03772a98a8b1ea3432.jpg"
+        ],
+        "size": 4354736128,
         "version": null
     }
 }
