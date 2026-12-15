@@ -4970,7 +4970,8 @@
             "ru",
             "ko",
             "zh-Hans",
-            "zh-Hant"
+            "zh-Hant",
+            "th"
         ],
         "name": "The Legend of Zelda: Tears of the Kingdom",
         "nsuId": 70010000063715,
@@ -4991,7 +4992,7 @@
             "https://img-eshop.cdn.nintendo.net/i/ec907a9568fb27177faf87288e98cee15f4fc4f0ff575ab39b150b3c6efe0350.jpg",
             "https://img-eshop.cdn.nintendo.net/i/93371908bf7e5d101ec89a053b4aca94f508d22fec4cffa72da16bf6d7a31f87.jpg"
         ],
-        "size": 17688428544,
+        "size": 17696817152,
         "version": null
     },
     "70010000063860": {
