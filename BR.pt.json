@@ -523622,6 +523622,59 @@
         "size": 1414529024,
         "version": null
     },
+    "70010000098071": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b4a509ca6251b0991669964b342635ec231e7f8a9cd0119f29c4ecbaeca5a916.jpg",
+        "category": [
+            "Ação",
+            "Multijogador"
+        ],
+        "description": "Torne-se um Consangre do Crepúsculo, um ser sobrenatural dotado de habilidades especiais concedidas pelo poder do sangue, e participe de batalhas online* para até oito jogadores neste jogo de ação multijogador.\n\nOs Consangres foram convocados para a batalha no crepúsculo da humanidade. Forme alianças transitórias e rivalidades ferozes enquanto enfrenta inimigos e compete pelo direito ao Sangue Originário.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "O pranto da lua fluirá por um só",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "The Duskbloods",
+        "nsuId": 70010000098071,
+        "numberOfPlayers": 1,
+        "publisher": "Nintendo",
+        "rating": 16,
+        "ratingContent": [
+            "Violência",
+            "Medo",
+            "Interação de usuários"
+        ],
+        "region": null,
+        "releaseDate": 20270318,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/5ef2f8abbc8b02fd7c543ecee31999b238f0ce87d5e5ff15dceada0d8299b6a4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/599da75593ee67d7b797e435a688d127ded60fb5af42f7bfaeab490ff475ef00.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2dead03c5cb53972d1e27347134c72cf65603ed47da3db740f677cd51a17358b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7242eaa5589729bdfe3f9b9a8bb58da884af500b5005fc115251e5db37945169.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cff2df8e205c839d23a175755ddf8b107ffb333a13d7681e6b9acd7e37e54500.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7ac7a67d5973e984c95191322fbed8a8fa09a2fc35ad3afd434e4e54d158e6bc.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000098077": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/219c1770532cc23b657a2476a2ff9f3d6f132c71cc02e69d3660291b988891a1.jpg",
         "category": [
@@ -610428,6 +610481,53 @@
         "size": 144703488,
         "version": null
     },
+    "70010000114585": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+        "category": [
+            "Luta",
+            "Multijogador"
+        ],
+        "description": "Em Injustice 3, chegamos ao clímax da aclamada franquia de jogos de luta da NetherRealm Studios, estrelada por personagens icônicos da DC. Ainda atormentado pela perda de Lois Lane e pela destruição de Metrópolis, o Superman busca eliminar todas as ameaças à paz por meio de controle absoluto. Batman, seu antigo aliado e amigo, lidera uma resistência fragmentada, determinado a restaurar a liberdade em um mundo que vive sob a sombra do Regime.\n\n- Escolha a partir de uma ampla lista de super-heróis e supervilões da DC, reunindo os favoritos dos fãs e personagens estreantes em Injustice.\n- Experimente um estilo de luta único com cada personagem, inspirado em seus poderes icônicos, personalidades e décadas de narrativas da DC.\n- Use o sistema de equipamentos para representar visuais icônicos de diferentes eras da DC e criar o seu combatente do seu jeito.\n- Lute em fases imersivas que transportam você para cenários clássicos, adorados e inéditos da DC.\n\nA luta por justiça começa agora.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/300ad23df23b11c30415b9e926a324e2b281b7dd9b9a1b99e4cf11291cc44086.jpg",
+        "id": "04006E20267AA000",
+        "intro": "A Justiça Retorna",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Injustice™ 3",
+        "nsuId": 70010000114585,
+        "numberOfPlayers": 2,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270427,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/38972a70aab252b8d3ef9da532a09633be9a0328abdc78cfe797068d85ccf64f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/76370a658339f8a69cad6c02b94fb2defa53db6d50e54bbf8d9f89291abe8f97.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/598b61e6337f651c2c2dcd85b302a85ebcdb7495ac03a0d127efe5a19afc7130.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0bcdb7f21a6c87a7856b79b7cefe2720d97d6939a24da580a6b16e77976e732f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6aa6c7f8bdd3010adfdb55be95f841b57319f35306430595f1ffb05f25c28e4c.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000114591": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8ee309ecef1a0f2b3602f40fabacbc5a91aa2f7eed3e97528888d187327d2f2d.jpg",
         "category": [
@@ -671600,6 +671700,57 @@
         "size": 2125463552,
         "version": null
     },
+    "70010000126755": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b3efce32566f06b55323fde76d43e900535d39e333ab588c486e958fb889a85b.jpg",
+        "category": [
+            "Simulação",
+            "Estratégia"
+        ],
+        "description": "Com Tropico 7 – Special Edition, você volta a calçar as botas brilhantes dele para construir a nação do seu arquipélago e - literalmente - mover montanhas.\n\nExerça seu controle e molde a paisagem que está construindo de acordo com sua visão. Planeje e construa complexos layouts de cidades, atenda às necessidades multifacetadas de seus súditos, dê instruções precisas ao seu exército e observe seus oponentes no conselho, tudo isso enquanto se deleita com seu próprio esplendor.\n\nO Tropico 7 – Special Edition coloca o destino de Tropico em suas mãos no Nintendo Switch™ 2, com controles por mouse para Joy-Con™ 2 (R), GameChat e uma série de extras: a nova e exclusiva fachada do palácio “Bunker”, a roupa “Revolucionária” para El Prez e novos itens decorativos para o seu palácio – 3 para o telhado e 4 para o jardim. O compêndio digital “Making of Tropico 7” oferece informações adicionais dos bastidores, fatos e detalhes.\n\n• Conduza sua nação a novos patamares: Tropico 7 conta a história de sucesso contínuo de El Presidente em 5 mapas de campanha - estrelando ele mesmo, Penultimo e um novo nêmesis: Victoria Guerra.\n\n• Edição Especial: Com controles por mouse para Joy-Con™ 2 (R) e ao GameChat, esta Edição Especial acrescenta um toque a mais ao seu reinado, incluindo também a fachada exclusiva do palácio “Bunker”, o traje “Revolucionário”, 7 itens decorativos presidenciais e o compêndio digital “Making of Tropico 7”.\n\n• Mais é mais: Arquipélagos, com as maiores ilhas da série, aguardam seu domínio, expandidos com 10 cenários extras, mais de 20 mapas sandbox e possibilidades infinitas com um gerador de mapas aleatórios.\n\n• Mova montanhas - literalmente: Apague-as, crie praias ou até mesmo crie ilhas totalmente novas! O novo recurso de terraformação dá vida aos seus sonhos megalomaníacos. Comece aquele projeto gigantesco - AGORA!\n\n• Besteiras uhm... Política: Navegue pelas armadilhas e pelos buracos da política interna ao convocar as diferentes facções para o seu conselho, uma nova maneira de encontrá-las cara a cara enquanto você pulveriza os sonhos delas ou as usa para um GRANDE NEGÓCIO em seu próprio benefício.\n\n• Faça do mundo o seu playground: Eleições, discursos eleitorais e um vasto portfólio de decretos, dependendo de sua posição política, apimentam seu governo diário, enquanto você lida com assuntos estrangeiros e, ocasionalmente, rouba... uhm, realoca um marco histórico para se deleitar com seus benefícios.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/92e87d7e323d0c197c602e53843bf7dcf6dfec3fc76e333aaa8405ec925a9589.jpg",
+        "id": "04003690287D4000",
+        "intro": "Tudo ou nada! Você é livre para concordar com El Presidente - sobre a grandeza de Tropico e suas incomparáveis habilidades de liderança.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Tropico 7 - Special Edition",
+        "nsuId": 70010000126755,
+        "numberOfPlayers": 1,
+        "publisher": "KalypsoMediaGroup",
+        "rating": 14,
+        "ratingContent": [
+            "Violência",
+            "Drogas",
+            "Linguagem Imprópria",
+            "Usuários Interagem"
+        ],
+        "region": null,
+        "releaseDate": 20270128,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/56d8a60f3000daf169a97425219727bf13dd37b6058d8e99614f79f8a80ac3e9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4df57ec4d650ed4c16fd31f2e34e66946df1d207d29286dd146772addb853591.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6d2a9ae16c1b9200e07f091ac700c9fa19f0800c91c728b2576b33b20a7f06d9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cb91747e06f222c31588a346ea7fe87f13baa9a80da2f49e5153a356b886e9c7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8b58f45b95bb1baa95552cc21f674bd5c299ff4554ba4e60903addb4cacabc5c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a64631c1f458fbb1c3852006f29d114103e18936cc177fdb2776e67e31971457.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000126758": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6fe296d594e1cbb68c7293357fe4677d5473b75dd52920770889a23960570e09.jpg",
         "category": [
@@ -677986,6 +678137,50 @@
             "https://img-eshop.cdn.nintendo.net/i/5e5bea6a831f93662d07929d5043cc32d7471c43637273710a6db63dc11df975.jpg"
         ],
         "size": 1257242624,
+        "version": null
+    },
+    "70010000128119": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8ea8db0a50bb2a93eb21689c1cd8d827cdca3844ef2d46d3276a6f6cb4147ce4.jpg",
+        "category": [
+            "Aventura",
+            "Ação"
+        ],
+        "description": "A versão do Spyro™: A Realm Beyond para Nintendo Switch™ 2 está disponível exclusivamente por meio de Download Digital na eShop da Nintendo no Brasil.\n\nReserve e receba:\n\n- Visual Bolotudo para Spyro™\n\nAlce voo como Spyro™, o Dragão, em uma aventura inédita!\n\nSpyro™ se vê perdido no reino encantador de Emestria, uma terra estranha e vibrante repleta de magia outrora adormecida que de repente despertou com a sua chegada. Essa energia mística pode ajudar Spyro™ a voltar para casa, mas ele não é o único atraído por seu poder.\n\nOs Saqueadores, um mal ancestral outrora considerado banido deste reino, estão de volta para invadir Emestria e drenar sua magia. Agora, Spyro™ precisa da ajuda de novos aliados para lutar contra essa horda cruel e, quem sabe, descobrir como voltar para casa.\n\nAbra bem as asas e explore o mundo aberto de Emestria e lute para proteger este reino antes que ele mude para sempre.\n\nELEVE-SE\nAbra caminho pelo reino com sequências de mergulhos, escaladas e curvas fechadas conforme navega pelo mundo do seu jeitinho. Sobrevoe pântanos devastados, desvie de postos avançados inimigos e escale uma floresta colossal com total liberdade.\n\nUM REINO DE POSSIBILIDADES\nAventure-se pelas vastas e variadas regiões de Emestria, do tranquilo santuário do Vale Arcadiano até as areias flamejantes e marcadas por batalhas das Dunas Escaldantes. Descubra um mundo repleto de flora exuberante, criaturas curiosas e feras ferozes.\n\nA CHAPA VAI ESQUENTAR\nElimine inimigos dos céus ou parta para o combate corpo a corpo com um estilo de luta inédito e emocionante. Lance bolas de fogo de longe ou enfrente os saqueadores garra a garra. Agarre e arremesse os inimigos uns contra os outros antes de expelir uma chuva de fogo para mandá-los embora.\n\nALÉM DOS LIMITES\nDê asas ao dragão que há dentro de você e escolha as habilidades que definirão sua aventura. Desvende os mistérios ancestrais para dominar a arte do voo e aprenda a controlar magias lendárias. Alcance um novo patamar e torne-se o herói que Emestria precisa.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Voe pelos céus em 2 de abril de 2027, já disponível para reserva antecipada!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "zh-Hans"
+        ],
+        "name": "Spyro™: A Realm Beyond",
+        "nsuId": 70010000128119,
+        "numberOfPlayers": 1,
+        "publisher": "Activision",
+        "rating": 10,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270402,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e34017137b4468fbc034147359966d429f3cb1491b15802a024ce0a1e07f494a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/516c67c73a3c0c8d5f1f1ced037694d08d5a7468cf70280b03226a53433141e4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a3bd635a4c36fb4fefd98a2539f751f54fc75df1088c24bcfadf67b3b0ed74f1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4a84645222854b6bc604db44044b3cd0b997cb56481e1297dca72dfe03f5a3ea.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5ac30b60df4cd2d726bc34ff941c9f0fddaceb40ee59c72d8379cdb2256eefc2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ed48828364b4654d38d72e94e7e28d066ffdca769c87ea3eed3d8d3157a666bb.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000128151": {
@@ -687272,7 +687467,12 @@
         "numberOfPlayers": 1,
         "publisher": "SQUARE ENIX",
         "rating": 14,
-        "ratingContent": null,
+        "ratingContent": [
+            "Violência",
+            "Conteúdo Sexual",
+            "Drogas Lícitas",
+            "Linguagem Imprópria"
+        ],
         "region": null,
         "releaseDate": 20270408,
         "rightsId": null,
@@ -700432,6 +700632,60 @@
         "size": 2517630976,
         "version": null
     },
+    "70010000133791": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6ec9ce825d262a8de514b5cda8fdfd61953b5f11ce5cd48636f36e21baac5171.jpg",
+        "category": [
+            "Estratégia",
+            "Multijogador",
+            "Outros"
+        ],
+        "description": "O Commandos: Origins - Deluxe Edition oferece uma experiência única para os fãs da série, mergulhando na rica história do Commandos, uma série que definiu o gênero no espaço das táticas em tempo real, e adicionando alguns itens extraordinários ao longo do caminho.\n\n• Skins legadas: Com esse pacote, os 6 Commandos de Commandos: Origins podem mudar seus visuais para refletir o estilo clássico de Commandos 2: Men of Courage.\n\n• Calendário digital: Com 12 motivos exclusivos do jogo, este calendário digital traz um pouco do espírito Commandos para sua vida cotidiana.\n\n• Banda sonora original: Deixe que estas 15 faixas sinfónicas cuidadosamente elaboradas da banda sonora original o transportem para os cenários desafiantes da Segunda Guerra Mundial.\n\n• Modelo exclusivo de impressão em 3D: Imprima seu próprio busto da Boina Verde com este exclusivo modelo de impressão 3D.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/bb989ce3c704a485c37055b60ef97d6082c123d61f8c0a6e856ccd9bfb149d49.jpg",
+        "id": "04009F402963C000",
+        "intro": "ALARME! Você foi selecionado para uma missão que moldará o destino do mundo todo.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "pt",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Commandos: Origins - Deluxe Edition",
+        "nsuId": 70010000133791,
+        "numberOfPlayers": 2,
+        "publisher": "KalypsoMediaGroup",
+        "rating": 14,
+        "ratingContent": [
+            "Violência",
+            "Drogas Lícitas",
+            "Linguagem Imprópria",
+            "Compras on-line"
+        ],
+        "region": null,
+        "releaseDate": 20261215,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/dad4fc74589d6c3e1f7f6514aea629efd09e5b8a6b72ab2b81774f892979f409.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9fc714796c5a9904dab56333156713bc72a69aae2554b6535b160f662968903c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f1741bde097543e41602807fbd305f7e8803d13c008bf590956667cc9ba95fc8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c7e4af4e7ab9b6d6b9e050106d430e7156c671c91c5f00bda88ba8f5ddc53c6a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f985961346c3c036028531bf22b55df412c7a7c4ce512d56d52614f83a8e0e2a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ad589f1a37e032f90e3e9f4c62c1a1ce779f18effdcdeb51f411aba55038c643.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000133794": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f897aa9c63a4a8e12b8dabe620859bf83dadc5ae10e53f0cb99a3a208b2f0e08.jpg",
         "category": [
@@ -700835,6 +701089,56 @@
             "https://img-eshop.cdn.nintendo.net/i/2f8c6b4e340391c03a481e9752ae10ee62e275cc017b8805ec893ce5b2e2bf52.jpg"
         ],
         "size": 233832448,
+        "version": null
+    },
+    "70010000133888": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3b2bbee48557f7948dab9f015255007dda209411e12f46ca38c6c2775979a917.jpg",
+        "category": [
+            "Ação"
+        ],
+        "description": "Mega Man e Proto Man usam seus próprios estilos de combate para restaurar a paz à cidade!\nTranscenda seus limites com \"Override\" e enfrente inimigos poderosos!\n\nUse Chips Personalizados e crie estratégias para encarar fases empolgantes nessa nova experiência de Mega Man!\n\nPersonagens jogáveis:\nDessa vez não é só o Mega Man, Proto Man também entra pra briga!\nMega Man é equilibrado no combate de curta e longa distância, e o Proto Man é feito para priorizar ataques de curta distância.\n\nSistema Override:\nEsse sistema permite que os robôs deem uma sobrecarga intencional em seus próprios limitadores para ganhar uma quantidade excepcional de força por um curto período.\nPorém, quando a sobrecarga termina, o robô irá operar com capacidades reduzidas por um tempo, então use estrategicamente.\n\nArmas Especiais:\nArmas desenvolvidas ao analisar os poderes especiais dos robôs que o Mega Man derrota.\nCada arma tem características ofensivas únicas.\nDiferente da Mega Buster, Armas Especiais precisam de energia de ama para serem usadas.\n\nAções de Escudo:\nProto Man pode implementar novas funções no seu Proto Shield analisando dados de combate dos robôs que ele derrota.\nVárias ações estão disponíveis com comandos de controle.\nMas tome cuidado, se o Proto Man usar muitas Ações de Escudo seguidas, ele irá sobreaquecer!\n\nSistema de Chips Personalizados:\nUm novo sistema que Mega Man e Proto Man podem utilizar.\nChips Personalizados mudam e melhoram as capacidades de um robô, então tente encontrar a melhor combinação pra você!\n\nChefes:\nUm elenco diverso de chefes aguarda Mega Man e Proto Man.\nAlguns deles até já apareceram em jogos anteriores!\n\nÉ necessário aceitar o Contrato de Licença de Usuário Final para jogar este título. (https://manual.capcom.com/eula/game/)",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/9cd08a4a19e3469d8929ac3db4cc3e7959cf9f40fd496488560fcbf6f28ad31a.jpg",
+        "id": "04004370299E6000",
+        "intro": "Dois heróis, dois estilos de luta únicos!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Mega Man: Dual Override",
+        "nsuId": 70010000133888,
+        "numberOfPlayers": 1,
+        "publisher": "CAPCOM",
+        "rating": 14,
+        "ratingContent": [
+            "Violência",
+            "Compras on-line"
+        ],
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/866ecbd6eec82392d1b88ea6c3b45c8b63f700fcbdceabbc7f402bb58192e0e6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e43a809087ef969bea9bdc5f52b0d2a77b8545903133acf63805a9e5686dfc37.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2cfbf96290e382548ced434319b8e843ce6e590c9e6c507fc4a9e84e1eaa117c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c84c87de752041b132fced29286f61930f6e0b4db8055238f777bb8aa85e1dd7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/17a219102c095750f37816b3421417c366a0a0c1907f35dbfa55d6756cace766.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8693e13d348b6f7d43acbc6e817a3d47225912b96625fd8bb81b59f9afb0fe47.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000133895": {
@@ -713446,6 +713750,55 @@
         "size": 1965031424,
         "version": null
     },
+    "70010000137959": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/60a9ab62861bf0671b91fb3f9621b0f713a59a3d6929787448140208811ceacb.jpg",
+        "category": [
+            "RPG",
+            "Estratégia",
+            "Aventura"
+        ],
+        "description": "STARDUST: Wish of Witch é um SRPG em pixel art por turnos para um jogador que reimagina o encanto dos RPG de estratégia clássicos para a era moderna.\n\nOs jogadores atravessam campos de batalha numa aventura centrada nas estrelas e no destino, crescendo ao lado de personagens com personalidades e histórias distintas.\n\nUm mundo em pixel art delicadamente vivo combinado com uma apresentação dramática oferece uma avassaladora viagem de fantasia.\n\nUm Mundo de Aventura e a Estrela que Concede Desejos\nOs segredos ligados às estrelas, a viagem de um rapaz e de uma rapariga e uma história de crescimento pelo caminho.\nA guerreira maria-rapaz “Star” e o seu amigo de infância, o mago “Yu”, embarcam numa aventura!\nO que lhes espera no final do caminho?\n\nUma Vida Vibrante em Pixel Art Trazida para o Ecrã\nAnimações de sprites completas aliadas a uma direção cinematográfica criam uma profunda sensação de imersão, como se te estivesses a aventurar num mundo vivo.\n\nProfundidade Estratégica que Respeita a Tradição SRPG\nCom base nos princípios da estratégia por turnos, um sistema de cartas expande ainda mais a profundidade de combate e as variáveis.\nDesfruta de uma estratégia refinada que agradará tanto a veteranos de SRPG como a novos jogadores.\n\nBatalhas Emocionantes por Turnos Forjadas por Contra-ataques e Combinações\nLê os movimentos dos teus adversários e muda o rumo do jogo com contra-ataques e combinações.\nTodas as decisões podem determinar a vitória ou a derrota – aguardam-te momentos tensos.\n\nCenários Animados em 2D que Coroam a Batalha\nAnimações em 2D espetaculares revelam-se ao desencadear habilidades supremas.\nDelicia-te com os momentos mais decisivos que sacodem o campo de batalha.\n\nPassos Dados com Companheiros em Direção à Origem das Estrelas\nCria um grupo com companheiros carismáticos e aproxima-te da verdade escondida entre as estrelas.\nE pelo caminho, a tua história será concluída.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/d715fa1f24ec409ddf56ad45db76d193da8232ada22ff431f259d4ff52a9f27a.jpg",
+        "id": "040020602A4F6000",
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "STARDUST: Wish of Witch",
+        "nsuId": 70010000137959,
+        "numberOfPlayers": 1,
+        "publisher": "Silver Lining Interactive",
+        "rating": 10,
+        "ratingContent": [
+            "Violência",
+            "Linguagem Imprópria"
+        ],
+        "region": null,
+        "releaseDate": 20261214,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/d5955eb7f4df373495c22aef87d3bd17044b10a64df630213372a2c8f60a2d8e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2633db237d39a004503d05d6de802854fa3d7f6bad478f506849a6ba9eb55643.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fb0abb71085d8bfdaf21b6d40a57686e185ff7b31ab00ee6bdb06879eaddca80.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a98d47f7ac5a2603c638a4e9ab75e1ed8458719b5672cacbf0877723c871903e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4ec73a855c6b10ce4d7203c5c6ac70b885190570111e064a7d4753b60c7fe755.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2182c06e91be26c1ea3a8ce8e93a0187ba1655ad56bf3e737a3241dd93883c4f.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000137977": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3b956fa4f2063f71c3c1a61f20ecde4c4898cb54cfd73180cf581a22a7fd010a.jpg",
         "category": [
@@ -718199,6 +718552,44 @@
         "size": 630194176,
         "version": null
     },
+    "70010000139517": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/862d997587210018ffb937f40b3fb1534a5e7bb6ad40d5ada308951afe40b545.jpg",
+        "category": [
+            "Aventura",
+            "Arcade",
+            "Plataforma"
+        ],
+        "description": "Pule, abaixe-se, acelere e freie para testar seus reflexos enquanto desvia de obstáculos e inimigos! Colete ingredientes pelo caminho para preparar poções, desbloquear novos poderes e ir ainda mais longe. Encare desafios em mapas selecionados aleatoriamente nesta nova mistura de elementos do gênero!\n\nJunte-se a Mimi, uma pequena bruxa com uma grande aventura pela frente, e explore uma mina mágica repleta de ingredientes, mistérios e perigos nesta nova e divertida aventura!\n\nBrew & Dash é um jogo de corrida semi-infinita em que Mimi está em busca de preparar uma poção misteriosa. Para isso, ela precisará atravessar diversos biomas, superar inúmeros desafios e dominar suas habilidades e poções mágicas ao longo do caminho.\nFuncionalidades\n- 5 biomas únicos: Explore cinco biomas distintos, cada um com sua própria personalidade e novos perigos.\n- Personalize Mimi e seu carrinho de mina: Colecione diversas skins para a pequena bruxa e seu fiel carrinho.\n- Prepare suas próprias poções: Combine ingredientes de diferentes maneiras para criar uma variedade de poções mágicas.\n- Ciclo de dia e noite: Acompanhe a mudança de atmosfera conforme o dia dá lugar à noite.\n- Pixel art colorida: Aprecie um estilo visual vibrante, cheio de charme e personalidade.\n- Trilha sonora dinâmica: Ouça músicas que evoluem conforme você avança na aventura.\n- Mapas de plataforma feitos à mão: Explore fases cuidadosamente projetadas, repletas de desafios de plataforma.\n- A história de Mimi: Acompanhe a jornada de Mimi enquanto ela se aventura cada vez mais fundo na mina.\n- Uma curva de aprendizado acentuada: Supere obstáculos cada vez mais desafiadores à medida que aprimora suas habilidades.\n- Controle total do carrinho: Assuma o controle do seu carrinho de mina para enfrentar cada curva e obstáculo.\n- Ingredientes raros: Encontre e colete ingredientes raros para suas experiências mágicas.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/dafe82c6e72916468cf03dcd7cb14c97a420e6d095bf5c65566c4efef975f69d.jpg",
+        "id": "040047602A2EE000",
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Brew & Dash",
+        "nsuId": 70010000139517,
+        "numberOfPlayers": 1,
+        "publisher": "Alchemy Games",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261211,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/73f33d3fd2d6e99bb3779a4d45379abaf101cb9beb96bb853f3de2af3503fa23.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3e1c1270bdcd55ba2deb71c756c4e0c67388a96da3a5b5166af72e80f38ffb0a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/56b808c0f7c82214ec7271eb7748122511e112331cc89073b3a22626981bb375.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1e7edc9b2864c81e729d906d43a37c626c6f681883f14daa6cbfc65e883831a2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/574ece95e16f63849fa13a0ad61c7fc80f89e3c79b11b49ccacbd511e46069ad.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2ac8950cfa02d35f24928079013102acc294d0bf3319315df05e91b589a39d10.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000139519": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/862d997587210018ffb937f40b3fb1534a5e7bb6ad40d5ada308951afe40b545.jpg",
         "category": [
@@ -721082,6 +721473,51 @@
         "size": 216006656,
         "version": null
     },
+    "70010000140801": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c76d72d212ef0447d6f6545fb07121e542c8d8d341d82058cf653473a107a3a3.jpg",
+        "category": [
+            "Plataforma",
+            "Ação",
+            "Aventura"
+        ],
+        "description": "Uma das melhores aventuras de plataforma da sua geração está de volta, melhorada para o Nintendo Switch™ 2. Yooka e Laylee voltam para uma aventura 2,5D em tamanho total, com um mundo 3D que é a aventura por si só. As fases podem se alterar para criar novas maneiras de jogar, e o Covil Impossível do Abélio Lucralto aguarda você para testar suas habilidades.\n\nExplore mundos vibrantes cheios de inimigos, segredos e itens para coletar. Conclua objetivos, descubra caminhos ocultos, conheça personagens coloridos e resgate o Batalhão Real, enquanto você se preparar para o maior teste de Yooka e Laylee.\n\nOTIMIZADO PARA NINTENDO SWITCH 2\nCurta visuais mais nítidos, desempenho mais fluido, efeitos visuais melhorados e muito mais!\n\n●\tResolução mais alta no modo TV e no modo portátil\n●\tModo 120 FPS\n●\tEfeitos de oclusão de ambiente melhorados\n●\tTexturas e sombras de alta fidelidade\n●\tDuas trilhas sonoras em orquestra\n●\tPacote DLC Melhor Tônico de Trowzer incluído",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/c51db65ee2689365cda1f38d6426f8dcf1471de4e248f3e7743f845bfc01615f.jpg",
+        "id": "04004A602AC26000",
+        "intro": "A aventura definitiva de Yooka & Laylee. Dois mundos para explorar. Um Covil Impossível para conquistar.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "zh-Hans"
+        ],
+        "name": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+        "nsuId": 70010000140801,
+        "numberOfPlayers": 1,
+        "publisher": "Playtonic Friends",
+        "rating": 10,
+        "ratingContent": [
+            "Conteúdo Sexual"
+        ],
+        "region": null,
+        "releaseDate": 20261215,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/26802a59443c30429ea52b463bec41bd0348e2a81f016b6d6111a42ef3ec36dc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/853c87bc6a56530797efc7519a014903947c907e871c64f680c451cd56964d05.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a1ed3a781c82925a122426239cab7b151c9dd39c59dc63becbb7a5428d63ab3a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ee241cbc27eaab9b77c62a14366ef0dca01d66f9219be657bfd091e61a0e4466.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/40d1b7774e0142ecad4afb9078c285746a8b45e17f0236f7b3f783cb269db900.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/aca4516f404c4bc43dedf69f375961f2692079d6f7b03f15878e3da9dd41641e.jpg"
+        ],
+        "size": 6291456000,
+        "version": null
+    },
     "70010000140823": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/df279798cc49a21831b570b814025db9735d22cf7dd2ba2faf83f40cbc21c790.jpg",
         "category": [
@@ -722962,6 +723398,48 @@
         "size": 96468992,
         "version": null
     },
+    "70010000141586": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0dbf4c06bd42179d6b6f78eea0471e2c5e2f49e834658c16a6e513ce28862416.jpg",
+        "category": [
+            "Simulação",
+            "Estratégia"
+        ],
+        "description": "Revivido nesta nova Edição Completa, reviva a experiência completa do RollerCoaster Tycoon 3 ou mergulhe nela pela primeira vez e sinta a emoção de um clássico que definiu o gênero, completo com os pacotes de expansão “Soaked!” e “Wild!”.\n\nSeu parque. Do seu jeito.\nSeja o que for que você queira criar, o RollerCoaster Tycoon 3 oferece as ferramentas e a liberdade para construir o parque de diversões dos seus sonhos.\n\nAdministre como um magnata e chegue ao topo\nControle as finanças do parque, as lojas, os serviços e a equipe para ter sucesso em dezenas de cenários. Torne-se um verdadeiro magnata e embarque em sua nova e promissora carreira, ou crie seu parque ideal sem preocupações financeiras no modo sandbox. Atenda às necessidades dos visitantes e mantenha seu parque funcionando perfeitamente para ter sucesso.\n\nPrepare-se para se molhar com “Soaked!” e se aventurar no “Wild!”\nEsta edição completa inclui todo o conteúdo dos pacotes de expansão “Soaked!” e “Wild!”. Aproveite o desafio adicional de criar e gerenciar emocionantes parques aquáticos e espetaculares habitats para animais.\n\nReimaginado para o Nintendo Switch™\nExperimente uma interface reimaginada em qualquer lugar com novos controles intuitivos, projetados para ajudá-lo a construir o parque temático definitivo a qualquer hora e em qualquer lugar.\n\nDesfrute das atrações\nExperimente suas criações com a câmera de montanha-russa característica do RollerCoaster Tycoon 3.\n\nRepleto de conteúdo\nVocê tem liberdade para encher seu parque movimentado com mais de 300 montanhas-russas e brinquedos, 500 peças de cenário, 60 lojas e serviços, além de 20 animais para criar e cuidar.\n\nPeep Designer\nCrie seus próprios visitantes e vivencie suas criações através dos olhos deles\n\nMixMaster\nImpressione seus visitantes com shows personalizados de luzes a laser e fogos de artifício para encantar e deslumbrar.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/95d6903c67d47087ecda47a9d0bcb9c2c6e5e6a481c71bf2799edb1596fc2d03.jpg",
+        "id": "040076802ADD8000",
+        "intro": "Construa o parque dos seus sonhos e redescubra o best-seller aclamado pela crítica, um jogo de simulação de montanhas-russas.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "nl"
+        ],
+        "name": "RollerCoaster Tycoon 3 Complete Edition",
+        "nsuId": 70010000141586,
+        "numberOfPlayers": 1,
+        "publisher": "Atari",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261216,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/1605c3cc7726230c6e00d0464af0ec31fef865eed8ed2b7ad422bb95e84bfdd8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/de5bb224276ebaef5ae3fadffda1cf73330aacd9e123089b7b70389ec9cd43f5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/56450dcf9a4849285b211e80ec737f91c4da0510b11a56f8a61575664ed922db.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1c2fdd39e75933f64cab24631037f30b795bf6d7dd4ede24a2805e16090211ab.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fcca6ffdd233bf355dbf727ad43538abe9712fd0815e9bcff5fcbf03bef8ab3e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8626cb9d3dce9b7ccc1bae57cde9ffac523ec3885fdb206f90ea3e219fc445be.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000141615": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/79d798ed87654dd08ee8bee44d949126b0fe66618e559dba2037e9b6cae9942e.jpg",
         "category": [
@@ -723498,6 +723976,53 @@
             "https://img-eshop.cdn.nintendo.net/i/7ecec68aed0140d07467c1131ba8c56f2252e03761da5583998c92dd04d852db.jpg"
         ],
         "size": 328204288,
+        "version": null
+    },
+    "70010000142137": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/385782afec696a1086bd556630ca56a00e614a3a64a8610321cbf1ce108f380c.jpg",
+        "category": [
+            "Simulação",
+            "Aventura"
+        ],
+        "description": "Lake\nHoje é 1º de setembro de 1986. Você assume o papel de Meredith Weiss, uma mulher de meia-idade que está de volta à quietude da sua cidade natal, após viver na grande metrópole. Ela troca a agitada carreira em uma empresa de software para assumir temporariamente as tarefas do pai, que é o carteiro da cidade.\n\nDurante a estadia de duas semanas na linda Providence Oaks, no estado norte-americano do Oregon, ela encontra pelo caminho rostos familiares e muita gente nova. Na pele de Meredith, você decide com quem conversar, fazer amizade e talvez até iniciar um relacionamento romântico.\n\nAconteça o que acontecer, ao final da licença vai ser preciso tomar uma decisão: voltar ao seu trabalho cheio de exigências na cidade grande, ou permanecer na cidadezinha onde cresceu?\n\nLake - Season's Greetings\nÉ a época de Natal. O ano é 1985. Você assume o papel do pai de Meredith, Thomas Weiss, e será bem recebido em um caloroso encontro com Providence Oaks e seus moradores. Consiga as respostas para os mistérios sugeridos em Lake, conheça cinco personagens totalmente novos e descubra qual o papel de um carteiro, às vésperas da aposentadoria, em distribuir o espírito natalino por toda Providence Oaks.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/92d21a53c254f1e6d8269257071d36af5fa6898e831c75024b8a79cdaf8f3976.jpg",
+        "id": "0100C6B010FD6000",
+        "intro": "Com Lake – Nintendo Switch™ 2 Edition, jogue tanto Lake quanto Lake: Season's Greetings!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "pt",
+            "ru",
+            "zh-Hans"
+        ],
+        "name": "Lake – Nintendo Switch 2 Edition",
+        "nsuId": 70010000142137,
+        "numberOfPlayers": 1,
+        "publisher": "Whitethorn Games",
+        "rating": 14,
+        "ratingContent": [
+            "Drogas Ilícitas"
+        ],
+        "region": null,
+        "releaseDate": 20261214,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/fdf99ba1f6550ea09b7673eeb0a9f7dcaa8f33312b36d5915295b7fd4a7f9fea.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/128a11d6494df3bc20f85e2cd81f0ec87cdc83dfc4799f9e1fc4634359b52fea.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/afabfa3b4262c6fdd71f2c98e44a488d1173dc3eb10386c357bc7af1d906ade4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ad8e8fcdb3c1aadc74724892387f64590256a12f4cf954232831d87c082a8231.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b5e25803cc2cf28d803193bce55286dab83d97cff0779e378ee2169137f25a95.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/176766786c3be8fdd405166100570ac17548c2bf285aaccbb2b122cdc6c8a56e.jpg"
+        ],
+        "size": 2025848832,
         "version": null
     },
     "70010000142142": {
@@ -1052841,7 +1053366,12 @@
         "numberOfPlayers": null,
         "publisher": "SQUARE ENIX",
         "rating": 14,
-        "ratingContent": null,
+        "ratingContent": [
+            "Violência",
+            "Conteúdo Sexual",
+            "Drogas Lícitas",
+            "Linguagem Imprópria"
+        ],
         "region": null,
         "releaseDate": 20281231,
         "rightsId": null,
@@ -1052867,7 +1053397,12 @@
         "numberOfPlayers": null,
         "publisher": "SQUARE ENIX",
         "rating": 14,
-        "ratingContent": null,
+        "ratingContent": [
+            "Violência",
+            "Conteúdo Sexual",
+            "Drogas Lícitas",
+            "Linguagem Imprópria"
+        ],
         "region": null,
         "releaseDate": 20281231,
         "rightsId": null,
@@ -1052893,7 +1053428,12 @@
         "numberOfPlayers": null,
         "publisher": "SQUARE ENIX",
         "rating": 14,
-        "ratingContent": null,
+        "ratingContent": [
+            "Violência",
+            "Conteúdo Sexual",
+            "Drogas Lícitas",
+            "Linguagem Imprópria"
+        ],
         "region": null,
         "releaseDate": 20270408,
         "rightsId": null,
@@ -1052919,7 +1053459,12 @@
         "numberOfPlayers": null,
         "publisher": "SQUARE ENIX",
         "rating": 14,
-        "ratingContent": null,
+        "ratingContent": [
+            "Violência",
+            "Conteúdo Sexual",
+            "Drogas Lícitas",
+            "Linguagem Imprópria"
+        ],
         "region": null,
         "releaseDate": 20270408,
         "rightsId": null,
@@ -1052945,7 +1053490,12 @@
         "numberOfPlayers": null,
         "publisher": "SQUARE ENIX",
         "rating": 14,
-        "ratingContent": null,
+        "ratingContent": [
+            "Violência",
+            "Conteúdo Sexual",
+            "Drogas Lícitas",
+            "Linguagem Imprópria"
+        ],
         "region": null,
         "releaseDate": 20270408,
         "rightsId": null,
@@ -1052971,7 +1053521,12 @@
         "numberOfPlayers": null,
         "publisher": "SQUARE ENIX",
         "rating": 14,
-        "ratingContent": null,
+        "ratingContent": [
+            "Violência",
+            "Conteúdo Sexual",
+            "Drogas Lícitas",
+            "Linguagem Imprópria"
+        ],
         "region": null,
         "releaseDate": 20270408,
         "rightsId": null,
@@ -1052997,7 +1053552,12 @@
         "numberOfPlayers": null,
         "publisher": "SQUARE ENIX",
         "rating": 14,
-        "ratingContent": null,
+        "ratingContent": [
+            "Violência",
+            "Conteúdo Sexual",
+            "Drogas Lícitas",
+            "Linguagem Imprópria"
+        ],
         "region": null,
         "releaseDate": 20270408,
         "rightsId": null,
@@ -1072474,17 +1073034,19 @@
     "70050000079765": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7a9fa07e4d927a0d35e3d9069c9d894129e9acdab398cc39b7844714c43f0868.jpg",
         "category": null,
-        "description": "Concede acesso ao seguinte em FATAL FURY: City of the Wolves.\n- Personagem DLC \"???\"",
+        "description": "Concede acesso ao seguinte em FATAL FURY: City of the Wolves.\n- Personagem DLC \"Reina\"",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "0400B3F0259BF016",
+        "ids": [
+            "0400B3F0259BF016"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
         "languages": null,
-        "name": "Personagem DLC \"???\"",
+        "name": "Personagem DLC \"Reina\"",
         "nsuId": 70050000079765,
         "numberOfPlayers": null,
         "publisher": "SNK",
@@ -1072495,7 +1073057,7 @@
             "Compras on-line"
         ],
         "region": null,
-        "releaseDate": 20261231,
+        "releaseDate": 20261217,
         "rightsId": null,
         "screenshots": null,
         "size": 0,
@@ -1079564,6 +1080126,88 @@
         "size": 3145728,
         "version": null
     },
+    "70050000082257": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b77986815eddc00048f0de1634246faa96ae4b145fc8823da7a04f62d885d6a5.jpg",
+        "category": null,
+        "description": "Entre em um novo capítulo de Commandos: Origins com o DLC “Sombras sobre Creta”, uma emocionante campanha de 4 missões que se desenrola após uma das invasões mais infames da Segunda Guerra Mundial: a Batalha de Creta, um confronto que fez história como a primeira invasão aérea em grande escala – a Operação Mercúrio.\n\nAtaque rápido, pense rápido! Seu confiável esquadrão de soldados de elite, o Boina Verde, o Sapador, o Atirador, o Motorista, o Fuzileiro Naval e o Espião são enviados para as paisagens devastadas pela guerra de um paraíso em ruínas. Apoie a resistência cretense, liderada pela feroz e leal Eleni Andris, com seus Commandos, sabotando e espionando os invasores alemães em missões de guerrilha desafiadoras.\n\n• Commandos: Origins – Shadows over Crete traz uma emocionante campanha de 4 missões totalmente dublada após a Operação Mercury. Com a invasão de Creta pelas forças aerotransportadas, as tropas aliadas sofreram uma derrota esmagadora, e a ilha ficou devastada pela guerra e sob ocupação alemã.\n\n• Como um renomado esquadrão de elite, os Commandos são chamados com todas as chances contra eles. Eles são enviados para apoiar a resistência, liderada por Eleni Andris, com missões de guerrilha contra os ocupantes do Eixo.\n\n• O mapa totalmente novo mergulha você na paisagem autêntica e ensolarada do Mar Egeu, retratando a ilha, suas belas costas e edifícios pitorescos com detalhes meticulosos.\n\n• Seus Commandos enfrentam um novo inimigo: as sempre vigilantes unidades de paraquedistas alemães atuam como equipes de resposta rápida e ajudarão seus inimigos quando reforços forem necessários. Você precisará de todas as suas habilidades táticas para ser mais esperto que eles e passar despercebido.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04009F402963D002",
+        "ids": [
+            "04009F402963D002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Commandos: Origins - Shadows over Crete",
+        "nsuId": 70050000082257,
+        "numberOfPlayers": null,
+        "publisher": "KalypsoMediaGroup",
+        "rating": 14,
+        "ratingContent": [
+            "Violência",
+            "Drogas Lícitas",
+            "Linguagem Imprópria",
+            "Usuários Interagem",
+            "Compras on-line"
+        ],
+        "region": null,
+        "releaseDate": 20261215,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/fbf6223e20e8b8b268f18dc8fbab3bc660d0eaba64d6380e1fce76a5ac7c57e3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1e91f0dcc6a5c292b1edee79c73ecba8ebac81b0ce584ab38d0d8d49b67e1f2d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/60a03482ba650da22f02458529f632cbc38726aae5e8429080e49821b295f92e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/963d3f955b45e97dfb5e5c1404453caf3ca2a172e578211aef56e8f90edc431b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1ddfaca39f3551f207dc61f5bdc50291bc673f84db9ad0a4ffdda7ba7bea7344.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/00ee95674fa198057eb4b1184444db2029d75690eaee32277c38a6b93090c477.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000082260": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/473bce45826d4e81323f8f832d359359ba7e2f46503016d645fcbcbd10dd51e4.jpg",
+        "category": null,
+        "description": "Com Commandos: Origins – No Man Left Behind, você volta no tempo e descobre a missão secreta que levou à captura do Boina Verde na França ocupada.\n\nO que começa como uma missão secreta para resgatar um informante com informações cruciais sobre uma nova superarma alemã rapidamente se transforma em uma caçada emocionante e uma captura infeliz. Quando o informante desaparece repentinamente, O’Hara segue as pistas para encontrá-lo e à arma secreta, mas, em vez disso, descobre um grupo de prisioneiros. Ele corre o risco de resgatá-los e acaba sendo preso.\n\nÉ então que o Espião, o Sapador e o Atirador ficam sabendo do desaparecimento de seu companheiro e partem para a França para descobrir o que aconteceu. Guie-os enquanto se infiltram no complexo militar alemão, libertam o Boina Verde e concluem a missão de destruir o protótipo de uma arma que, de outra forma, custaria inúmeras vidas inocentes. O sucesso desta missão está agora em suas mãos.\n\n• O elo perdido: No DLC “No Man Left Behind” de Commandos: Origins, você finalmente descobre os eventos que levaram à captura do Boina Verde, desencadeando a busca por ele e a missão de resgate da campanha principal.\n\n• Embarque em quatro novas missões para descobrir informações cruciais que levam ao protótipo de uma nova superarma alemã, sendo construída no isolamento das montanhas francesas.\n\n• Sua busca por informações e pelo seu companheiro capturado o levará por um mapa enorme e pitoresco do território francês ocupado na Auvergne, abrangendo operações noturnas na floresta e estruturas militares fortemente vigiadas espalhadas pela região montanhosa.\n\n• Encontre novos personagens, incluindo o informante e outros prisioneiros, e prepare-se para enfrentar uma nova unidade inimiga: os Operadores de Rádio, que chamarão reforços e acionam um alarme global se sua linha de comunicação não for cortada antes que ele seja eliminado.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04009F402963D003",
+        "ids": [
+            "04009F402963D003"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Commandos: Origins - No Man Left Behind",
+        "nsuId": 70050000082260,
+        "numberOfPlayers": null,
+        "publisher": "KalypsoMediaGroup",
+        "rating": 14,
+        "ratingContent": [
+            "Violência",
+            "Drogas Lícitas",
+            "Linguagem Imprópria",
+            "Usuários Interagem",
+            "Compras on-line"
+        ],
+        "region": null,
+        "releaseDate": 20261215,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/73acea65221fcc0be3471769ddc63881e440b6d3506fa85689fb5699a73c8d2a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4db64ffad4743887c08ff0695372c2526285af32f03ca1e2c64e3fee86663dce.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d3d0da5d605846f9a6f7884b595d1befe552777d28228f3b6903bd6337d8ca84.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8cbb574fa477c6c028433726388bec35dd9890fe50ceab7497e746cdbbf5b892.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f010a409b85300cf4caafb97498582da07b957c3241f9806f9e598d61a03af26.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/89c3a005a6381c8f0b4c30feb555a413eb5f88fb778f8e097e05c43772cb7ca7.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70050000082279": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0cbc1f4d032624bf04b530e004851e18882f20b554e00140be0bb92547a02092.jpg",
         "category": null,
@@ -1080197,8 +1080841,10 @@
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "0100839022643008",
+        "ids": [
+            "0100839022643008"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
@@ -1080220,7 +1080866,7 @@
             "https://img-eshop.cdn.nintendo.net/i/80aabf26e1ec182a06fdd35c3b11065b52f1f58a92abd175db3baed8e392425b.jpg",
             "https://img-eshop.cdn.nintendo.net/i/11275d27ed17389e28e5ce698cf892536c78c651f5fbc7b3fd7198419a60647b.jpg"
         ],
-        "size": 0,
+        "size": 3145728,
         "version": null
     },
     "70050000082483": {
@@ -1081219,6 +1081865,258 @@
         "size": 3145728,
         "version": null
     },
+    "70050000084205": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+        "category": null,
+        "description": "Jogue como a Arlequina, a Princesa Palhaça do Crime.\n\nIncluída na pré-venda. Disponível para compra no lançamento global.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04006E20267AB064",
+        "ids": [
+            "04006E20267AB064"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "INJ3: Arlequina",
+        "nsuId": 70050000084205,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270422,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000084207": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+        "category": null,
+        "description": "DLC 1",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04006E20267AB065",
+        "ids": [
+            "04006E20267AB065"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "DLC 1",
+        "nsuId": 70050000084207,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20271231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000084209": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+        "category": null,
+        "description": "DLC 2",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04006E20267AB066",
+        "ids": [
+            "04006E20267AB066"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "DLC 2",
+        "nsuId": 70050000084209,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20271231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000084210": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+        "category": null,
+        "description": "DLC 3",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04006E20267AB067",
+        "ids": [
+            "04006E20267AB067"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "DLC 3",
+        "nsuId": 70050000084210,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20271231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000084211": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+        "category": null,
+        "description": "DLC 4",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04006E20267AB068",
+        "ids": [
+            "04006E20267AB068"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "DLC 4",
+        "nsuId": 70050000084211,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20271231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000084212": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+        "category": null,
+        "description": "DLC 5",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04006E20267AB069",
+        "ids": [
+            "04006E20267AB069"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "DLC 5",
+        "nsuId": 70050000084212,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20271231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000084213": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+        "category": null,
+        "description": "DLC 6",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04006E20267AB06A",
+        "ids": [
+            "04006E20267AB06A"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "DLC 6",
+        "nsuId": 70050000084213,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20271231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000084214": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+        "category": null,
+        "description": "DLC 7",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04006E20267AB06B",
+        "ids": [
+            "04006E20267AB06B"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "DLC 7",
+        "nsuId": 70050000084214,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20271231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000084215": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+        "category": null,
+        "description": "Visual de Estreia do Hal Jordan para o Lanterna Verde.\n\nIncluído na Premium Edition.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04006E20267AB12C",
+        "ids": [
+            "04006E20267AB12C"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "INJ3: Visual de Estreia do Hal Jordan",
+        "nsuId": 70050000084215,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270422,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
     "70050000084240": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/49024600e0a9b465fee35405dbf93c50db35620ad6ad2ebb612e1632a4b13d9c.jpg",
         "category": null,
@@ -1081862,6 +1082760,148 @@
         ],
         "region": null,
         "releaseDate": 20270513,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000084846": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/91e945889532321262f0d97f61e51178b88f5bf82051c191aeb1651f922344a5.jpg",
+        "category": null,
+        "description": "Obtenha o Chip de Ação \"Super Adaptador Neo\", que transforma o Mega Man no Super Mega Man Neo.\nIsso transforma seu ataque carregado em um Rocket Buster e permite que você use um impulso para ganhar outro salto no ar.\nAlém disso, você sempre terá seu melhor amigo Rush ao seu lado!\n\n*Você só pode equipar um Chip de Ação por vez.\n*Este produto também está incluído em um conjunto. Tome cuidado para não pagar pelo mesmo conteúdo duas vezes.\n*Este conteúdo pode ser resgatado em Criação de Chips no Laboratório depois de fazer o download.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04004370299E7003",
+        "ids": [
+            "04004370299E7003"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Chip de Ação \"Super Adaptador Neo\"",
+        "nsuId": 70050000084846,
+        "numberOfPlayers": null,
+        "publisher": "CAPCOM",
+        "rating": 14,
+        "ratingContent": [
+            "Violência",
+            "Compras on-line"
+        ],
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/0159a390f14bed19a241bcc248774945f07ddd1ea2ad4361888e025de5b0fe62.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/05f43f4a5fe31fc454b714c6a72dc1af1f7facf4ff56203f4d868408fdbeefd5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5571c1cdb4af94fb9987e0c7afb229e867510dcdb609f3c7b194b8361e658241.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/af5c6dc2768957dccbb591949649cebd09475a60a32a08aa666fe46213f82aa6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/65b8f14565df2216c00a37b14b3cfd51e5567d02134474d6f0f9a87f82267b08.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000084852": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/97ffd341bce730ad960a8027032d7971355aa6d8b520571fa6f3d9f83ff1103b.jpg",
+        "category": null,
+        "description": "Um conjunto de aparências de trajes que farão seu personagem se parecer com Roll, Dr. Light ou até mesmo Dr. Wily!\nColoque-os sob os holofotes uma vez na vida!\n\n*Aparências só afetam o visual do Mega Man e do Proto Man.\n*Aparências precisam ser equipadas em um espaço especial de Chip Personalizado para serem ativadas.\n*Este produto também está incluído em um conjunto. Tome cuidado para não pagar pelo mesmo conteúdo duas vezes.\n*Este conteúdo pode ser resgatado em Criação de Chips no Laboratório depois de fazer o download.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04004370299E7004",
+        "ids": [
+            "04004370299E7004"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Conjunto de Trajes \"Roll + Dr. Light + Dr. Wily\"",
+        "nsuId": 70050000084852,
+        "numberOfPlayers": null,
+        "publisher": "CAPCOM",
+        "rating": 14,
+        "ratingContent": [
+            "Violência",
+            "Compras on-line"
+        ],
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9d1699e808ebe9a2739a7630f55dd6ef3fbb2e2c557ee3df1db6861473f13eb5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6de848be8769c0e1194dd38ee09cbe059993a4cb0c16ecb2a277274524537245.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e79a0283982cbb20c2643f3e955d13a19f9b0859a1f2796f5db46fffc3280173.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/78ab57458c3c5f6a5c37d1770eae99d66e81fa61fbf5703f03d7549657443fc0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8a33ed9201ad5506c716ca4c865ec9726c37a92f3b0ccbb02bd5a001040b35b7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ac8726e54121e4322277ca3727752e7d52870c0470cecca1f5d8963d99e89294.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000084858": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5652ab3a5a962863ad4fbc76dfd079a3c1639cd85f43c0d07acf4b94fe663eaa.jpg",
+        "category": null,
+        "description": "Obtenha o Chip de Ação \"Lâmina Metálica\", que permite que Mega Man e Proto Man usem a arma Lâmina Metálica.\nEsta arma pode ser disparada em oito direções!\n\n*Você só pode equipar um Chip de Ação por vez.\n*Este produto também está incluído em um conjunto. Tome cuidado para não pagar pelo mesmo conteúdo duas vezes.\n*Este conteúdo pode ser resgatado em Criação de Chips no Laboratório depois de fazer o download.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04004370299E7005",
+        "ids": [
+            "04004370299E7005"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Chip de Ação \"Lâmina Metálica\"",
+        "nsuId": 70050000084858,
+        "numberOfPlayers": null,
+        "publisher": "CAPCOM",
+        "rating": 14,
+        "ratingContent": [
+            "Violência",
+            "Compras on-line"
+        ],
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/11b5880cdcb0de73b7f5bb0721dbd630d2a1f6588f91c6e3470046975611a32e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b4e733ff2ed0bba5ebacf5d9330948144e475ccdf35781bffe65e965f882a0e6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1fcb4dd67e4df36cbe17c402a4f009ac47714945e491048a6cc84bb5099a20ae.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1c1adc04cafe995bc8d78a44efbd92a116ec67acfa53ade54f5fe47fe5c8c840.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000084864": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/261f06e8c41ea2a43043aefa0a654e09ebbfef57da205af0ac4ebc2e05e720d4.jpg",
+        "category": null,
+        "description": "Esses são arranjos musicais especiais que mudam a música das 8 fases dos mestres robôs, baseados nos temas dos Copy Robots, que aparecem em Mega Man: Dual Override.\nOuça as músicas clássicas da série Mega Man reimaginadas pelos compositores lendários dos videogames: Noriyuki Iwadare, Yuzo Koshiro, Yoko Shimomura e Hirokazu Tanaka!\n\nNoriyuki Iwadare:\n- Fase do Twinkle Girl\n- Fase do Boat Man\n\nYuzo Koshiro:\n- Fase do Jet Man\n- Fase do Tank Man\n\nYoko Shimomura:\n- Fase do Cook Man\n- Fase do Sand Woman\n\nHirokazu Tanaka\n- Fase do Build Men\n- Fase do Cleanser Man\n\n*Você pode mudar a música indo em Opções > Áudio > Música Alternativa da Fase.\n*Este produto também está incluído em um conjunto. Tome cuidado para não pagar pelo mesmo conteúdo duas vezes.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04004370299E7006",
+        "ids": [
+            "04004370299E7006"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Arranjos Musicais dos Temas Clássicos da série \"Mega Man\"",
+        "nsuId": 70050000084864,
+        "numberOfPlayers": null,
+        "publisher": "CAPCOM",
+        "rating": 14,
+        "ratingContent": [
+            "Violência",
+            "Compras on-line"
+        ],
+        "region": null,
+        "releaseDate": 20270423,
         "rightsId": null,
         "screenshots": null,
         "size": 0,
@@ -1235492,7 +1236532,12 @@
         "numberOfPlayers": null,
         "publisher": "SQUARE ENIX",
         "rating": 14,
-        "ratingContent": [],
+        "ratingContent": [
+            "Violência",
+            "Conteúdo Sexual",
+            "Drogas Lícitas",
+            "Linguagem Imprópria"
+        ],
         "region": null,
         "releaseDate": 20270407,
         "rightsId": null,
@@ -1235524,7 +1236569,12 @@
         "numberOfPlayers": null,
         "publisher": "SQUARE ENIX",
         "rating": 14,
-        "ratingContent": [],
+        "ratingContent": [
+            "Violência",
+            "Conteúdo Sexual",
+            "Drogas Lícitas",
+            "Linguagem Imprópria"
+        ],
         "region": null,
         "releaseDate": 20270407,
         "rightsId": null,
@@ -1243062,7 +1244112,7 @@
     "70070000039747": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bc75de0c2e86fd2593de9c3fe5ea44913b788b721824b4eeeec36af83c323730.jpg",
         "category": null,
-        "description": "A adorada série Fatal Fury da SNK chegou ao mercado pela primeira vez em 1991, liderando o boom dos jogos de luta dos anos noventa que varreu a indústria desde então. Agora, o mais novo jogo da série, FATAL FURY: City of the Wolves, vai aterrissar no Nintendo Switch™ 2 !\n\nConteúdo\n - Jogo de base\n\n- Andy Bogard\n- Ken, estágio adicional\n- Joe Higashi\n- Chun-Li\n- Mr. Big, estágio adicional\n\n- Kim Jae Hoon, estágio adicional\n- Nightmare Geese\n- Blue Mary, estágio adicional\n- Wolfgang Krauser, estágio adicional\n- Mr. Karate, estágio adicional\n- Kenshiro, estágio adicional\n\n- Personagem DLC \"Rick Strowd\"\n- Personagem DLC \"Duck King\"\n- Personagem DLC \"Kim Kaphwan\"\n- Personagens DLC \"Manjiro Sano\" e \"Ken Ryuguji\", estágio adicional\n- Personagem DLC \"Laocorn\" (19 de novembro de 2026)\n- Personagem DLC \"???\" (Com lançamento previsto para até 31 de dezembro de 2026)\n- Estágios adicionais\n\n■ O mais novo sistema REV sobrecarrega a empolgação!\nApresentamos o sistema REV, um novo conjunto de habilidades que oferece opções ofensivas únicas no momento em que a luta se inicia! Use Artes de REV, Acel de REV, Golpes REV (com S.P.G. ativo) e mais até você atingir seu limite e o Medidor REV sobreaquecer. O novo sistema REV: lute pisando fundo e sobrecarregue a empolgação!\n\n■ Dois esquemas de controle: para novatos e veteranos!\nEscolha entre dois esquemas de controle: o estilo Arcade é baseado em comandos técnicos e precisos, enquanto o estilo Prático permite executar combos e golpes especiais vibrantes pressionando apenas os direcionais e um único botão. Seja você um novato ou veterano das antigas, o jogo será divertido e contará com um nível adaptado para você!\n\n■ Busque a supremacia em EPISÓDIOS DE SOUTH TOWN, um modo de RPG individual!\nApresentamos o \"Episódios de South Town\" (EdST), uma aventura de RPG solo em que você encara lutadores sob diversas condições de luta, ganhando EXP e outras recompensas pelos seus esforços. Aumente o nível do seu lutador, forme um kit diversificado de habilidades e domine a oposição no seu caminho rumo ao topo. Sonhos e ambições comem solto em South Town. Agora está na hora de ir atrás da coroa da cidade e fazer a sua história!",
+        "description": "A adorada série Fatal Fury da SNK chegou ao mercado pela primeira vez em 1991, liderando o boom dos jogos de luta dos anos noventa que varreu a indústria desde então. Agora, o mais novo jogo da série, FATAL FURY: City of the Wolves, vai aterrissar no Nintendo Switch™ 2 !\n\nConteúdo\n - Jogo de base\n\n- Andy Bogard\n- Ken, estágio adicional\n- Joe Higashi\n- Chun-Li\n- Mr. Big, estágio adicional\n\n- Kim Jae Hoon, estágio adicional\n- Nightmare Geese\n- Blue Mary, estágio adicional\n- Wolfgang Krauser, estágio adicional\n- Mr. Karate, estágio adicional\n- Kenshiro, estágio adicional\n\n- Personagem DLC \"Rick Strowd\"\n- Personagem DLC \"Duck King\"\n- Personagem DLC \"Kim Kaphwan\"\n- Personagens DLC \"Manjiro Sano\" e \"Ken Ryuguji\", estágio adicional\n- Personagem DLC \"Laocorn\", estágio adicional\n- Personagem DLC \"Reina\", estágio adicional\n- Estágios adicionais\n\n■ O mais novo sistema REV sobrecarrega a empolgação!\nApresentamos o sistema REV, um novo conjunto de habilidades que oferece opções ofensivas únicas no momento em que a luta se inicia! Use Artes de REV, Acel de REV, Golpes REV (com S.P.G. ativo) e mais até você atingir seu limite e o Medidor REV sobreaquecer. O novo sistema REV: lute pisando fundo e sobrecarregue a empolgação!\n\n■ Dois esquemas de controle: para novatos e veteranos!\nEscolha entre dois esquemas de controle: o estilo Arcade é baseado em comandos técnicos e precisos, enquanto o estilo Prático permite executar combos e golpes especiais vibrantes pressionando apenas os direcionais e um único botão. Seja você um novato ou veterano das antigas, o jogo será divertido e contará com um nível adaptado para você!\n\n■ Busque a supremacia em EPISÓDIOS DE SOUTH TOWN, um modo de RPG individual!\nApresentamos o \"Episódios de South Town\" (EdST), uma aventura de RPG solo em que você encara lutadores sob diversas condições de luta, ganhando EXP e outras recompensas pelos seus esforços. Aumente o nível do seu lutador, forme um kit diversificado de habilidades e domine a oposição no seu caminho rumo ao topo. Sonhos e ambições comem solto em South Town. Agora está na hora de ir atrás da coroa da cidade e fazer a sua história!",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -1250297,6 +1251347,38 @@
         "size": 11094982656,
         "version": null
     },
+    "70070000041020": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/398b7919e76ca102ee727a8a95d7860cccd2b206536e801c999505c3ee8ed3a9.jpg",
+        "category": null,
+        "description": "A versão do Spyro™: A Realm Beyond para Nintendo Switch™ 2 está disponível exclusivamente por meio de Download Digital na eShop da Nintendo no Brasil.\n\nReserve e receba:\n\n- Acesso antecipado - jogue o jogo 3 dias mais cedo*\n- Visual Bolotudo para Spyro™\n\nA Edição Digital Deluxe inclui:\n\n- Spyro™: A Realm Beyond para Nintendo Switch™ 2\n- 10 visuais feito à mão para Spyro™ - De estilos retrô a outros mais impressionantes, esses looks darão um toque especial às aventuras de Spyro™ por toda Emestria.\n-- Inclui: Spyro Sombrio, Pedregulhado, Artesão de Sonhos, Prisma, Gunnar, Cara Fumegante, Lucas, O Clássico, Ornamentado e Jarvis.\n\nAlce voo como Spyro™, o Dragão, em uma aventura inédita!\n\nSpyro™ se vê perdido no reino encantador de Emestria, uma terra estranha e vibrante repleta de magia outrora adormecida que de repente despertou com a sua chegada. Essa energia mística pode ajudar Spyro™ a voltar para casa, mas ele não é o único atraído por seu poder.\n\nOs Saqueadores, um mal ancestral outrora considerado banido deste reino, estão de volta para invadir Emestria e drenar sua magia. Agora, Spyro™ precisa da ajuda de novos aliados para lutar contra essa horda cruel e, quem sabe, descobrir como voltar para casa.\n\nAbra bem as asas e explore o mundo aberto de Emestria e lute para proteger este reino antes que ele mude para sempre.\n\nELEVE-SE\nAbra caminho pelo reino com sequências de mergulhos, escaladas e curvas fechadas conforme navega pelo mundo do seu jeitinho. Sobrevoe pântanos devastados, desvie de postos avançados inimigos e escale uma floresta colossal com total liberdade.\n\nUM REINO DE POSSIBILIDADES\nAventure-se pelas vastas e variadas regiões de Emestria, do tranquilo santuário do Vale Arcadiano até as areias flamejantes e marcadas por batalhas das Dunas Escaldantes. Descubra um mundo repleto de flora exuberante, criaturas curiosas e feras ferozes.\n\nA CHAPA VAI ESQUENTAR\nElimine inimigos dos céus ou parta para o combate corpo a corpo com um estilo de luta inédito e emocionante. Lance bolas de fogo de longe ou enfrente os saqueadores garra a garra. Agarre e arremesse os inimigos uns contra os outros antes de expelir uma chuva de fogo para mandá-los embora.\n\nALÉM DOS LIMITES\nDê asas ao dragão que há dentro de você e escolha as habilidades que definirão sua aventura. Desvende os mistérios ancestrais para dominar a arte do voo e aprenda a controlar magias lendárias. Alcance um novo patamar e torne-se o herói que Emestria precisa.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Voe pelos céus em 2 de abril de 2027, já disponível para reserva antecipada!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Spyro™: A Realm Beyond - Edição Digital Deluxe",
+        "nsuId": 70070000041020,
+        "numberOfPlayers": null,
+        "publisher": "Activision",
+        "rating": 10,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20270330,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e34017137b4468fbc034147359966d429f3cb1491b15802a024ce0a1e07f494a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/516c67c73a3c0c8d5f1f1ced037694d08d5a7468cf70280b03226a53433141e4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a3bd635a4c36fb4fefd98a2539f751f54fc75df1088c24bcfadf67b3b0ed74f1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4a84645222854b6bc604db44044b3cd0b997cb56481e1297dca72dfe03f5a3ea.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5ac30b60df4cd2d726bc34ff941c9f0fddaceb40ee59c72d8379cdb2256eefc2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ed48828364b4654d38d72e94e7e28d066ffdca769c87ea3eed3d8d3157a666bb.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70070000041022": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/838bdc65c231ab77b9a67070b950729d2d3eacdc148adaf0fdf6fed2a544612f.jpg",
         "category": null,
@@ -1251912,7 +1252994,7 @@
             "https://img-eshop.cdn.nintendo.net/i/bee806f127725d5f9f91c43abf844f792148295f66db29d297095a990cbd2523.jpg",
             "https://img-eshop.cdn.nintendo.net/i/0dcc2547b11b6af02114e01895f630df5781a1f2a49f4179c690edb6085cc4a3.jpg"
         ],
-        "size": 4651483136,
+        "size": 4654628864,
         "version": null
     },
     "70070000041307": {
@@ -1253240,6 +1254322,41 @@
         "size": 4488953856,
         "version": null
     },
+    "70070000041536": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9973489bfa9f0dae96547e282cc93e2ffa9d19bad1cf625aafa6158f638451c4.jpg",
+        "category": null,
+        "description": "A Edição Team of the Year do EA SPORTS FC™ 27 inclui:\n\n- Pacote Time Titular Ouro com onze Itens de Atleta Ouro indicados ao TOTY (masculino e feminino) de GER 82+\n- Escolha direta de Atleta, itens de campanha de GER 86, escolha 2 de 6 opções fixas‡\n- Escolha direta de ÍDOLO básico por empréstimo (30 partidas), escolha 1 de 3 opções fixas‡\n- Token de Passe Premium (resgate antes do fim da Temporada 9 em 16 de set. de 2027)\n- 5 Impulsos de Moedas de +500 por 10 partidas\n- 25.000 Moedas do The Grounds\n- 1.500 AXP Instantâneo até o nível 45\n- AXP em dobro por 5 partidas no The Grounds\n- Amp distintivo nível 3 por 6 partidas\n\nBoas-vindas ao EA SPORTS FC™ 27 - O Jogo de Todo Mundo.\nEntre no The Grounds‡‡ para vivenciar o ponto de encontro do futebol, onde a rua encontra o estádio, e sinta mais controle em todos os modos, enquanto inovações impulsionadas pela comunidade proporcionam uma jogabilidade ainda mais fiel ao futebol.\nContrate seu próximo craque na Carreira de Manager em um Mercado de Transferências reformulado, com valores de atleta realistas e lances de clubes ativos. Imortalize o clube dos seus sonhos no Football Ultimate Team™ com a nova Galeria do FUT.\nOrganize seus Itens de Atleta favoritos para aumentar seu nível de Galeria, ganhar recompensas e construir a identidade do seu Clube ao longo da nova temporada de futebol.\nVivencie autenticidade inigualável no EA SPORTS FC™ 27, com dados de partidas das melhores ligas do planeta alimentando mais de 21.000 atletas licenciados.\n\n‡ Acesse ea.com/games/ea-sports-fc/fc-27/toty-edition-info a partir de 30 de novembro de 2026 para ver mais detalhes sobre as opções\n‡‡O modo The Grounds, incluindo Clubs, está disponível somente na versão para Nintendo Switch™ 2.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "O Jogo de Todo Mundo",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Edição Team of the Year do EA SPORTS FC™ 27",
+        "nsuId": 70070000041536,
+        "numberOfPlayers": null,
+        "publisher": "Electronic Arts",
+        "rating": 18,
+        "ratingContent": [
+            "Usuários Interagem",
+            "Compras on-line (inclui itens aleatórios ou apostas)"
+        ],
+        "region": null,
+        "releaseDate": 20261215,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e01b125cfee51eea31b2174b32218e456a2ed141b2a746a26c14d6adb31e9904.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eb9afdfdaabd40de5deefd48f06ad9d2fd2eb80d044305a78c0962ebd3267c89.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/289539403b40d668c52778fd32538ee604141cc3abffe95f74d44d17d5bc0bce.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7ae6d3a52d80b485f571281f327d919d470f7ba623c7b8be50283032bd0a7f5d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fa61788974fc4e64db2cd2558a0503bf6b6ee4e20a344019b007ed648d626465.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7ecf4547e82a0e4977a4efbf5552e28e04e801bdd5da2787b95c58b16cb258b9.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70070000041538": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9b8807b3983779f1a833d0cd8149e0c978efaf389e9d64c77518db45031329e6.jpg",
         "category": null,
@@ -1254223,6 +1255340,37 @@
             "https://img-eshop.cdn.nintendo.net/i/92b6c0b85367811393fe703a40414877445e15bd79b22d4fe17929a5b4db2fb2.jpg"
         ],
         "size": 1162870784,
+        "version": null
+    },
+    "70070000041781": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/73668006d7e0d1e69bf2cb6fb903b686b35b3ef8cf81c31b0d2666594a32c1dd.jpg",
+        "category": null,
+        "description": "A edição Premium inclui:\n-Injustice 3\n- Skin de estreia de Hal Jordan para o Lanterna Verde\n- Pacote de combatentes\n-- 7 personagens de DCL (disponíveis após o lançamento)\n-- 1.000 cristais da fonte (moeda do jogo)\n-- Acesso antecipado de uma semana para personagens de DLC\n\nEm Injustice 3, chegamos ao clímax da aclamada franquia de jogos de luta da NetherRealm Studios, estrelada por personagens icônicos da DC. Ainda atormentado pela perda de Lois Lane e pela destruição de Metrópolis, o Superman busca eliminar todas as ameaças à paz por meio de controle absoluto. Batman, seu antigo aliado e amigo, lidera uma resistência fragmentada, determinado a restaurar a liberdade em um mundo que vive sob a sombra do Regime.\n\n- Escolha a partir de uma ampla lista de super-heróis e supervilões da DC, reunindo os favoritos dos fãs e novos personagens fazendo a sua estreia em Injustice.\n- Experimente um estilo de luta único com cada personagem, inspirado em seus poderes icônicos, personalidades e décadas de narrativas da DC.\n- Use o sistema de equipamentos para representar visuais icônicos de diferentes eras da DC e criar o seu combatente do seu jeito.\n- Lute em fases imersivas que transportam você para cenários clássicos, adorados e inéditos da DC.\n\nA luta por justiça começa agora.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Injustice™ 3: Edição Premium",
+        "nsuId": 70070000041781,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 14,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20270422,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/38972a70aab252b8d3ef9da532a09633be9a0328abdc78cfe797068d85ccf64f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/76370a658339f8a69cad6c02b94fb2defa53db6d50e54bbf8d9f89291abe8f97.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/598b61e6337f651c2c2dcd85b302a85ebcdb7495ac03a0d127efe5a19afc7130.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0bcdb7f21a6c87a7856b79b7cefe2720d97d6939a24da580a6b16e77976e732f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6aa6c7f8bdd3010adfdb55be95f841b57319f35306430595f1ffb05f25c28e4c.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70070000041792": {
@@ -1255312,6 +1256460,41 @@
             "https://img-eshop.cdn.nintendo.net/i/43ab5556f9368617d6e5c9ae283c1bca1da849df3af89e521a065afb541f0c6a.jpg"
         ],
         "size": 459276288,
+        "version": null
+    },
+    "70070000042025": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8adb6fa689cc166bea055a94d1f0cf3b994fa5994dbbdf3ccd6ed86f9474e91c.jpg",
+        "category": null,
+        "description": "Um conjunto com o jogo base de Mega Man: Dual Override + o Kit Deluxe!\n\nEste conjunto inclui o seguinte conteúdo:\n\n- Mega Man: Dual Override (jogo base)\n- Kit Deluxe de Mega Man: Dual Override\n\nConteúdo do Kit Deluxe de Mega Man: Dual Override:\nChips de Ação trazendo de volta algumas armas nostálgicas da série Mega Man, Chips de Aparência que mudam o visual do Mega Man e do Proto Man, e arranjos especiais da trilha sonora que mudam a música nas 8 fases de mestres robôs do jogo.\n- Chip de Ação \"Super Adaptador Neo\" (apenas Mega Man)\n- Chip de Ação \"Lâmina Metálica\n- Conjunto de Trajes \"Roll + Dr. Light + Dr. Wily\"\n- Arranjos Musicais dos Temas Clássicos da série \"Mega Man\"\n\nEm Mega Man: Dual Override, Mega Man e Proto Man usam seus próprios estilos de combate para restaurar a paz à cidade!\nTranscenda seus limites com \"Override\" e enfrente inimigos poderosos!\n\nUse Chips Personalizados e crie estratégias ao encarar fases empolgantes nessa nova experiência de Mega Man!\n\n*Os produtos contidos no Kit Deluxe também pode ser obtidos separadamente. Tome cuidado para não pagar pelo mesmo conteúdo duas vezes.\n*É necessário atualizar o jogo para a versão mais recente para usar este conteúdo.\n\nÉ necessário aceitar o Contrato de Licença de Usuário Final para jogar este título. (https://manual.capcom.com/eula/game/)",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Dois heróis, dois estilos de luta únicos!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Mega Man: Dual Override Deluxe Edition",
+        "nsuId": 70070000042025,
+        "numberOfPlayers": null,
+        "publisher": "CAPCOM",
+        "rating": 14,
+        "ratingContent": [
+            "Violência",
+            "Compras on-line"
+        ],
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/866ecbd6eec82392d1b88ea6c3b45c8b63f700fcbdceabbc7f402bb58192e0e6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e43a809087ef969bea9bdc5f52b0d2a77b8545903133acf63805a9e5686dfc37.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2cfbf96290e382548ced434319b8e843ce6e590c9e6c507fc4a9e84e1eaa117c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c84c87de752041b132fced29286f61930f6e0b4db8055238f777bb8aa85e1dd7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/17a219102c095750f37816b3421417c366a0a0c1907f35dbfa55d6756cace766.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8693e13d348b6f7d43acbc6e817a3d47225912b96625fd8bb81b59f9afb0fe47.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70070000042036": {
@@ -1256784,6 +1257967,42 @@
             "https://img-eshop.cdn.nintendo.net/i/13752d78d0372c4de69a2c0b31775e53e18b377b98274e03772a98a8b1ea3432.jpg"
         ],
         "size": 4354736128,
+        "version": null
+    },
+    "70070000043148": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b5ae4a081f5ed3da27a87728ece52a216072086afb0fca3384ebdc1abd7714bc.jpg",
+        "category": null,
+        "description": "Torne-se um Consangre do Crepúsculo, um ser sobrenatural dotado de habilidades especiais concedidas pelo poder do sangue, e participe de batalhas online* para até oito jogadores neste jogo de ação multijogador.\n\nOs Consangres foram convocados para a batalha no crepúsculo da humanidade. Forme alianças transitórias e rivalidades ferozes enquanto enfrenta inimigos e compete pelo direito ao Sangue Originário.\n\nConteúdo da versão Edição Digital Deluxe\n\nA versão Edição Digital Deluxe de The Duskbloods inclui The Duskbloods Livro de arte e seleção de músicas digitais com um livro de arte digital e 11 faixas do jogo, que podem ser acessados pelo menu HOME.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "O pranto da lua fluirá por um só",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "The Duskbloods Edição Digital Deluxe",
+        "nsuId": 70070000043148,
+        "numberOfPlayers": null,
+        "publisher": "Nintendo",
+        "rating": 16,
+        "ratingContent": [
+            "Violência",
+            "Medo",
+            "Interação de usuários"
+        ],
+        "region": null,
+        "releaseDate": 20270318,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/5ef2f8abbc8b02fd7c543ecee31999b238f0ce87d5e5ff15dceada0d8299b6a4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/599da75593ee67d7b797e435a688d127ded60fb5af42f7bfaeab490ff475ef00.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2dead03c5cb53972d1e27347134c72cf65603ed47da3db740f677cd51a17358b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7242eaa5589729bdfe3f9b9a8bb58da884af500b5005fc115251e5db37945169.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cff2df8e205c839d23a175755ddf8b107ffb333a13d7681e6b9acd7e37e54500.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7ac7a67d5973e984c95191322fbed8a8fa09a2fc35ad3afd434e4e54d158e6bc.jpg"
+        ],
+        "size": 0,
         "version": null
     }
 }

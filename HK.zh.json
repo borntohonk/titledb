@@ -323138,6 +323138,54 @@
         "size": 1898971136,
         "version": null
     },
+    "70010000098074": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b4a509ca6251b0991669964b342635ec231e7f8a9cd0119f29c4ecbaeca5a916.jpg",
+        "category": [
+            "動作"
+        ],
+        "description": "本作為多人遊玩動作遊戲。最多可8名玩家在敵人徘徊的場地中與其他玩家戰鬥，亦可視情勢共同戰鬥。玩家將扮演因特殊血之力而獲得超人力量的「黃昏血族」，投身於一場圍繞「初始之血」的壯烈戰役。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "月之淚僅會為一人而流。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "The Duskbloods",
+        "nsuId": 70010000098074,
+        "numberOfPlayers": 1,
+        "publisher": "Nintendo",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270318,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3a2c3cb33d25ac4e9f73c9f518f9391a17037293bb341c6d1abf986aec81ec4f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9e8e57b911cf74b1416af66f1b5d4e3c75b2cac0fa42cc6ad9ca1e32bf8d1fcd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/46d0da996e606871399a5c4774bd5fed8d2a96e9390c9ee596d25c50908e3bdd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3d9d4632f19652b2d4431e102d589f57e4ae0b108c34d401d992d4e5041a45bc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f4ec58e85a0bcc378641e06092f39e62f87483bf35054a67f89288bd25981414.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ac6db0fbf75724c36575e73ae350b497ec3bd082daffe7b761acc76709b6a08d.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000098087": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0a7e79cf19461353d28dfb2037d78de2f138dc97ddf9f425e9b0d4f4e8ea37ec.jpg",
         "category": [
@@ -395803,6 +395851,47 @@
         "size": 3754950656,
         "version": null
     },
+    "70010000116872": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7b4f33632304102ea9d35bd4c546e250ff993cd6967a7d7035c91dc4e49beca8.jpg",
+        "category": [
+            "動作"
+        ],
+        "description": "咪妮家裡突然裂開一道傳送門，把她最愛的玩具和最要好的貓咪朋友全捲了進去。咪妮想都沒想，縱身一躍跟著跳進奇境：一個日常事物全都化為奇妙（又危險）障礙的 Wonderland 古怪世界。\n\n歡迎來到 M.E.O.W.（Mini's Exploration of Wonders，咪妮的奇境探險）。這是一款製作精緻的 2D 平台動作遊戲，將帶你展開一場節奏明快的冒險。陪咪妮穿越一處處迷人風景、掌握各種獨門身手，證明小小一隻毛茸茸，也能扛起大大的英雄氣概。跳躍、衝刺與特殊能力自由串接，使出行雲流水的特技動作，一路尋找回家的方法。\n\n遊戲特色：\n • 操控咪妮，用彈射朝任何方向衝出去，一躍跨過大片斷崖、閃開威脅，身手完喵無缺。\n • 掌控時間流速：收集發光的奇境寶珠，發動時間緩流，讓世界慢下來那麼一會兒，剛好夠你躲開陷阱、閃過敵人。\n • 手繪的溫度：從咪妮和她的夥伴，到那群古怪的壞蛋，每個角色都是純手繪，連筆觸都透著可愛。\n • 救回你的夥伴：找出咪妮走失的 10 隻貓咪同伴，讓她心愛的朋友重新聚在一起。\n • 找回失落的寶物：咪妮最愛的玩具散落藏匿在 Wonderland 奇境各處，一件件把它們找回來。\n • 當心變了樣的日常：迎戰刁鑽的陷阱，還有一群由尋常物品變身而成的可愛敵人。\n • 各種程度都玩得來：直覺的操作與平緩的學習曲線，療癒系玩家也能輕鬆上手；流暢的特技與扭曲時間的技巧，則為平台動作老手留下足夠的深度。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ac643e751dc0764157bd2c25521a24c9c11c11bb2e3b122eef70a4706b60d673.jpg",
+        "id": "0400FDC026EA0000",
+        "intro": "幫咪妮救回朋友、找回寶物，踏上回家的路。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "M.E.O.W. MINI'S EXPLORATION OF WONDERS",
+        "nsuId": 70010000116872,
+        "numberOfPlayers": 1,
+        "publisher": "Magetech",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/80441dbea1da25e148880a6272aeb879bb6170b26970e5aa57e93d76881cd112.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/896169f964a0e07e8d0e389986d3c23a702ea4bfff818a268561606945ab85d2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e13a4fa2fa8ec931f50d4e211fadad96e9b53cc2fe8003d8357d7a7c85cc9992.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6861af081a8d4c29ab570570c3abae4951ff663a77f087793ba5c49969336f61.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6aead54a667f75d22417ebfbe9332cc7b0b1da6ab3cddfdab49a784cc29bdb86.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/355bd6f824cc1ef519b1292fc7b04dd1a0e391c668f55e4645c61547eafaa333.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000116879": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f8a9c0dd1985ac8bd170132a1ea8468c2e8a2798a93ac41fdd862a97effad8ab.jpg",
         "category": [
@@ -408168,8 +408257,8 @@
         "description": "《古墓奇兵：亞特蘭提斯遺跡》重新詮釋於1996年奠定該遊戲類型的經典之作，創造最精彩的冒險體驗。\n\n扮演蘿拉．卡芙特，運用智慧與矯健的身手探索埋沒於歷史之中的異境。穿越險峻地形、破解致命機關、面對危險的掠食者，並橫越原始的祕魯叢林、雄偉的古希臘遺跡、炎熱的埃及沙漠，以及充滿神話色彩，神祕莫測的地中海島嶼，尋找神器「錫安」散落四方的碎片。\n\n無論是經驗豐富的探險家，或是初次涉入《古墓奇兵》世界的新手，都能在虛幻引擎5所帶來的《古墓奇兵：亞特蘭提斯遺跡》裡，體驗最震撼的視覺饗宴、最新的遊戲設計、全新的驚喜，以及致敬蘿拉．卡芙特初次登場時帶來的冒險精神與氛圍。",
         "developer": null,
         "frontBoxArt": null,
-        "iconUrl": null,
-        "id": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7dfec6c37f9da89c29166383d79678adfe6ff346c0376e2ae7b8faf7cbdc656a.jpg",
+        "id": "0400A0A02767C000",
         "intro": "精彩重現蘿拉·卡芙特於 1996 年的首次冒險。",
         "isDemo": false,
         "key": null,
@@ -436921,6 +437010,48 @@
         "size": 0,
         "version": null
     },
+    "70010000128013": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fa2a554fdfa488ef45f56797e6a2c21f7331ca97961c9e0cecc33a145d4b3632.jpg",
+        "category": [
+            "街機",
+            "競速"
+        ],
+        "description": "《RIDGE RACER 2》是 NAMCO LIMITED（現為 Bandai Namco Entertainment Inc.）於 1994 年發行的賽車遊戲。\n作為《RIDGE RACER》的續作，本作不僅具備逼真的操控感，車輛性能更較前作有所提升！在速度更快的競速賽事中，以奪得第一名為目標。\n賽道背景也經過重新設計，新增了傍晚與夜晚的場景。\n\n「Arcade Archives」系列以忠實重現經典街機遊戲為理念開發，並搭載便利功能如難度與畫面設定、倒帶、連發及多重存檔槽。玩家還能透過線上排行榜與全球玩家競逐最高分。\n《Arcade Archives 2》在《ORIGINAL MODE》、《HI SCORE MODE》、《CARAVAN MODE》等Arcade Archives系列既有模式基礎上，新增「TIME ATTACK MODE」模式。在「TIME ATTACK MODE」中，玩家將不計分數，全力競速通關。本作更支援VRR（可變刷新率）技術，使遊戲體驗更貼近原始街機感受。\n敬請透過「Arcade Archives」系列，重溫這些定義時代的經典街機遊戲！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/519fc144ca5407e8219ee70c89926b0d960aba9bc164b32ff3df3e4f92315924.jpg",
+        "id": "040014C028A2C000",
+        "intro": "將你的駕駛極限推向極致！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives 2 RIDGE RACER 2",
+        "nsuId": 70010000128013,
+        "numberOfPlayers": 4,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/949427534924e89b09fa34c6058aec1cc7ce7ee5fe6a2b530550ca941eff1684.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8a44b2a8cf57141d8b4fa03f721127093f8f36ffbfc3f9117f34c0ee72846076.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1155471588be5f9e82e68515aece4cb22c50f9ab9218bcc2d78367edf4d63b71.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c01dd06081558afe52b2f342ec2b850175e3e7e41c0e6201d24e82a1d9c2efa5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2d0388e4d907e4f28d5e5e399f62d42fcce837f1a6c14a71a8c96bc7d873872c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7640408e92440d410d65d69c7cc4dfdeeb4846021c73e856de0f0562db6b8ca8.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000128026": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1f7b71dfef5081def817d19c424e731df1935404ec5a03d3fa22418f132bf39d.jpg",
         "category": [
@@ -437305,6 +437436,42 @@
             "https://img-eshop.cdn.nintendo.net/i/0b2b209d070da6dc8f4a671c00e948f92be32c9d48a3db32dbb32cc86e360edb.jpg",
             "https://img-eshop.cdn.nintendo.net/i/0fd352081ec7f70bedee544c70c8aa58b591ef863a468ac39ee53c5d75ca61e2.jpg",
             "https://img-eshop.cdn.nintendo.net/i/9dbe51d79db6f1780f3908c93ee46c2ee7d33f21073564e0bc1757bac5722bf7.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70010000128201": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8522cabc521b4aa680906e3e386c8f5d75ff3c16d66bf93fb13c2f619490b98d.jpg",
+        "category": [
+            "冒險"
+        ],
+        "description": "*本遊戲僅包含日文版。請注意，遊戲內所有文字均僅以日文顯示。\n\n《NEKOZAMURAI》是 HUMAN 於 1999 年為 32 位元家用遊戲主機推出的遊戲。\n故事背景設定於An'ei三年，Edo的Fukagawa一帶。\n扮演離開劍客團體「Mikagura-To」、並與同伴們分道揚鑣的Nekomata Jubei Otogiri，在與各式各樣的Nekomata及人類互動的同時，盡情享受自由的生活吧。\n\n遊戲中擁有超過30位人類（及貓）角色！\n此外，根據你與他們的對話及行動，將觸發超過150種不同的事件。\n不過，這款遊戲的宗旨是讓你以Nekomata的身分，盡情享受Edo的生活。\n請不要過度執著於策略或攻略，盡情自由地生活吧。\n\n在自由的盡頭，以及伴隨而來的孤獨之中，Jubei究竟能否真正找到屬於自己的歸宿……？\n\n「Console Archives」系列秉持忠實重現各類家用遊戲主機經典名作的理念，讓玩家得以在最新硬體平台輕鬆暢玩。\n本系列搭載多項便利功能，包含可自訂的按鍵配置與畫面設定，以及隨時存檔與載入的支援機制。\n無論您是當年親歷者或初次體驗者，敬請盡情享受這些塑造家用主機遊戲歷史的經典之作！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/43140fbe2613cda2500d9a590c27892ed85122d55fc05bdfe342e653becec9e5.jpg",
+        "id": "0400ABD028AB0000",
+        "intro": "因自由，故鍾愛獨處；\n因獨處，故嚮往自由。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja"
+        ],
+        "name": "Console Archives NEKOZAMURAI",
+        "nsuId": 70010000128201,
+        "numberOfPlayers": 1,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/64c3f03a8404250a9d861f98b78221ab90234613dfc48fb47421648db54a721c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c4171ccd502c2f03adc50e1d552e51ba2cf13aad971f4eb3a58444c35d863d14.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b024a9fa478e2996150edd3a2197d0f5eeae12814fa9ecc65fb1f6f1da22bae3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/280e33292968111e31da5c0b7a2b7f333734a92247c9d5b4e15076c8d826281f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b10e27555c69acfd65e50cf5a382f307f259920da0da6044b2411e6c3b086107.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/df6d320efd5b25c29ecf8dac46c15e75f7ce330f24721c3be2b839dc46ec570d.jpg"
         ],
         "size": 0,
         "version": null
@@ -454084,6 +454251,53 @@
         "size": 233832448,
         "version": null
     },
+    "70010000133891": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c22db7f3fca6cab2b8b2560116d0cc6b1171de2731dbf533fc4617f5f987909d.jpg",
+        "category": [
+            "動作"
+        ],
+        "description": "洛克人與布魯斯兩位擁有截然不同遊玩風格的角色，為了讓城市重拾和平而挺身而出！\n善用超越自身極限的「超控」力量，迎戰強大的敵人吧。\n\n除了延續系列作特有的關卡攻略樂趣外，更融合了透過客製化晶片所帶來的全新策略要素，嶄新的ROCKMAN體驗正等待著你。\n\n●玩家角色\n本作除了洛克人之外，布魯斯也將作為可遊玩角色登場！\n玩家可選擇擅長遠近距離戰鬥、攻守兼備的洛克人，\n或是以近距離特化攻擊見長的布魯斯。\n\n●超控系統\n這是一套讓機器人能以自身意志解除限制器，並在短時間內釋放超越極限之力量的系統。\n然而，一旦解除超控，超越極限所帶來的反作用將導致各種性能在一段時間內下降，因此必須慎重判斷使用時機。\n\n●特殊武器\n透過解析洛克人擊敗的機器人特殊能力而開發出來的武器。\n每種武器都擁有獨特的攻擊性能。\n與洛克砲不同，這些武器在每次使用時都會消耗武器能量。\n\n●盾牌技能\n解析布魯斯擊敗的機器人戰鬥數據，並在布魯斯盾上追加特別效果。\n透過指令輸入可觸發各種特殊動作。\n連續使用時會導致過熱，需要特別注意。\n\n●客製化晶片系統\n裝嵌在洛克人等角色體內的新系統。\n透過裝嵌「客製化晶片」，能改變或強化角色性能，讓玩家自由強化洛克人等角色。\n\n●頭目角色\n等待著洛克人與布魯斯的，是一群充滿個性的頭目角色。\n曾於歷代作品中登場的頭目角色也將再次回歸！\n\n必須同意《最終用戶使用許可契約》才可遊玩本遊戲。 (https://manual.capcom.com/eula/game/)",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/411b8e7f8ec36fe38ac59932a09b93387713e30dea783c40781ec5e7bb7fd7a5.jpg",
+        "id": "04004370299E6000",
+        "intro": "用兩位英雄、兩種戰鬥方式盡情闖關吧！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "ROCKMAN: Dual Override",
+        "nsuId": 70010000133891,
+        "numberOfPlayers": 1,
+        "publisher": "CAPCOM",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/866ecbd6eec82392d1b88ea6c3b45c8b63f700fcbdceabbc7f402bb58192e0e6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e43a809087ef969bea9bdc5f52b0d2a77b8545903133acf63805a9e5686dfc37.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2cfbf96290e382548ced434319b8e843ce6e590c9e6c507fc4a9e84e1eaa117c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c84c87de752041b132fced29286f61930f6e0b4db8055238f777bb8aa85e1dd7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/17a219102c095750f37816b3421417c366a0a0c1907f35dbfa55d6756cace766.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6d1d8acc68cea635e2bd35e0215f1c684de40d1c1faa51f8640d7371e72e0fb4.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000133897": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ba3d94a31f70d5d8209d57bd8995e08919204584b1d77bc139c0cce5f5fe0864.jpg",
         "category": [
@@ -456819,6 +457033,49 @@
             "https://img-eshop.cdn.nintendo.net/i/72533a1e14cd6bc0f35f879f732f5822ec072201afb6d48d086a2929a3952b6a.jpg",
             "https://img-eshop.cdn.nintendo.net/i/dc190b6ec6380a34151d8bd068318ab1bc91d0d003a6338d7467109ea02f4a34.jpg",
             "https://img-eshop.cdn.nintendo.net/i/1d324b64d32580075bb03831944876bee2216395d9cafac3c7df529407393ed0.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70010000134914": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ff78f51289a953f4139a8b05e6aea134689d1e12201d4e2e990e427ea821e14f.jpg",
+        "category": [
+            "街機",
+            "動作",
+            "射擊"
+        ],
+        "description": "《RADICAL RADIAL》是Nichibutsu在1983年發行的動作射擊遊戲。\n控制輪胎形狀的車輛並駛向目標。\n加速穿越充滿外星人和敵方車輛的危險路線，加速，減速，射擊和跳躍才能通過。\n\n「Arcade Archives」系列以忠實重現經典街機遊戲為理念開發，並搭載便利功能如難度與畫面設定、倒帶、連發及多重存檔槽。玩家還能透過線上排行榜與全球玩家競逐最高分。\n《Arcade Archives 2》在《ORIGINAL MODE》、《HI SCORE MODE》、《CARAVAN MODE》等Arcade Archives系列既有模式基礎上，新增「TIME ATTACK MODE」模式。在「TIME ATTACK MODE」中，玩家將不計分數，全力競速通關。本作更支援VRR（可變刷新率）技術，使遊戲體驗更貼近原始街機感受。\n敬請透過「Arcade Archives」系列，重溫這些定義時代的經典街機遊戲！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/13849095c39563ba1479bf01fe4515503db946728a54e832f38329bfb111618f.jpg",
+        "id": "04005B2029C60000",
+        "intro": "我們走吧。在危險的道路上加速！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives 2 RADICAL RADIAL",
+        "nsuId": 70010000134914,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/cfb3442eca4021b4708f25965b0fda7135785c392bc71ed0022e4db752632583.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/41e9464c9619fcd88dd1d9f8f3dd573f73974e5d3d5a4e67a9ea12992a221740.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1a644583c02a77392a053a8d1d800dc0cbe6e17f90e75eb0b06db7df203c1c87.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4c69c1711d5d46e56435d2a8e50b84def422d08fbf9c02147bc57e811a376c4c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b3e0448367bf8d3a5d6326a0c42239d594e276174c15f1ae3b2ec6222cb2fa96.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/283bbcdbf96e1731714b5a5acbd54d8503dfd8d370f54b3b4cf65063b859c884.jpg"
         ],
         "size": 0,
         "version": null
@@ -463907,6 +464164,49 @@
         "size": 0,
         "version": null
     },
+    "70010000137716": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5a03797c35b0c5f36fc9c350576a292d7327e43f7e7af9e5071e716e08889b5b.jpg",
+        "category": [
+            "派對",
+            "交流",
+            "益智",
+            "桌上遊戲"
+        ],
+        "description": "魔法學校的一位同學，進了惡名昭彰的「嘛逗哩咔房地產」工作。社長用魔法把辦公室變成了迷宮，這位同學被困在裡面，被迫無止盡地加班。大家同心協力，把朋友救出來吧！\n\n◆只有一人能看，大家一起來拼\n\n只有透過畫面上的「魔法鏡子」，才能看見辦公室裡的情況。在時間內把看到的東西說出來，例如「正前方是死路，右邊有扇門！」其他人邊聽邊把平面圖拼片接起來。\n有小朋友或不擅長玩遊戲的人一起玩時，可以在設定中開啟「不限時間」。\n\n◆每看一次，大家就換座位\n\nNintendo Switch™ 2 主機放在桌上不動，只有坐在正前方的人看鏡子。看鏡子的人每次輪替。推薦大家依順時針方向換座位的「換座位模式」。\n不如讓大家之中最後一個搬家的人先看鏡子，怎麼樣？\n\n◆Nintendo Switch 2 獨有的操作\n\n桌子中央放著Joy-Con™ 2 (L)。沒在看鏡子的人轉動它，辦公室裡的門就會打開，說不定還能找到線索！\n每看一次鏡子只能用1次。大家彼此提醒，抓準時機吧。\n\n◆平面圖完成後，施放逃脫魔法！\n\n從不同的地方觀察，就能拼出平面圖的一部分。大家一起推理，把零散的部分接成一張平面圖吧。拼出準確的平面圖，就能知道逃脫魔法的指令。\n共3個關卡，約60分鐘。難度會逐步提高，但只要培養出團隊默契，一定能夠過關……！\n\n◆剪一剪、排一排，準備也大家一起來！\n\n開始遊戲前，先用黑白列印平面圖拼片（1張A4紙），再用剪刀剪開。準備時間大約5分鐘。大家一起動手，會更快完成。\n\n◆開發者的話\n\n列印也好，找人也好，都相當費工夫。但如果這份特地花的功夫，能成為大家一起玩那天的回憶，我們會很開心。\n不妨藉著這款遊戲，邀朋友和家人一起玩吧！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/a10ad34a10bac9badca874df569d297824935d6087fcbb22d1f76c546179a699.jpg",
+        "id": "040041D02A45C000",
+        "intro": "每次只有一個人能看螢幕。用言語描述看到的景象，大家一起拼出平面圖的合作解謎遊戲。攤開列印好的拼片，圍坐在桌邊，就像玩桌遊一樣。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "大家一起找！嘛逗哩咔 -魔法租房-的出口",
+        "nsuId": 70010000137716,
+        "numberOfPlayers": 4,
+        "publisher": "GIFT TEN INDUSTRY",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261224,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/936e0bf23cf16b135d9afbc1571d053d589133722e53bc7705b9abef8c16c853.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7d0ae7dc94cc8498ffcd17bc44ae2efd2ad523d7f3dfe867089ed82b8297351f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4b2b8a88c29b1aa86c1e86c58b39101fa3ea79109c71d723d7a68e9bd094892e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b5bfe3aedef6317b42252c904e07b2abd97e8c46bf9f036ed0748db4e01b9cb6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/02d1aabf05a85c15b966b96cc2db46d3afe5eb5a989d122bdfc59a405439563a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7997e9ab33465a475d76317e190ac5bd226702cf3d26e316072ba09585bffa66.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000137722": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/656cddac1d50770ae2937da190407949bdc5c52131cf704f131bd5be4cc6bb69.jpg",
         "category": [
@@ -464347,6 +464647,50 @@
             "https://img-eshop.cdn.nintendo.net/i/022a8694c336462f664f3b3a03bbe5df5122710787eeb203289a9d067464f4b6.jpg"
         ],
         "size": 1918894080,
+        "version": null
+    },
+    "70010000137962": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/60a9ab62861bf0671b91fb3f9621b0f713a59a3d6929787448140208811ceacb.jpg",
+        "category": [
+            "角色扮演",
+            "策略",
+            "冒險"
+        ],
+        "description": "《星塵軌跡：魔女之願》是一款將經典策略 RPG 的魅力以現代方式重新詮釋的回合制單人像素 SRPG。\n在這段充滿歡笑與感動的旅程中，你將結識性格各異的夥伴們，與他們一同探索城鎮、馳騁戰場，並見證彼此的成長與羈絆。\n細膩而充滿生命力的像素世界，搭配富有張力的舞台式演出，共同編織出一段扣人心弦的奇幻冒險故事。\n\n特拉妮婭城最近可不太安定。大量出沒的魔物盤桓在城鎮周圍，許多居民慘遭牠們的魔爪。\n天真活潑的戰士「星」與她的青梅竹馬、沉穩成熟的魔法師「悠」，踏上了冒險之旅。\n在這條道路的盡頭，等待著他們的究竟會是什麼呢？\n\n精美的像素動畫、豐富的角色動作、全劇本配音演出，鮮活地展現冒險者小隊的故事，帶給你深度的沉浸式體驗。\n當戰鬥進入高潮時，釋放超強必殺技，在觀賞炫目大招動畫的同時，給予敵人致命一擊！\n\n在回合制戰略的基礎上加入卡牌系統，極大地豐富了戰鬥深度。\n細心觀察敵人的每一步行動，然後用策略將他們一一擊破！\n\n這一路上將會遇到形形色色的夥伴，與他們組成隊伍，逐步接近隱藏在星辰之中的真相。\n這段旅途中有喜悅也有淚水，你可能遭遇背叛與陰謀，但也會收穫最為珍貴的愛。\n跟隨他們踏上旅途吧，見證夥伴們的成長，譜寫屬於他們獨一無二的故事，同時逐步接近那顆可以實現願望的星辰之秘密……",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/d715fa1f24ec409ddf56ad45db76d193da8232ada22ff431f259d4ff52a9f27a.jpg",
+        "id": "040020602A4F6000",
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "STARDUST: Wish of Witch (星塵軌跡：魔女之願)",
+        "nsuId": 70010000137962,
+        "numberOfPlayers": 1,
+        "publisher": "Silver Lining Interactive",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261214,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/d5955eb7f4df373495c22aef87d3bd17044b10a64df630213372a2c8f60a2d8e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0120056e800670847f54523a1cb7eb1ba5149372061c81e6274dc158ba300d6e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fb0abb71085d8bfdaf21b6d40a57686e185ff7b31ab00ee6bdb06879eaddca80.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2182c06e91be26c1ea3a8ce8e93a0187ba1655ad56bf3e737a3241dd93883c4f.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70010000138003": {
@@ -474055,6 +474399,48 @@
         "size": 386924544,
         "version": null
     },
+    "70010000141589": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0dbf4c06bd42179d6b6f78eea0471e2c5e2f49e834658c16a6e513ce28862416.jpg",
+        "category": [
+            "模擬",
+            "策略"
+        ],
+        "description": "你的遊樂園，一切由你作主\n\n不論你想打造成什麼樣貌，《RollerCoaster Tycoon 3》都提供充分的工具和自由，讓你能盡情建造出夢想中的遊樂園。\n\n\n像企業大亨般管理遊樂園，一路攀上顛峰\n\n控管遊樂園的財務、商店、服務和員工，一一克服數十種關卡。成為名副其實的企業大亨，展開前景看好的全新生涯，或是在資金不受限制的沙盒模式中打造理想中的遊樂園。滿足遊客的需求，並持續穩健經營遊樂園來取得成功。\n\n\n準備在《Soaked!》套件中全身濕透，並利用《Wild!》套件展開野性歷險\n\n此完整版包含《Soaked!》和《Wild!》兩個擴充套件的所有內容。盡情享受額外挑戰，打造並管理沁涼帶勁的水上樂園和壯闊非凡的動物棲地。\n\n\n搭乘各種遊樂設施\n\n利用《RollerCoaster Tycoon 3》的招牌雲霄飛車視角乘坐你自己打造的作品。\n\n\n涵蓋完整遊戲內容\n\n你能盡情利用超過 300 種的雲霄飛車和遊樂設施、500 種景物零件、60 種商店和服務，以及 20 種可飼育的動物來填滿自己熱鬧非凡的遊樂園。\n\n\n遊客設計工具\n\n自行打造你的遊客，並透過他們的視角體驗你打造出的傑作。\n\n\nMixMaster\n\n以自訂的雷射光束和煙火帶來光彩絢爛的表演，讓你的遊客驚呼連連、笑容滿面。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/95d6903c67d47087ecda47a9d0bcb9c2c6e5e6a481c71bf2799edb1596fc2d03.jpg",
+        "id": "040076802ADD8000",
+        "intro": "重新發現廣受好評的過山車模擬暢銷書",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "nl"
+        ],
+        "name": "RollerCoaster Tycoon 3 Complete Edition",
+        "nsuId": 70010000141589,
+        "numberOfPlayers": 1,
+        "publisher": "Atari",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/1605c3cc7726230c6e00d0464af0ec31fef865eed8ed2b7ad422bb95e84bfdd8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/de5bb224276ebaef5ae3fadffda1cf73330aacd9e123089b7b70389ec9cd43f5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/56450dcf9a4849285b211e80ec737f91c4da0510b11a56f8a61575664ed922db.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1c2fdd39e75933f64cab24631037f30b795bf6d7dd4ede24a2805e16090211ab.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fcca6ffdd233bf355dbf727ad43538abe9712fd0815e9bcff5fcbf03bef8ab3e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8626cb9d3dce9b7ccc1bae57cde9ffac523ec3885fdb206f90ea3e219fc445be.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000141612": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/492bf3af8c77d46c093c5d28a36709801b1b4c73dad1b58f709352e02e2e9895.jpg",
         "category": [
@@ -476229,6 +476615,45 @@
         "size": 105906176,
         "version": null
     },
+    "70010000143945": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/38c0ebf4449e16963802e6112ac0050a87bdbb1728709d68402465fb75641c0a.jpg",
+        "category": [
+            "角色扮演",
+            "模擬",
+            "策略"
+        ],
+        "description": "【史上最凶惡的戰略RPG最新作登場！】\n全世界累計銷售套數500萬套，史上最凶惡的戰略RPG【魔界戰記DISGAEA】系列最新作！【最高等級9999】、【破億傷害】皆為必備！\n讓角色「超」巨大化的【最魔弩德卡】和【道具轉生】等，以新穎的方式打破大量常識！\n\n【這次的魔界是「和風」魔界！？】\n以和風魔界「日之本魔界群」為舞台，流浪武士「富士」與日之本御宅族少女「皮莉莉卡」為了從侵略者手中奪回蕭條的日之本魔界，舉起「打倒·大穢戶幕腐」的旗幟，在魔界群掀起狂瀾！\n胸懷武士道，宰了窩囊的幕腐！\n\n【目標是成為魔界的日本第一！「線上AI對戰」】\n可與全國玩家進行線上戰鬥，首次實裝AI對戰功能【排名對戰】的系列作！\n角色們會按照玩家在AI功能【魔心編輯】所設定的戰略進行自動戰鬥！\n配合對戰關卡的特性和對手的行動模式研擬策略，設定最適當的行動吧。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/25fd4707b1ee4999b0ec17a90b36c70202166d632e99f5e80f54bcec884a5ba0.jpg",
+        "id": "01008D501A326000",
+        "intro": "《魔界戰記DISGAEA 7》以 Nintendo Switch 2 Edition登場！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "魔界戰記DISGAEA 7 Nintendo Switch 2 Edition",
+        "nsuId": 70010000143945,
+        "numberOfPlayers": 1,
+        "publisher": "Nippon Ichi Software",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c9ec6dbb186c8b67aa220e3802104be9b27b6593a06ab511842ee987307d6320.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5c7bc8457c09f9b63e1cf5143893f193b5999603418dbdf1713e2082a3b39490.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1d29fc97d4befb99c1ff665b55d28d193e1eb4ae53abb3c9a224ca48bb6c558b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/164a36fe8a9c8511f660b58b1f7c75ee05a592bec6c37ead4760f16f10c26186.jpg"
+        ],
+        "size": 10476322816,
+        "version": null
+    },
     "70010000144023": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9e22fc3cc97eb31d088d4d95342dd58e80fba0ac580c19867a2f9241245f4acd.jpg",
         "category": [
@@ -477120,6 +477545,44 @@
             "https://img-eshop.cdn.nintendo.net/i/03f888e9b05e750486ba06836d0e9ed535b7425d8dd7b8f17face38cab085589.jpg"
         ],
         "size": 184549376,
+        "version": null
+    },
+    "70010000146121": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/87becf18705386198fc7b8a3c5cac7c57fa64a3a5c771aeb7bd97b2d5e3e90dc.jpg",
+        "category": [
+            "角色扮演",
+            "冒險"
+        ],
+        "description": "阿爾加每天都在訓練，只為證明自己比父親更強，而他的父親正是世界上最強的人。在這個過程中，他覺醒了獨特的「魂變者」職業，一種能讓他和夥伴在成年與少年之間切換形態的能力。有時是青年，有時是少年，他與夥伴們共同面對重重挑戰。\n\n在回合制戰鬥中切換隊伍的成年和少年形態，自由調整攻擊或支援風格！利用豐富的戰鬥陣型、裝備與被動技能，制定策略制勝。\n\n探索廣闊且不斷擴展的像素世界，從解謎地城到隱藏副本！四處收集食材來烹飪美食，挑戰少年形態限定的特殊任務，盡情享受 Alter Age 的奇妙世界！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/22bbf359bbadd58f011973d14f8f1f1866567bcf0380c846f728e05d10ba9e8f.jpg",
+        "id": "01004EB020804000",
+        "intro": "在奇幻RPG世界中變換年齡，展開冒險！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Alter Age - Nintendo Switch 2 Edition",
+        "nsuId": 70010000146121,
+        "numberOfPlayers": 1,
+        "publisher": "KEMCO",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/20fb68954899481e65d0dee1621cc24f943988a1d2cd9b4569af05cce34c1321.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3646f739c1c7bee64effb95fb93240b05d9fbb7cfc76bdbd9dd75190b991142a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a0fd13713a64bb805ae5ce256c9afa9b224d718665b6ff6e16c32fb3d1d775b6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e5e4a44e1030c6ad7d6e228c0845a95a5b58107bd79f5c812927ba6b069074a3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/90c67151c4a164701d785cb919232c9df8d0acc646811a20f57bc6edd47acd7f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f71909d260c8f05657476fa57a00f3c648100aeb3509b4e57b93b5dfdd5381cb.jpg"
+        ],
+        "size": 668991488,
         "version": null
     },
     "70010000146264": {
@@ -770599,24 +771062,26 @@
     "70050000079807": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7a9fa07e4d927a0d35e3d9069c9d894129e9acdab398cc39b7844714c43f0868.jpg",
         "category": null,
-        "description": "可以在《餓狼傳說(Fatal Fury) City of the Wolves》中使用DLC角色「???」。\n（2026年12月上線預定）",
+        "description": "可以在《餓狼傳說(Fatal Fury) City of the Wolves》中使用DLC角色「麗奈」、追加關卡。",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "0400B3F0259BF016",
+        "ids": [
+            "0400B3F0259BF016"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
         "languages": null,
-        "name": "DLC角色「???」",
+        "name": "DLC角色「麗奈」",
         "nsuId": 70050000079807,
         "numberOfPlayers": null,
         "publisher": "SNK",
         "rating": 0,
         "ratingContent": null,
         "region": null,
-        "releaseDate": 20261231,
+        "releaseDate": 20261217,
         "rightsId": null,
         "screenshots": null,
         "size": 0,
@@ -771373,6 +771838,60 @@
             "https://img-eshop.cdn.nintendo.net/i/e4ade409f1221dda8cca2e045b7147ec1286c3f5e9fc843a4a45d7fb9982c272.jpg"
         ],
         "size": 3145728,
+        "version": null
+    },
+    "70050000080186": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dd637ac6e73faa58b554e0cb102a2fb36c681de5d1def3001d782004f6723a2f.jpg",
+        "category": null,
+        "description": "Tomb Raider: Legacy of Atlantis 巴黎逃犯服（率先解鎖）",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0400A0A02767D002",
+        "ids": [
+            "0400A0A02767D002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "《古墓奇兵：亞特蘭提斯遺跡》巴黎逃犯服",
+        "nsuId": 70050000080186,
+        "numberOfPlayers": null,
+        "publisher": "Amazon Games",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270213,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
+    "70050000080193": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fd8d9e00b367c252a2344098005e0be6f7bbd1c510abeceed9f161703a65ea94.jpg",
+        "category": null,
+        "description": "Tomb Raider: Legacy of Atlantis 追加下載內容解謎包 追加下載內容解謎包預計於2027年春季推出。確切發售日期將於日後公佈。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "ids": [],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Tomb Raider: Legacy of Atlantis 追加下載內容解謎包",
+        "nsuId": 70050000080193,
+        "numberOfPlayers": null,
+        "publisher": "Amazon Games",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20271231,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     },
     "70050000080195": {
@@ -782628,6 +783147,136 @@
         "size": 524288000,
         "version": null
     },
+    "70050000084920": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/745c2fb6e4704624a2a3a48cad4bdb0dc00884ed5de54eb31711b4a773b229d1.jpg",
+        "category": null,
+        "description": "可獲得能讓洛克人變身為超級洛克人NEO的技能晶片「超級組件NEO」。\n充能攻擊將變為火箭砲，並可在空中使用推進器。以與萊西合體而成的嶄新形態迎戰強敵吧。\n\n※本商品亦包含於其他套裝商品內，請注意避免重複購買。\n※每次僅可裝備一種技能晶片，無法同時裝備多個技能晶片。\n※下載追加內容後，可在實驗室選單的「製作晶片」中開發晶片以取得內容。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04004370299E7003",
+        "ids": [
+            "04004370299E7003"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "技能晶片「超級組件NEO」",
+        "nsuId": 70050000084920,
+        "numberOfPlayers": null,
+        "publisher": "CAPCOM",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/0159a390f14bed19a241bcc248774945f07ddd1ea2ad4361888e025de5b0fe62.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/05f43f4a5fe31fc454b714c6a72dc1af1f7facf4ff56203f4d868408fdbeefd5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5571c1cdb4af94fb9987e0c7afb229e867510dcdb609f3c7b194b8361e658241.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/af5c6dc2768957dccbb591949649cebd09475a60a32a08aa666fe46213f82aa6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/65b8f14565df2216c00a37b14b3cfd51e5567d02134474d6f0f9a87f82267b08.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000084921": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a10ffe4a4c7fb5d632c9a519cb78be768641d00eb8b292ac3cb0477d87571984.jpg",
+        "category": null,
+        "description": "包含蘿露、萊特博士以及威利博士造型的玩偶裝外觀套組。\n換上與平時截然不同的角色模樣，體驗不一樣的遊戲樂趣吧。\n\n※外觀僅能變更洛克人與布魯斯的造型。\n※若要套用外觀，需將其裝備於客製化晶片中的專用欄位。\n※本商品亦包含於其他套裝商品內，請注意避免重複購買。\n※下載追加內容後，可在實驗室選單的「製作晶片」中開發晶片以取得內容。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04004370299E7004",
+        "ids": [
+            "04004370299E7004"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "偽裝外觀套組「蘿露＆萊特博士＆威利博士」",
+        "nsuId": 70050000084921,
+        "numberOfPlayers": null,
+        "publisher": "CAPCOM",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9d1699e808ebe9a2739a7630f55dd6ef3fbb2e2c557ee3df1db6861473f13eb5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6de848be8769c0e1194dd38ee09cbe059993a4cb0c16ecb2a277274524537245.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e79a0283982cbb20c2643f3e955d13a19f9b0859a1f2796f5db46fffc3280173.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/78ab57458c3c5f6a5c37d1770eae99d66e81fa61fbf5703f03d7549657443fc0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8a33ed9201ad5506c716ca4c865ec9726c37a92f3b0ccbb02bd5a001040b35b7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ac8726e54121e4322277ca3727752e7d52870c0470cecca1f5d8963d99e89294.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000084922": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bed45edcd7319c1dc177c824ecd907aeb00479260bc8d0a5f4b1d1b199398a4d.jpg",
+        "category": null,
+        "description": "可獲得能讓洛克人與布魯斯使用合金旋刃的技能晶片「合金旋刃」。\n善用能朝八個方向攻擊的合金旋刃，將敵人一一擊倒吧。\n\n※本商品亦包含於其他套裝商品內，請注意避免重複購買。\n※每次僅可裝備一種技能晶片，無法同時裝備多個技能晶片。\n※下載追加內容後，可在實驗室選單的「製作晶片」中開發晶片以取得內容。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04004370299E7005",
+        "ids": [
+            "04004370299E7005"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "技能晶片「合金旋刃」",
+        "nsuId": 70050000084922,
+        "numberOfPlayers": null,
+        "publisher": "CAPCOM",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/11b5880cdcb0de73b7f5bb0721dbd630d2a1f6588f91c6e3470046975611a32e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b4e733ff2ed0bba5ebacf5d9330948144e475ccdf35781bffe65e965f882a0e6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1fcb4dd67e4df36cbe17c402a4f009ac47714945e491048a6cc84bb5099a20ae.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1c1adc04cafe995bc8d78a44efbd92a116ec67acfa53ade54f5fe47fe5c8c840.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70050000084923": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/17d98ca46a33aa1b67c5c75182400ae58aa834434a7ad8e600a80d75a7bb816a.jpg",
+        "category": null,
+        "description": "可將《ROCKMAN: Dual Override》內八大頭目關卡的背景音樂切換為以歷代回歸頭目為主題的特別編曲版。\nNoriyuki Iwadare (岩垂德行)、Yuzo Koshiro (古代祐三)、Yoko Shimomura (下村陽子)、Hirokazu Tanaka (田中宏和)。\n四位為遊戲音樂界增添無數經典色彩的作曲家，特別為本作重新編制歷代洛克人系列的經典樂曲！\n\nNoriyuki Iwadare (岩垂德行):\n- Twinkle Girl Stage\n- Boat Man Stage\n\nYuzo Koshiro (古代祐三):\n- Jet Man Stage\n- Tank Man\n\nYoko Shimomura (下村陽子):\n- Cook Man Stage\n- Sand Woman Stage\n\nHirokazu Tanaka (田中宏和):\n- Build Men Stage\n- Cleanser Man Stage\n\n※背景音樂可於設定選單中的「聲音」內，透過「切換關卡背景音樂」設定開啟／關閉。\n※本商品亦包含於其他套裝商品內，請注意避免重複購買。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "04004370299E7006",
+        "ids": [
+            "04004370299E7006"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "《洛克人》系列歷代關卡背景音樂（改編版）",
+        "nsuId": 70050000084923,
+        "numberOfPlayers": null,
+        "publisher": "CAPCOM",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
+        "version": null
+    },
     "70050000084925": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fbe9382c6a2a5f346ab92dec0264249ab141d730fce50b87744e31efdd3987ca.jpg",
         "category": null,
@@ -783505,6 +784154,214 @@
         "ratingContent": null,
         "region": null,
         "releaseDate": 20261211,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000085859": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4dd923d4e0d16c6acb806f4062144746d5ea0ebcf82014d08f94bd7d0d0f6762.jpg",
+        "category": null,
+        "description": "技能在戰鬥中不再消耗 EP/BG。\n設定可以於菜單中的選項進行更改。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100065029937005",
+        "ids": [
+            "0100065029937005"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "No Skill Cost - Alphadia F",
+        "nsuId": 70050000085859,
+        "numberOfPlayers": null,
+        "publisher": "KEMCO",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000086190": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b826cccb11935a65b539e6160e2926ac95870cfac2a655db135048d7c442aa5b.jpg",
+        "category": null,
+        "description": "贈送各種趣味武器套裝的套組\n 可獲得「青蔥、甲板刷、鈴鼓、香蕉、肉球棍、氣球」以上6種武器套裝。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01008D501A3271D7",
+        "ids": [
+            "01008D501A3271D7"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "趣味武器套裝組合",
+        "nsuId": 70050000086190,
+        "numberOfPlayers": null,
+        "publisher": "Nippon Ichi Software",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000086192": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fa1bffd7ccd76b184c850671812002395d5f27463d1479da04f7968bd5aa2f3f.jpg",
+        "category": null,
+        "description": "本商品為新增劇情和新增角色的套組商品。\n 可享受「皮優莉」、「魔女蕾諾」與「暴君瓦爾巴特傑」加入夥伴行列的新增劇情。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01008D501A3271E0",
+        "ids": [
+            "01008D501A3271E0"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "劇情發布：英雄、魔法少女與暴君篇",
+        "nsuId": 70050000086192,
+        "numberOfPlayers": null,
+        "publisher": "Nippon Ichi Software",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/5b1ae29ed182567e2aaa9a7e66de6654aff73cad243821a9b5fe46b59b25b733.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/43543477b11b2ff39de7ba0f6a5f6fb84a2cc5bfc8f3180fe6b1236d7f921dd6.jpg"
+        ],
+        "size": 3145728,
+        "version": null
+    },
+    "70050000086210": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b05e939add5c0999377a7097c95a879f55b72ee3f839968f1f2755cd4acb48f6.jpg",
+        "category": null,
+        "description": "本商品為新增劇情和新增角色的套組商品。\n 可享受「瑪洛妮」、「亞修」與「魔王普莉耶」加入夥伴行列的新增劇情。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01008D501A3271E1",
+        "ids": [
+            "01008D501A3271E1"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "劇情發布：承包人、幽靈與闇之聖母篇",
+        "nsuId": 70050000086210,
+        "numberOfPlayers": null,
+        "publisher": "Nippon Ichi Software",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/175c1ef462bea060afc9aec0d28dbc56a8a495e8a2f803bceb4d1b7bbdcf857c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7acce8b1bc4c6eaa959a0e5b17be82f1d255a889f25340145ca1a06e0801d05d.jpg"
+        ],
+        "size": 3145728,
+        "version": null
+    },
+    "70050000086212": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f420708db8763a2a2421a55bf4a2cf41f5447bfd58041a798acdaaeacd971e1c.jpg",
+        "category": null,
+        "description": "本商品為新增劇情和新增角色的套組商品。\n 可享受「雷帝拉哈爾」、「聖女艾特娜」、「冰帝羅薩琳特」與「西西莉XENO」加入夥伴行列的新增劇情。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01008D501A3271E2",
+        "ids": [
+            "01008D501A3271E2"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "劇情發布：平行世界的主角們篇",
+        "nsuId": 70050000086212,
+        "numberOfPlayers": null,
+        "publisher": "Nippon Ichi Software",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9cc43c826baef4526a28eebc05d5c9dc8ff8013bf0eb13277a6d062c60ba8dd1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/72ffacca86494016a62ea9da63e9292d32ae1c89113a22925502d65d50965aac.jpg"
+        ],
+        "size": 3145728,
+        "version": null
+    },
+    "70050000086216": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b25757222f24d2f2d782dfe014bc6ce028d5107f9cfdc3d38463f044acb0fb5c.jpg",
+        "category": null,
+        "description": "本商品為新增劇情和新增角色的套組商品。\n 可享受「MAD RAT」與「少女」加入夥伴行列的新增劇情。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01008D501A3271E3",
+        "ids": [
+            "01008D501A3271E3"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "劇情發布：復仇老鼠與迷路少女篇",
+        "nsuId": 70050000086216,
+        "numberOfPlayers": null,
+        "publisher": "Nippon Ichi Software",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2bcdc3a84347f025227c9f85ea81bf342030ac4f5e4881e127fe92f31f754204.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6bdc933219cd2474ac626adeeaabbcae48b147a478cd520570e443611a121639.jpg"
+        ],
+        "size": 3145728,
+        "version": null
+    },
+    "70050000086598": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/42c4779f1a4de1328a432dff41792edcc4e2d180724369ba80ac7af9f288cd7b.jpg",
+        "category": null,
+        "description": "DLC「特別武器套組」\n·拳武器「長得快手套」\n·劍武器「長得快劍」\n·槍武器「長得快槍」\n·弓武器「長得快弓」\n·銃武器「長得快銃」\n·斧武器「長得快星光」\n·杖武器「長得快杖」\n·魔物ATK武器「長得快鉤爪」\n·魔物INT武器「長得快勳章」\nDLC「系列服裝套組」\n·富士　亞戴爾Ver\n·皮莉莉卡　風花Ver\n·威康　阿克塔雷Ver\n·翠船　瑪歐Ver\n·襲烽　艾特娜Ver\n·小青　畢可Ver\n·彼岸絕勝齋　拉哈爾醬Ver\n加速券\n・900％×1\n・400％×1\n・100％×1",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01008D501A327258",
+        "ids": [
+            "01008D501A327258"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "特別武器套組・系列服裝套組",
+        "nsuId": 70050000086598,
+        "numberOfPlayers": null,
+        "publisher": "Nippon Ichi Software",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261217,
         "rightsId": null,
         "screenshots": null,
         "size": 3145728,
@@ -898766,7 +899623,7 @@
     "70070000039955": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bc75de0c2e86fd2593de9c3fe5ea44913b788b721824b4eeeec36af83c323730.jpg",
         "category": null,
-        "description": "SNK的人氣格鬥遊戲『餓狼傳說』系列自1991年誕生以來一直引領著90年代格鬥遊戲的熱潮。本系列的最新作品『餓狼傳說 City of the Wolves』終於在 Nintendo Switch™ 2 登場！\n\n＜商品內容＞\n遊戲本篇\n\nSeason Pass 1\n・安迪·博加德\n・肯、追加關卡\n・東丈\n・春麗\n・Mr. Big、追加關卡\n\nSeason Pass 2\n・金在勳、追加關卡\n・噩夢吉斯\n・布魯·瑪麗、追加關卡\n・沃爾夫岡·克勞薩、追加關卡\n・空手先生、追加關卡\n・拳四郎、追加關卡\n\nSeason Pass 3\n・DLC角色「瑞克·斯托德」\n・DLC角色「達克·金」\n・DLC角色「金家藩」\n・DLC角色「佐野萬次郎」「龍宮寺堅」、追加關卡\n・DLC角色「拉奧」、追加關卡（2026年11月19日上線預定）\n・DLC角色「麗奈」（2026年12月上線預定）\n・追加關卡\n\n■新實裝了加速興奮的「REV系統」！\n新實裝的「REV系統」可以從戰鬥開始發動各種特殊攻擊！ 「REV武技」、「REV加速」，還有S.P.G.區域中的「REV打擊」等，在「REV槽」到達界限前都可以使用。 「REV系統」加速了戰鬥的興奮度！\n\n■從初學者到熟練者都能充分享受的2種操作方式！\n除了偏技術性操作風格的「街機操作方式」之外，還有僅用方向鍵和單一按鍵的組合就可以施放出必殺技或華麗連段的「精簡操作方式」可供選擇。不管是格鬥遊戲的初學者還是熟練者，都可以根據自己的實力和等級來享受對戰！\n\n■全新搭載了單人遊玩專用的全新RPG模式「EOST（EPISODES OF SOUTH TOWN）」！\n以充滿慾望的南鎮為舞台背景，在達成各種條件的同時獲得經驗值和獎勵。通過提升等級和裝備技能來對角色進行養成。擊敗各地的頭目，最終稱霸南鎮吧！\n※遊玩「EOST」需要連接至網路並進行遊戲更新。",
+        "description": "SNK的人氣格鬥遊戲『餓狼傳說』系列自1991年誕生以來一直引領著90年代格鬥遊戲的熱潮。本系列的最新作品『餓狼傳說 City of the Wolves』終於在 Nintendo Switch™ 2 登場！\n\n＜商品內容＞\n遊戲本篇\n\nSeason Pass 1\n・安迪·博加德\n・肯、追加關卡\n・東丈\n・春麗\n・Mr. Big、追加關卡\n\nSeason Pass 2\n・金在勳、追加關卡\n・噩夢吉斯\n・布魯·瑪麗、追加關卡\n・沃爾夫岡·克勞薩、追加關卡\n・空手先生、追加關卡\n・拳四郎、追加關卡\n\nSeason Pass 3\n・DLC角色「瑞克·斯托德」\n・DLC角色「達克·金」\n・DLC角色「金家藩」\n・DLC角色「佐野萬次郎」「龍宮寺堅」、追加關卡\n・DLC角色「拉奧」、追加關卡（2026年11月19日上線預定）\n・DLC角色「麗奈」、追加關卡（2026年12月17日上線預定）\n・追加關卡\n\n■新實裝了加速興奮的「REV系統」！\n新實裝的「REV系統」可以從戰鬥開始發動各種特殊攻擊！ 「REV武技」、「REV加速」，還有S.P.G.區域中的「REV打擊」等，在「REV槽」到達界限前都可以使用。 「REV系統」加速了戰鬥的興奮度！\n\n■從初學者到熟練者都能充分享受的2種操作方式！\n除了偏技術性操作風格的「街機操作方式」之外，還有僅用方向鍵和單一按鍵的組合就可以施放出必殺技或華麗連段的「精簡操作方式」可供選擇。不管是格鬥遊戲的初學者還是熟練者，都可以根據自己的實力和等級來享受對戰！\n\n■全新搭載了單人遊玩專用的全新RPG模式「EOST（EPISODES OF SOUTH TOWN）」！\n以充滿慾望的南鎮為舞台背景，在達成各種條件的同時獲得經驗值和獎勵。通過提升等級和裝備技能來對角色進行養成。擊敗各地的頭目，最終稱霸南鎮吧！\n※遊玩「EOST」需要連接至網路並進行遊戲更新。",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -903462,7 +904319,7 @@
     "70070000041090": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b016d9e49f522051c27259891d301fc3e32c28d0b392108bf0343c1ca99d1634.jpg",
         "category": null,
-        "description": "此組合商品包含《Fire Emblem: Fortune's Weave》本篇的遊戲軟體，以及內含多個新增內容的「擴充票」。\n\n●Fire Emblem: Fortune's Weave\n在眾神的統治下，極其繁榮的韃古扎帝國。\n如今，這段歷史將隨著魔神霸羅爾的復活而迎來終焉。\n\n你身為背負著宿命的救世主，集結一起戰鬥的夥伴，迎向一場賭上世界存亡之戰。\n\n▼引導偉大的4位戰士\n為了對抗強大的魔神，你回到過去，親自經歷挑戰大劍鬥祭4位戰士的故事。\n\n・為了拯救父親而戰鬥的少年「凱伊」\n・渴求戰鬥的劍客「迪托利希」\n・背負祖國夙願的女王「賽奧朵拉」\n・活在復仇之中的吟遊詩人「蕾達」\n\n將各自的故事遊玩到最後，他們和其同伴便會加入「救世軍」，打倒魔神的戰力將隨之增加。\n集結越多的戰士，都會成為拯救世界的巨大力量。\n\n▼戰略為掌握關鍵的模擬戰鬥\n因應地形或角色特性的走位將會左右勝負，可以盡情享受高戰略性的戰鬥樂趣。\n\n\n●Fire Emblem: Fortune's Weave 擴充票\n能擴寬《Fire Emblem: Fortune's Weave》遊玩體驗的付費新增內容。\n預定全部分作3彈發布。\n\n■第1彈：2026年10月15日 發布\n＜特別武器＞\n通關第1部的特定任務後，便可獲得仿造《Fire Emblem 風花雪月》中登場的「英雄遺產」武器。\n\n・凱伊篇：試作品７號（仿造帝彌托利的槍「阿萊德巴爾」）\n・迪托利希篇：試作品１號（仿造主角的劍「天帝之劍」）\n・賽奧朵拉篇：試作品１１號（仿造庫羅德的弓「費魯諾特」）\n・蕾達篇：試作品５號（仿造艾黛爾賈特的斧「艾姆魯」）\n\n■第2彈：預定於2026年12月31日前發布\n＜新增同伴＞\n滿足特定條件後，統治韃古扎之地的眾神會在「救世篇」加入成為同伴。\n\n・星與航海之神「歐若拉」\n・魔道的神智「史米爾諾斯」\n・豐饒女神「茱拉」\n\n＜特別服裝＞\n可以獲得4種特別服裝，裝備後便能改變角色外觀。\n※第1部的各路線（主角）皆可獲取所有種類的服裝。\n\n・太陽神祭禮服\n・阿加爾塔制服\n・哈爾‧哈里禮服\n・劍鬥王服裝\n\n■第3彈：預定於2027年12月31日前發布\n＜新增故事等＞\n可遊玩於本篇中登場的貝特蘭、譚利穆恩、歐露赫露、愛娜特莉亞的全新故事。\n※預定有新增同伴以及新增兵種。",
+        "description": "此組合商品包含《Fire Emblem: Fortune's Weave》本篇的遊戲軟體，以及內含多個新增內容的「擴充票」。\n\n●Fire Emblem: Fortune's Weave\n在眾神的統治下，極其繁榮的韃古扎帝國。\n如今，這段歷史將隨著魔神霸羅爾的復活而迎來終焉。\n\n你身為背負著宿命的救世主，集結一起戰鬥的夥伴，迎向一場賭上世界存亡之戰。\n\n▼引導偉大的4位戰士\n為了對抗強大的魔神，你回到過去，親自經歷挑戰大劍鬥祭4位戰士的故事。\n\n・為了拯救父親而戰鬥的少年「凱伊」\n・渴求戰鬥的劍客「迪托利希」\n・背負祖國夙願的女王「賽奧朵拉」\n・活在復仇之中的吟遊詩人「蕾達」\n\n將各自的故事遊玩到最後，他們和其同伴便會加入「救世軍」，打倒魔神的戰力將隨之增加。\n集結越多的戰士，都會成為拯救世界的巨大力量。\n\n▼戰略為掌握關鍵的模擬戰鬥\n因應地形或角色特性的走位將會左右勝負，可以盡情享受高戰略性的戰鬥樂趣。\n\n\n●Fire Emblem: Fortune's Weave 擴充票\n能擴寬《Fire Emblem: Fortune's Weave》遊玩體驗的付費新增內容。\n預定全部分作3彈發布。\n\n■第1彈：2026年10月15日 發布\n＜特別武器＞\n通關第1部的特定任務後，便可獲得仿造《Fire Emblem 風花雪月》中登場的「英雄遺產」武器。\n\n・凱伊篇：試作品７號（仿造帝彌托利的槍「阿萊德巴爾」）\n・迪托利希篇：試作品１號（仿造主角的劍「天帝之劍」）\n・賽奧朵拉篇：試作品１１號（仿造庫羅德的弓「費魯諾特」）\n・蕾達篇：試作品５號（仿造艾黛爾賈特的斧「艾姆魯」）\n\n※若在第1部的各路線中未獲得武器便遊玩「救世篇」，會根據已通關的路線發放武器。\n\n■第2彈：2026年12月16日 發布\n＜新增同伴＞\n滿足特定條件後，統治韃古扎之地的眾神會在「救世篇」加入成為同伴。\n\n・星與航海之神「歐若拉」\n・魔道的神智「史米爾諾斯」\n・豐饒女神「茱拉」\n\n※歐若拉等人有「等級固定」、「兵種固定」以及「無法使用據點設施」等限制。\n\n＜特別服裝＞\n可以獲得4種特別服裝，裝備後便能改變角色外觀。\n※第1部的各路線（主角）皆可獲取所有種類的服裝。\n\n・太陽神祭禮服\n・阿加爾塔制服\n・哈爾‧哈里禮服\n・劍鬥王服裝\n\n※第1部的各路線皆可獲取所有種類的服裝。若在未獲得服裝的狀態下遊玩「救世篇」，會根據已通關的路線數量，獲得每種服裝最多4套。\n\n■第3彈：預定於2027年12月31日前發布\n＜新增故事等＞\n可遊玩於本篇中登場的貝特蘭、譚利穆恩、歐露赫露、愛娜特莉亞的全新故事。\n※預定有新增同伴以及新增兵種。",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -906034,6 +906891,38 @@
         "size": 138412032,
         "version": null
     },
+    "70070000041713": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/071a0600c045c8dff2bbce7f57a78ff7d2cf6ca4b3ca8c8d85a25b39905301ff.jpg",
+        "category": null,
+        "description": "《EA SPORTS FC™ 27》年度最佳球隊版包含：\n\n- 黃金正選 11 人組合包，內含 11 件總評 82 或以上的 TOTY 候選名單黃金球員物品（男子及女子）\n- 直接球員挑選，總評 86 的活動物品，固定選項 6 選 2‡\n- 直接租借基礎超級球星球員挑選（30 場比賽），固定選項3 選 1‡\n- 高級通行證代幣（請於 2027 年 9 月 16 日賽季 9 結束前兌換）\n- 可用於 10 場比賽的 5 個 +500 金幣強化\n- 25,000 枚 Grounds 金幣\n- 1,500 點即時原型經驗值，最高達 45 級\n- 可用於 5 場 The Grounds 比賽的雙倍原型經驗值\n- 可用於 6 場比賽的階級 3 招牌增幅器\n\n歡迎來到《EA SPORTS FC™ 27》的全世界的遊戲。\n走進 The Grounds‡‡，體驗一個讓街頭與球場結合的足球遊樂場，並在每個模式中感受更強大的操控，因為社群驅動的創新帶來更貼近真實足球的遊戲玩法。\n在「領隊職業生涯」中，透過重新打造的轉會市場，以更真實的球員身價與活躍競標機制，簽下你的下一位球星。透過全新的 FUT 圖庫，讓你的夢幻球會名垂 Football Ultimate Team™。\n精心挑選你喜愛的球員物品，提升圖庫等級、獲得獎勵，並在全新足球賽季中打造專屬於你的球會風格。\n在《EA SPORTS FC™ 27》中體驗無與倫比的真實感，賽事資料來自世界頂尖聯賽，呈現超過 21,000 位授權球員的場上英姿。\n\n‡ 有關選項的詳細資訊，請從 2026 年 11 月 30 日起參閱 ea.com/games/ea-sports-fc/fc-27/toty-edition-info\n‡‡The Grounds 模式，包括球會，僅適用於 Nintendo Switch™ 2 版本。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "全世界的遊戲",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "《EA SPORTS FC™ 27》年度最佳球隊版",
+        "nsuId": 70070000041713,
+        "numberOfPlayers": null,
+        "publisher": "EA",
+        "rating": 0,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261216,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e01b125cfee51eea31b2174b32218e456a2ed141b2a746a26c14d6adb31e9904.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eb9afdfdaabd40de5deefd48f06ad9d2fd2eb80d044305a78c0962ebd3267c89.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/289539403b40d668c52778fd32538ee604141cc3abffe95f74d44d17d5bc0bce.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7ae6d3a52d80b485f571281f327d919d470f7ba623c7b8be50283032bd0a7f5d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fa61788974fc4e64db2cd2558a0503bf6b6ee4e20a344019b007ed648d626465.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7ecf4547e82a0e4977a4efbf5552e28e04e801bdd5da2787b95c58b16cb258b9.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70070000041736": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f0dd5d0fbf369b9d3548b64fcbf2f9a83b52fb3bd4a8ad2baa44757169b177eb.jpg",
         "category": null,
@@ -906738,6 +907627,37 @@
         "size": 4933550080,
         "version": null
     },
+    "70070000041911": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/73668006d7e0d1e69bf2cb6fb903b686b35b3ef8cf81c31b0d2666594a32c1dd.jpg",
+        "category": null,
+        "description": "高級版內含：\n-《不義聯盟 3》\n-哈爾·喬丹的綠光戰警高級造型\n-鬥士包\n--7 名 DLC 角色（發行後提供）\n--1,000 個起源水晶（遊戲內貨幣）\n--搶先 1 週體驗 DLC 角色\n\n《不義聯盟 3》搭配經典 DC 角色，為 NetherRealm Studios 備受好評的格鬥遊戲系列再添一波劇情巔峰。在露薏絲·蓮恩逝去且大都會遭摧毀後，超人備受打擊，並試圖透過絕對的控制來消除對和平的一切威脅。身為他的前盟友同好友，蝙蝠俠集結一支四散的抵抗力量，決心讓活在霸權暗影下的世界重獲自由。\n\n-眾多 DC 超級英雄及超級反派可供選擇，其中還有粉絲最愛及新的角色在《不義聯盟》首度亮相。\n-每名角色都有獨特的戰鬥風格，啟發自其經典能力、個性以及數十載的 DC 故事背景。\n-利用裝備系統展現不同 DC 時代的經典造型，打造專屬於自己的鬥士。\n-在多種沉浸式場地戰鬥，進入備受喜愛、經典及全新的 DC 地點。\n\n正義之戰，現正展開。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "正義歸來",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "不義聯盟™ 3：高級版 / Injustice™ 3: Premium Edition",
+        "nsuId": 70070000041911,
+        "numberOfPlayers": null,
+        "publisher": "WB Games",
+        "rating": 0,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20270422,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/38972a70aab252b8d3ef9da532a09633be9a0328abdc78cfe797068d85ccf64f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/76370a658339f8a69cad6c02b94fb2defa53db6d50e54bbf8d9f89291abe8f97.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/598b61e6337f651c2c2dcd85b302a85ebcdb7495ac03a0d127efe5a19afc7130.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0bcdb7f21a6c87a7856b79b7cefe2720d97d6939a24da580a6b16e77976e732f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6aa6c7f8bdd3010adfdb55be95f841b57319f35306430595f1ffb05f25c28e4c.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70070000041914": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6cc7f72bf06d187c4f6ce96ada256f66c6bddc7ab8faa4d569fcfc70a8247137.jpg",
         "category": null,
@@ -907088,6 +908008,38 @@
             "https://img-eshop.cdn.nintendo.net/i/43ab5556f9368617d6e5c9ae283c1bca1da849df3af89e521a065afb541f0c6a.jpg"
         ],
         "size": 459276288,
+        "version": null
+    },
+    "70070000042028": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/92e81c91feccbe35cd342f6cf961594a6c15a51e06dcd5f7fc1a1ad0f317c6c4.jpg",
+        "category": null,
+        "description": "包含《ROCKMAN: Dual Override》遊戲本篇及豪華組合包在內的套裝登場！\n\n此商品包含以下內容。\n\n・《ROCKMAN: Dual Override》遊戲本篇\n・「ROCKMAN: Dual Override 豪華組合包」\n\n【ROCKMAN: Dual Override 豪華組合包】的內容\n此組合包收錄多項DLC，包括可重溫歷代洛克人魅力的技能晶片、可變更洛克人與布魯斯造型的外觀晶片，以及可將遊戲內八大頭目關卡的背景音樂變更為特別改編版的內容。\n・技能晶片「超級組件NEO」（洛克人專用）\n・技能晶片「合金旋刃」\n・偽裝外觀套組「蘿露＆萊特博士＆威利博士」\n・《洛克人》系列歷代關卡背景音樂（改編版）\n\n●《ROCKMAN: Dual Override》\n洛克人與布魯斯兩位擁有截然不同遊玩風格的角色，為了讓城市重拾和平而挺身而出！\n善用超越自身極限的「超控」力量，迎戰強大的敵人吧。\n\n除了延續系列作特有的關卡攻略樂趣外，更融合了透過客製化晶片所帶來的全新策略要素，嶄新的ROCKMAN體驗正等待著你。\n\n※此套裝內的商品也可以獨立購買。請注意有否重複購買。\n※有可能需先更新至最新版本方可使用。\n\n必須同意《最終用戶使用許可契約》才可遊玩本遊戲。 (https://manual.capcom.com/eula/game/)",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "用兩位英雄、兩種戰鬥方式盡情闖關吧！",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "ROCKMAN: Dual Override 豪華版",
+        "nsuId": 70070000042028,
+        "numberOfPlayers": null,
+        "publisher": "CAPCOM",
+        "rating": 0,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20270423,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/866ecbd6eec82392d1b88ea6c3b45c8b63f700fcbdceabbc7f402bb58192e0e6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e43a809087ef969bea9bdc5f52b0d2a77b8545903133acf63805a9e5686dfc37.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2cfbf96290e382548ced434319b8e843ce6e590c9e6c507fc4a9e84e1eaa117c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c84c87de752041b132fced29286f61930f6e0b4db8055238f777bb8aa85e1dd7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/17a219102c095750f37816b3421417c366a0a0c1907f35dbfa55d6756cace766.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6d1d8acc68cea635e2bd35e0215f1c684de40d1c1faa51f8640d7371e72e0fb4.jpg"
+        ],
+        "size": 0,
         "version": null
     },
     "70070000042043": {
@@ -909484,6 +910436,63 @@
             "https://img-eshop.cdn.nintendo.net/i/498cb8efda5486d99212ddd891418f7a48086307d4c5d31b174d181c71dbac14.jpg"
         ],
         "size": 7643070464,
+        "version": null
+    },
+    "70070000043150": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6bc16a8042a6e7467e05274fea2a142e6088aa6209b786aaf04c3e528a9ae92b.jpg",
+        "category": null,
+        "description": "能盡情體驗《魔界戰記 迪斯蓋亞7》魅力的超值版登場！\n收錄截至2025年1月為止發行的DLC以及「特別武器套組・系列服裝套組」！\n除了全新插圖、劇情與新角色外，更包含豐富多樣的內容，讓您盡情享受！\n\n【故事】\n在充滿和風氣息的魔界「日之本魔界群」中，獨行俠武士「富士」與日之本的御宅族「皮里里卡」，為了從侵略者手中奪回這片荒廢的魔界，高舉「打倒大穢戶幕腐」的旗幟，在魔界群中大顯身手！\n\n【收錄的DLC】\n劇情發布：魔王、魔神與掌上明珠篇\n劇情發布：熱血男子、姬魔王與作夢的少女篇\n劇情發布：地獄主僕與愛之墮天使篇\n劇情發布：資優生、最終頭目與前總統篇\n劇情發布：溫柔的惡魔、歌姬與怪盜天使篇\n劇情發布：殭屍兄妹與天使妹妹篇\n劇情發布：不良分子、咖哩與女體化魔王篇\n劇情發布套組購買特典\n劇情發布：界援隊篇\n特別武器套組・系列服裝套組\n\n【更追加全新內容！】\n「淺蔥」將在新故事中登場！舞台設定於歷代魔界，歷代主角級角色也將一舉登場！\n讓您盡情享受的內容更加豐富，並新增能力值上限突破、拉沙巴爾、屠神繼承等系統！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "《魔界戰記DISGAEA7 應有盡有馬上玩！》以 Nintendo Switch 2 Edition登場！",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "魔界戰記DISGAEA7 Nintendo Switch 2 Edition 應有盡有馬上玩！",
+        "nsuId": 70070000043150,
+        "numberOfPlayers": null,
+        "publisher": "Nippon Ichi Software",
+        "rating": 0,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261217,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 10507780096,
+        "version": null
+    },
+    "70070000043259": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f43bc35dcd6a36a723127169a56172ed21604a7bf918b8026e9d6c1e5f904e5b.jpg",
+        "category": null,
+        "description": "本商品是《The Duskbloods》遊戲本篇和「Digital Artbook & Sound Selection」的特別組合包商品。\n\n【數位豪華版內容】\n・《The Duskbloods》遊戲軟體\n・《The Duskbloods》Digital Artbook & Sound Selection（應用程式）\n※「Digital Artbook & Sound Selection」將於遊戲本篇發售日起開放使用。\n※本應用程式僅收錄部分遊戲內樂曲。\n※僅限於應用程式內播放，無法以 PDF 或 MP3 等檔案格式下載。\n\n本作為多人遊玩動作遊戲。最多可8名玩家在敵人徘徊的場地中與其他玩家戰鬥，亦可視情勢共同戰鬥。玩家將扮演因特殊血之力而獲得超人力量的「黃昏血族」，投身於一場圍繞「初始之血」的壯烈戰役。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "月之淚僅會為一人而流。",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "The Duskbloods Digital Deluxe Edition",
+        "nsuId": 70070000043259,
+        "numberOfPlayers": null,
+        "publisher": "Nintendo",
+        "rating": 0,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20270318,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3a2c3cb33d25ac4e9f73c9f518f9391a17037293bb341c6d1abf986aec81ec4f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9e8e57b911cf74b1416af66f1b5d4e3c75b2cac0fa42cc6ad9ca1e32bf8d1fcd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/46d0da996e606871399a5c4774bd5fed8d2a96e9390c9ee596d25c50908e3bdd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3d9d4632f19652b2d4431e102d589f57e4ae0b108c34d401d992d4e5041a45bc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f4ec58e85a0bcc378641e06092f39e62f87483bf35054a67f89288bd25981414.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ac6db0fbf75724c36575e73ae350b497ec3bd082daffe7b761acc76709b6a08d.jpg"
+        ],
+        "size": 0,
         "version": null
     }
 }

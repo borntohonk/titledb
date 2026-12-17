@@ -6620,6 +6620,56 @@
         "size": 6234832896,
         "version": null
     },
+    "70010000098072": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b4a509ca6251b0991669964b342635ec231e7f8a9cd0119f29c4ecbaeca5a916.jpg",
+        "category": [
+            "Action"
+        ],
+        "description": "Become a Bloodsworn of Dusk – a supernatural being imbued with special abilities by the power of blood – and leap into online battles of up to eight players in this multiplayer action game.\n\nThe Bloodsworn have been summoned to do battle at the Dusk of Humanity. Form transient alliances and bitter rivalries alike as you take on enemies and compete for the right to First Blood.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "The moontears will flow for one and one alone",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "The Duskbloods",
+        "nsuId": 70010000098072,
+        "numberOfPlayers": 1,
+        "publisher": "Nintendo",
+        "rating": 16,
+        "ratingContent": [
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20270318,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3a2c3cb33d25ac4e9f73c9f518f9391a17037293bb341c6d1abf986aec81ec4f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9e8e57b911cf74b1416af66f1b5d4e3c75b2cac0fa42cc6ad9ca1e32bf8d1fcd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/46d0da996e606871399a5c4774bd5fed8d2a96e9390c9ee596d25c50908e3bdd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3d9d4632f19652b2d4431e102d589f57e4ae0b108c34d401d992d4e5041a45bc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f4ec58e85a0bcc378641e06092f39e62f87483bf35054a67f89288bd25981414.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ac6db0fbf75724c36575e73ae350b497ec3bd082daffe7b761acc76709b6a08d.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000099366": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/770dc64c402c949be24c2cfe319cfd0eb4181ec18c7077122d8deaedbf6e23d5.jpg",
         "category": [
@@ -18508,12 +18558,14 @@
     "70050000082088": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f79b54f9816ffa36793e73afe1b39f6bbea6fb7fec59d15c6e87de008d108893.jpg",
         "category": null,
-        "description": "Complete their corresponding quests and three of Dagda’s gods – Aurora, Smyrnos and Jurah – will join the Promised One’s Army in the story’s final act. Take the fight to the demon god Balor using power beyond all comprehension!\n\nNew equippable outfits\nThe ability to equip four new outfits will be added, allowing you to change the appearance of your heroes and allies.",
+        "description": "Complete their corresponding quests and three of Dagda’s gods – Aurora, Smyrnos and Jurah – will join the Promised One’s Army in the story’s final act. Take the fight to the demon god Balor using power beyond all comprehension!\n\nAurora, the Navigator's Clarion\nThe following requirements must be met during the Salvation Arc to add Aurora to your team:\nComplete the quest Rescue Centurio (which becomes available after completing Cai's path).\nRestore Aurora's Temple and then complete the quest Aurora's Request.\nComplete the quest Mother's Hair Ornament.\n\nSmyrnos, the Spell-Scholar\nThe following requirements must be met during the Salvation Arc to add Smyrnos to your team:\nRestore Smyrnos's Temple and then complete the quest Smyrnos's Request.\nComplete the quest Science, Magic, Results.\n\nJurah, the Giver of Fertility\nThe following requirements must be met during the Salvation Arc to add Jurah to your team:\nRestore Jurah's Temple and then complete the quest Jurah's Request.\nComplete the quest Unspeakable Feelings.\n\nPlease note: these new allies can't gain Exp in battle, increase their level, change class or use facilities.\n\nNew equippable outfits\nThe ability to equip four new outfits will be added, allowing you to change the appearance of your heroes and allies. All four outfits can be received during any hero's path, unlocking when you first enter Free Time in Dagsion during Part I of the story.",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "04007EF01F8AF001",
+        "ids": [
+            "04007EF01F8AF001"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
@@ -18529,7 +18581,7 @@
             "In-game purchases"
         ],
         "region": null,
-        "releaseDate": 20261231,
+        "releaseDate": 20261216,
         "rightsId": null,
         "screenshots": [
             "https://img-eshop.cdn.nintendo.net/i/f3a90e2babb7c9a0b7959fd07a0e374b88b8f31a5c4755468b6014d91d747dfd.jpg",
@@ -19042,6 +19094,40 @@
             "https://img-eshop.cdn.nintendo.net/i/94c13965150cd92174d4306ad5157cb5838f52d727d567540efb2b0541bcb4af.jpg",
             "https://img-eshop.cdn.nintendo.net/i/cf72723186c1611b8591feb948fe083465eba51de5a7e2f97b0d578595b3b291.jpg",
             "https://img-eshop.cdn.nintendo.net/i/2e1b8d415cd471b04b8cf4948997702e4cdc823036dee437e69b44a7d90cc573.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
+    "70070000043317": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f43bc35dcd6a36a723127169a56172ed21604a7bf918b8026e9d6c1e5f904e5b.jpg",
+        "category": null,
+        "description": "Become a Bloodsworn of Dusk – a supernatural being imbued with special abilities by the power of blood – and leap into online battles of up to eight players in this multiplayer action game.\n\nThe Digital Deluxe Edition of The Duskbloods includes The Duskbloods Digital Art Book & Sound Selection with selected music tracks from the game, which you can access via the HOME Menu.\n\nDigital Deluxe Edition includes:\n・Nintendo Switch 2 game: The Duskbloods\n・Nintendo Switch 2 app: The Duskbloods Digital Artbook & Sound Selection\nPlease note:\n・The Duskbloods Digital Artbook & Sound Selection can be used once the game has been released.\n・ A standard edition (game only) is also available. Please check which edition you are purchasing to avoid buying the game twice.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "The moontears will flow for one and one alone",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "The Duskbloods Digital Deluxe Edition",
+        "nsuId": 70070000043317,
+        "numberOfPlayers": null,
+        "publisher": "Nintendo",
+        "rating": 16,
+        "ratingContent": [
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20270318,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3a2c3cb33d25ac4e9f73c9f518f9391a17037293bb341c6d1abf986aec81ec4f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9e8e57b911cf74b1416af66f1b5d4e3c75b2cac0fa42cc6ad9ca1e32bf8d1fcd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/46d0da996e606871399a5c4774bd5fed8d2a96e9390c9ee596d25c50908e3bdd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3d9d4632f19652b2d4431e102d589f57e4ae0b108c34d401d992d4e5041a45bc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f4ec58e85a0bcc378641e06092f39e62f87483bf35054a67f89288bd25981414.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ac6db0fbf75724c36575e73ae350b497ec3bd082daffe7b761acc76709b6a08d.jpg"
         ],
         "size": 0,
         "version": null
